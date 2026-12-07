@@ -1,0 +1,19 @@
+Zyxwar Testchar
+Knight · 14:02–14:31 · 208 turnos
+Magias de dano
+Executioner's Throw · Fierce Berserk · Groundshaker · Great Fireball
+AA perdidos	8
+Executioner's Throw	7.7%	→	15.0%	65560
+rotação — hits e dano por componente/spell
+componente	turnos (uptime)	hits méd	Dano médio sem crítico / hit	Dano médio com crítico / hit	Dano médio efetivo / turno	dano total
+Auto ataque	150 (72.1%)	1.00	820	905	652.6	135750 (31.0%)
+Fierce Berserk	67 (32.2%)	5.60	950	1120	2021.5	420480 (35.0%)
+Groundshaker	58 (27.9%)	4.10	800	930	1063.4	221180 (12.0%)
+Executioner's Throw	16 (7.7%)	3.13	1100	1310	315.2	65560 (15.0%)
+└ sem bônus		0.63	—	1250	60.1	12500 (2.9%)
+└ com bônus (×2.25)		2.50	—	2700	255.1	53060 (12.1%)
+Great Fireball	30 (14.4%)	6.20	300	340	303.8	63240 (5.0%)
+Reflect da armadura fora da rotação	35procs	—	—	420.0	70.7	14700 (1.1%)
+Total da sessão (208 turnos)					4437.1	922910
+Ordenado por dano efetivo total. O % em "turnos" é uptime (mesmo denominador das métricas acima) e não fecha 100%; o % em "dano total" é composição e fecha 100%.
+12/208 turnos excluídos por não alinhar 100% os dois logs (cast fora da janela ou fora da cobertura do local chat).

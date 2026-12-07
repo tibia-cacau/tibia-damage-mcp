@@ -1,0 +1,3930 @@
+[
+ {
+  "link": 1,
+  "build": "A",
+  "status": 200,
+  "ms": 914,
+  "stats": {
+   "vocation": "sorcerer",
+   "level": 1825,
+   "bonus": 45,
+   "skill": 10,
+   "magicLevel": 160,
+   "critChance": 10,
+   "critDamage": 64,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 125,
+   "axe": 10,
+   "club": 10,
+   "sword": 10,
+   "fist": 10,
+   "distance": 10,
+   "shielding": 10,
+   "hitPoints": 10070,
+   "manaPoints": 59400,
+   "stanceIds": [
+    7
+   ]
+  },
+  "request": {
+   "stats": {
+    "vocation": "sorcerer",
+    "level": 1825,
+    "bonus": 45,
+    "skill": 10,
+    "magicLevel": 160,
+    "critChance": 10,
+    "critDamage": 64,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 125,
+    "axe": 10,
+    "club": 10,
+    "sword": 10,
+    "fist": 10,
+    "distance": 10,
+    "shielding": 10,
+    "hitPoints": 10070,
+    "manaPoints": 59400,
+    "stanceIds": [
+     7
+    ]
+   },
+   "weapon": {
+    "id": 841,
+    "shieldId": 49
+   },
+   "perks": [
+    {
+     "id": 26,
+     "value": 2
+    },
+    {
+     "id": 91,
+     "value": 8
+    },
+    {
+     "id": 85,
+     "value": 8
+    },
+    {
+     "id": 251,
+     "value": 8
+    },
+    {
+     "id": 96,
+     "value": 7
+    },
+    {
+     "id": 99,
+     "value": 7
+    },
+    {
+     "id": 35,
+     "value": 1
+    },
+    {
+     "id": 32,
+     "value": 1
+    },
+    {
+     "id": 250,
+     "value": 5
+    },
+    {
+     "id": 252,
+     "value": 2.5
+    },
+    {
+     "id": 274,
+     "value": 4
+    },
+    {
+     "id": 242,
+     "value": 6
+    },
+    {
+     "id": 90,
+     "value": 5
+    },
+    {
+     "id": 93,
+     "value": 5
+    },
+    {
+     "id": 250,
+     "value": 12
+    },
+    {
+     "id": 99,
+     "value": 6
+    },
+    {
+     "id": 96,
+     "value": 6
+    },
+    {
+     "id": 265,
+     "value": 2
+    },
+    {
+     "id": 273,
+     "value": 26
+    }
+   ],
+   "rotation": [
+    {
+     "id": 26,
+     "targets": 2.44,
+     "ratio": 10
+    },
+    {
+     "id": 93,
+     "targets": 3.44,
+     "ratio": 10
+    },
+    {
+     "id": 21,
+     "targets": 6.4,
+     "ratio": 8
+    },
+    {
+     "id": 85,
+     "targets": 5.9,
+     "ratio": 8
+    },
+    {
+     "id": 23,
+     "targets": 13.7,
+     "ratio": 2
+    }
+   ],
+   "targets": [
+    {
+     "id": 454,
+     "ratio": 2.22366,
+     "charmId": 5,
+     "charmTier": 2
+    },
+    {
+     "id": 201,
+     "ratio": 2.0354,
+     "charmId": 4,
+     "charmTier": 2
+    },
+    {
+     "id": 554,
+     "ratio": 1.75261,
+     "charmId": 11,
+     "charmTier": 2
+    },
+    {
+     "id": 405,
+     "ratio": 1.24104,
+     "charmId": 7,
+     "charmTier": 2
+    },
+    {
+     "id": 219,
+     "ratio": 1.12209,
+     "charmId": 1,
+     "charmTier": 2
+    },
+    {
+     "id": 673,
+     "ratio": 1.03367,
+     "charmId": 10,
+     "charmTier": 2
+    },
+    {
+     "id": 491,
+     "ratio": 0.59052,
+     "charmId": 9,
+     "charmTier": 2
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 14842.4244,
+    "effectiveDamagePerHit": 2114.83804,
+    "damageFromCharms": 1007.38819
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": null,
+      "avg": 118,
+      "max": null
+     },
+     "effective": {
+      "avg": 147.27732
+     }
+    },
+    {
+     "id": 85,
+     "name": "Death Echo",
+     "raw": {
+      "min": 1392,
+      "avg": 1412,
+      "max": 1433
+     },
+     "effective": {
+      "avg": 1921.9486
+     }
+    },
+    {
+     "id": 21,
+     "name": "Energy Wave",
+     "raw": {
+      "min": 1083,
+      "avg": 1351,
+      "max": 1619
+     },
+     "effective": {
+      "avg": 1699.90593
+     }
+    },
+    {
+     "id": 22,
+     "name": "Great Fire Wave",
+     "raw": {
+      "min": 849,
+      "avg": 1017,
+      "max": 1184
+     },
+     "effective": {
+      "avg": 1269.33079
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 548,
+      "avg": 682,
+      "max": 816
+     },
+     "effective": {
+      "avg": 778.37903
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 547,
+      "avg": 680,
+      "max": 813
+     },
+     "effective": {
+      "avg": 564.07037
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 548,
+      "avg": 682,
+      "max": 816
+     },
+     "effective": {
+      "avg": 706.57717
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 547,
+      "avg": 680,
+      "max": 813
+     },
+     "effective": {
+      "avg": 633.43722
+     }
+    },
+    {
+     "id": 23,
+     "name": "Hell's Core",
+     "raw": {
+      "min": 1769,
+      "avg": 2104,
+      "max": 2438
+     },
+     "effective": {
+      "avg": 2647.37386
+     }
+    },
+    {
+     "id": 24,
+     "name": "Rage of the Skies",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.69375
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 1121,
+      "avg": 1357,
+      "max": 1593
+     },
+     "effective": {
+      "avg": 1693.68916
+     }
+    },
+    {
+     "id": 26,
+     "name": "Great Death Beam (Central)",
+     "raw": {
+      "min": 1362,
+      "avg": 1531,
+      "max": 1699
+     },
+     "effective": {
+      "avg": 2889.68256
+     }
+    },
+    {
+     "id": 91,
+     "name": "Great Death Beam (Stage 1 Sides)",
+     "raw": {
+      "min": 341,
+      "avg": 383,
+      "max": 425
+     },
+     "effective": {
+      "avg": 723.07798
+     }
+    },
+    {
+     "id": 92,
+     "name": "Great Death Beam (Stage 2 Sides)",
+     "raw": {
+      "min": 545,
+      "avg": 613,
+      "max": 680
+     },
+     "effective": {
+      "avg": 1156.92477
+     }
+    },
+    {
+     "id": 93,
+     "name": "Great Death Beam (Stage 3 Sides)",
+     "raw": {
+      "min": 954,
+      "avg": 1072,
+      "max": 1190
+     },
+     "effective": {
+      "avg": 2023.30367
+     }
+    },
+    {
+     "id": 25,
+     "name": "Great Energy Beam (Central)",
+     "raw": {
+      "min": 1323,
+      "avg": 1524,
+      "max": 1724
+     },
+     "effective": {
+      "avg": 1902.12401
+     }
+    },
+    {
+     "id": 94,
+     "name": "Great Energy Beam (Stage 1 Sides)",
+     "raw": {
+      "min": 331,
+      "avg": 381,
+      "max": 431
+     },
+     "effective": {
+      "avg": 475.531
+     }
+    },
+    {
+     "id": 95,
+     "name": "Great Energy Beam (Stage 2 Sides)",
+     "raw": {
+      "min": 530,
+      "avg": 610,
+      "max": 690
+     },
+     "effective": {
+      "avg": 761.34885
+     }
+    },
+    {
+     "id": 96,
+     "name": "Great Energy Beam (Stage 3 Sides)",
+     "raw": {
+      "min": 927,
+      "avg": 1067,
+      "max": 1207
+     },
+     "effective": {
+      "avg": 1331.73643
+     }
+    },
+    {
+     "id": 29,
+     "name": "Fire Wave",
+     "raw": {
+      "min": null,
+      "avg": 615,
+      "max": null
+     },
+     "effective": {
+      "avg": 767.58941
+     }
+    },
+    {
+     "id": 30,
+     "name": "Strong Flame Strike",
+     "raw": {
+      "min": null,
+      "avg": 1184,
+      "max": null
+     },
+     "effective": {
+      "avg": 1477.76564
+     }
+    },
+    {
+     "id": 31,
+     "name": "Strong Energy Strike",
+     "raw": {
+      "min": null,
+      "avg": 1184,
+      "max": null
+     },
+     "effective": {
+      "avg": 1477.76564
+     }
+    },
+    {
+     "id": 32,
+     "name": "Ultimate Flame Strike",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.69375
+     }
+    },
+    {
+     "id": 33,
+     "name": "Ultimate Energy Strike",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.69375
+     }
+    },
+    {
+     "id": 34,
+     "name": "Death Strike",
+     "raw": {
+      "min": 583,
+      "avg": 650,
+      "max": 718
+     },
+     "effective": {
+      "avg": 854.54671
+     }
+    },
+    {
+     "id": 68,
+     "name": "Flame Strike",
+     "raw": {
+      "min": 582,
+      "avg": 649,
+      "max": 715
+     },
+     "effective": {
+      "avg": 810.02525
+     }
+    },
+    {
+     "id": 69,
+     "name": "Energy Strike",
+     "raw": {
+      "min": 582,
+      "avg": 649,
+      "max": 715
+     },
+     "effective": {
+      "avg": 810.02525
+     }
+    },
+    {
+     "id": 70,
+     "name": "Ice Strike",
+     "raw": {
+      "min": 580,
+      "avg": 647,
+      "max": 713
+     },
+     "effective": {
+      "avg": 807.52903
+     }
+    },
+    {
+     "id": 71,
+     "name": "Terra Strike",
+     "raw": {
+      "min": 580,
+      "avg": 647,
+      "max": 713
+     },
+     "effective": {
+      "avg": 807.52903
+     }
+    },
+    {
+     "id": 35,
+     "name": "Energy Beam (Central)",
+     "raw": {
+      "min": null,
+      "avg": 749,
+      "max": null
+     },
+     "effective": {
+      "avg": 934.83654
+     }
+    },
+    {
+     "id": 97,
+     "name": "Energy Beam (Stage 1 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 188,
+      "max": null
+     },
+     "effective": {
+      "avg": 234.64522
+     }
+    },
+    {
+     "id": 98,
+     "name": "Energy Beam (Stage 2 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 300,
+      "max": null
+     },
+     "effective": {
+      "avg": 374.43386
+     }
+    },
+    {
+     "id": 99,
+     "name": "Energy Beam (Stage 3 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 525,
+      "max": null
+     },
+     "effective": {
+      "avg": 655.25926
+     }
+    },
+    {
+     "id": 36,
+     "name": "Lightning",
+     "raw": {
+      "min": null,
+      "avg": 1083,
+      "max": null
+     },
+     "effective": {
+      "avg": 1351.70624
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 614,
+      "avg": 747,
+      "max": 880
+     },
+     "effective": {
+      "avg": 664.47169
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 647,
+      "avg": 747,
+      "max": 846
+     },
+     "effective": {
+      "avg": 619.64789
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 649,
+      "avg": 749,
+      "max": 849
+     },
+     "effective": {
+      "avg": 854.84735
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 481,
+      "avg": 547,
+      "max": 614
+     },
+     "effective": {
+      "avg": 509.54435
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 481,
+      "avg": 548,
+      "max": 615
+     },
+     "effective": {
+      "avg": 567.74823
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 414,
+      "avg": 448,
+      "max": 481
+     },
+     "effective": {
+      "avg": 464.14453
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 1,
+  "build": "B",
+  "status": 200,
+  "ms": 252,
+  "stats": {
+   "vocation": "sorcerer",
+   "level": 1825,
+   "bonus": 45,
+   "skill": 10,
+   "magicLevel": 160,
+   "critChance": 10,
+   "critDamage": 64,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 125,
+   "axe": 10,
+   "club": 10,
+   "sword": 10,
+   "fist": 10,
+   "distance": 10,
+   "shielding": 10,
+   "hitPoints": 10070,
+   "manaPoints": 59400,
+   "stanceIds": [
+    7
+   ]
+  },
+  "request": {
+   "stats": {
+    "vocation": "sorcerer",
+    "level": 1825,
+    "bonus": 45,
+    "skill": 10,
+    "magicLevel": 160,
+    "critChance": 10,
+    "critDamage": 64,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 125,
+    "axe": 10,
+    "club": 10,
+    "sword": 10,
+    "fist": 10,
+    "distance": 10,
+    "shielding": 10,
+    "hitPoints": 10070,
+    "manaPoints": 59400,
+    "stanceIds": [
+     7
+    ]
+   },
+   "weapon": {
+    "id": 841,
+    "shieldId": 49
+   },
+   "perks": [
+    {
+     "id": 26,
+     "value": 2
+    },
+    {
+     "id": 91,
+     "value": 8
+    },
+    {
+     "id": 85,
+     "value": 8
+    },
+    {
+     "id": 251,
+     "value": 8
+    },
+    {
+     "id": 96,
+     "value": 7
+    },
+    {
+     "id": 99,
+     "value": 7
+    },
+    {
+     "id": 35,
+     "value": 1
+    },
+    {
+     "id": 32,
+     "value": 1
+    },
+    {
+     "id": 250,
+     "value": 5
+    },
+    {
+     "id": 252,
+     "value": 2.5
+    },
+    {
+     "id": 274,
+     "value": 4
+    },
+    {
+     "id": 242,
+     "value": 6
+    },
+    {
+     "id": 90,
+     "value": 5
+    },
+    {
+     "id": 93,
+     "value": 5
+    },
+    {
+     "id": 250,
+     "value": 12
+    },
+    {
+     "id": 250,
+     "value": 10
+    },
+    {
+     "id": 265,
+     "value": 2
+    },
+    {
+     "id": 273,
+     "value": 26
+    }
+   ],
+   "rotation": [
+    {
+     "id": 26,
+     "targets": 2.44,
+     "ratio": 10
+    },
+    {
+     "id": 93,
+     "targets": 3.44,
+     "ratio": 10
+    },
+    {
+     "id": 21,
+     "targets": 6.4,
+     "ratio": 8
+    },
+    {
+     "id": 85,
+     "targets": 5.9,
+     "ratio": 8
+    },
+    {
+     "id": 23,
+     "targets": 13.7,
+     "ratio": 2
+    }
+   ],
+   "targets": [
+    {
+     "id": 454,
+     "ratio": 2.22366,
+     "charmId": 5,
+     "charmTier": 2
+    },
+    {
+     "id": 201,
+     "ratio": 2.0354,
+     "charmId": 4,
+     "charmTier": 2
+    },
+    {
+     "id": 554,
+     "ratio": 1.75261,
+     "charmId": 11,
+     "charmTier": 2
+    },
+    {
+     "id": 405,
+     "ratio": 1.24104,
+     "charmId": 7,
+     "charmTier": 2
+    },
+    {
+     "id": 219,
+     "ratio": 1.12209,
+     "charmId": 1,
+     "charmTier": 2
+    },
+    {
+     "id": 673,
+     "ratio": 1.03367,
+     "charmId": 10,
+     "charmTier": 2
+    },
+    {
+     "id": 491,
+     "ratio": 0.59052,
+     "charmId": 9,
+     "charmTier": 2
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 14826.20773,
+    "effectiveDamagePerHit": 2112.3779,
+    "damageFromCharms": 1007.30391
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": null,
+      "avg": 118,
+      "max": null
+     },
+     "effective": {
+      "avg": 147.27799
+     }
+    },
+    {
+     "id": 85,
+     "name": "Death Echo",
+     "raw": {
+      "min": 1481,
+      "avg": 1500,
+      "max": 1521
+     },
+     "effective": {
+      "avg": 2041.73946
+     }
+    },
+    {
+     "id": 21,
+     "name": "Energy Wave",
+     "raw": {
+      "min": 1083,
+      "avg": 1351,
+      "max": 1619
+     },
+     "effective": {
+      "avg": 1699.91371
+     }
+    },
+    {
+     "id": 22,
+     "name": "Great Fire Wave",
+     "raw": {
+      "min": 849,
+      "avg": 1017,
+      "max": 1184
+     },
+     "effective": {
+      "avg": 1269.3366
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 548,
+      "avg": 682,
+      "max": 816
+     },
+     "effective": {
+      "avg": 778.3826
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 547,
+      "avg": 680,
+      "max": 813
+     },
+     "effective": {
+      "avg": 564.0728
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 548,
+      "avg": 682,
+      "max": 816
+     },
+     "effective": {
+      "avg": 706.58034
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 547,
+      "avg": 680,
+      "max": 813
+     },
+     "effective": {
+      "avg": 633.44026
+     }
+    },
+    {
+     "id": 23,
+     "name": "Hell's Core",
+     "raw": {
+      "min": 1769,
+      "avg": 2104,
+      "max": 2438
+     },
+     "effective": {
+      "avg": 2647.38597
+     }
+    },
+    {
+     "id": 24,
+     "name": "Rage of the Skies",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.70375
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 1121,
+      "avg": 1357,
+      "max": 1593
+     },
+     "effective": {
+      "avg": 1693.69691
+     }
+    },
+    {
+     "id": 26,
+     "name": "Great Death Beam (Central)",
+     "raw": {
+      "min": 1295,
+      "avg": 1464,
+      "max": 1632
+     },
+     "effective": {
+      "avg": 2763.48525
+     }
+    },
+    {
+     "id": 91,
+     "name": "Great Death Beam (Stage 1 Sides)",
+     "raw": {
+      "min": 324,
+      "avg": 366,
+      "max": 408
+     },
+     "effective": {
+      "avg": 691.52866
+     }
+    },
+    {
+     "id": 92,
+     "name": "Great Death Beam (Stage 2 Sides)",
+     "raw": {
+      "min": 518,
+      "avg": 586,
+      "max": 653
+     },
+     "effective": {
+      "avg": 1105.65704
+     }
+    },
+    {
+     "id": 93,
+     "name": "Great Death Beam (Stage 3 Sides)",
+     "raw": {
+      "min": 907,
+      "avg": 1025,
+      "max": 1143
+     },
+     "effective": {
+      "avg": 1935.22849
+     }
+    },
+    {
+     "id": 25,
+     "name": "Great Energy Beam (Central)",
+     "raw": {
+      "min": 1256,
+      "avg": 1457,
+      "max": 1658
+     },
+     "effective": {
+      "avg": 1818.50877
+     }
+    },
+    {
+     "id": 94,
+     "name": "Great Energy Beam (Stage 1 Sides)",
+     "raw": {
+      "min": 314,
+      "avg": 365,
+      "max": 415
+     },
+     "effective": {
+      "avg": 455.56328
+     }
+    },
+    {
+     "id": 95,
+     "name": "Great Energy Beam (Stage 2 Sides)",
+     "raw": {
+      "min": 503,
+      "avg": 583,
+      "max": 664
+     },
+     "effective": {
+      "avg": 727.65313
+     }
+    },
+    {
+     "id": 96,
+     "name": "Great Energy Beam (Stage 3 Sides)",
+     "raw": {
+      "min": 880,
+      "avg": 1020,
+      "max": 1161
+     },
+     "effective": {
+      "avg": 1273.08095
+     }
+    },
+    {
+     "id": 29,
+     "name": "Fire Wave",
+     "raw": {
+      "min": null,
+      "avg": 615,
+      "max": null
+     },
+     "effective": {
+      "avg": 767.59293
+     }
+    },
+    {
+     "id": 30,
+     "name": "Strong Flame Strike",
+     "raw": {
+      "min": null,
+      "avg": 1184,
+      "max": null
+     },
+     "effective": {
+      "avg": 1477.7724
+     }
+    },
+    {
+     "id": 31,
+     "name": "Strong Energy Strike",
+     "raw": {
+      "min": null,
+      "avg": 1184,
+      "max": null
+     },
+     "effective": {
+      "avg": 1477.7724
+     }
+    },
+    {
+     "id": 32,
+     "name": "Ultimate Flame Strike",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.70375
+     }
+    },
+    {
+     "id": 33,
+     "name": "Ultimate Energy Strike",
+     "raw": {
+      "min": null,
+      "avg": 1752,
+      "max": null
+     },
+     "effective": {
+      "avg": 2186.70375
+     }
+    },
+    {
+     "id": 34,
+     "name": "Death Strike",
+     "raw": {
+      "min": 583,
+      "avg": 650,
+      "max": 718
+     },
+     "effective": {
+      "avg": 854.55063
+     }
+    },
+    {
+     "id": 68,
+     "name": "Flame Strike",
+     "raw": {
+      "min": 582,
+      "avg": 649,
+      "max": 715
+     },
+     "effective": {
+      "avg": 810.02896
+     }
+    },
+    {
+     "id": 69,
+     "name": "Energy Strike",
+     "raw": {
+      "min": 582,
+      "avg": 649,
+      "max": 715
+     },
+     "effective": {
+      "avg": 810.02896
+     }
+    },
+    {
+     "id": 70,
+     "name": "Ice Strike",
+     "raw": {
+      "min": 580,
+      "avg": 647,
+      "max": 713
+     },
+     "effective": {
+      "avg": 807.53272
+     }
+    },
+    {
+     "id": 71,
+     "name": "Terra Strike",
+     "raw": {
+      "min": 580,
+      "avg": 647,
+      "max": 713
+     },
+     "effective": {
+      "avg": 807.53272
+     }
+    },
+    {
+     "id": 35,
+     "name": "Energy Beam (Central)",
+     "raw": {
+      "min": null,
+      "avg": 749,
+      "max": null
+     },
+     "effective": {
+      "avg": 934.84082
+     }
+    },
+    {
+     "id": 97,
+     "name": "Energy Beam (Stage 1 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 188,
+      "max": null
+     },
+     "effective": {
+      "avg": 234.64629
+     }
+    },
+    {
+     "id": 98,
+     "name": "Energy Beam (Stage 2 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 300,
+      "max": null
+     },
+     "effective": {
+      "avg": 374.43557
+     }
+    },
+    {
+     "id": 99,
+     "name": "Energy Beam (Stage 3 Sides)",
+     "raw": {
+      "min": null,
+      "avg": 525,
+      "max": null
+     },
+     "effective": {
+      "avg": 655.26225
+     }
+    },
+    {
+     "id": 36,
+     "name": "Lightning",
+     "raw": {
+      "min": null,
+      "avg": 1083,
+      "max": null
+     },
+     "effective": {
+      "avg": 1351.71242
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 614,
+      "avg": 747,
+      "max": 880
+     },
+     "effective": {
+      "avg": 664.47461
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 647,
+      "avg": 747,
+      "max": 846
+     },
+     "effective": {
+      "avg": 619.65056
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 649,
+      "avg": 749,
+      "max": 849
+     },
+     "effective": {
+      "avg": 854.85127
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 481,
+      "avg": 547,
+      "max": 614
+     },
+     "effective": {
+      "avg": 509.5468
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 481,
+      "avg": 548,
+      "max": 615
+     },
+     "effective": {
+      "avg": 567.75077
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 414,
+      "avg": 448,
+      "max": 481
+     },
+     "effective": {
+      "avg": 464.14662
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 2,
+  "build": "A",
+  "status": 200,
+  "ms": 237,
+  "stats": {
+   "vocation": "knight",
+   "level": 1089,
+   "bonus": 19,
+   "skill": 155,
+   "magicLevel": 12,
+   "critChance": 10,
+   "critDamage": 58,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 12,
+   "axe": 155,
+   "club": 28,
+   "sword": 28,
+   "fist": 28,
+   "distance": 10,
+   "shielding": 11,
+   "hitPoints": 17450,
+   "manaPoints": 5645
+  },
+  "request": {
+   "stats": {
+    "vocation": "knight",
+    "level": 1089,
+    "bonus": 19,
+    "skill": 155,
+    "magicLevel": 12,
+    "critChance": 10,
+    "critDamage": 58,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 12,
+    "axe": 155,
+    "club": 28,
+    "sword": 28,
+    "fist": 28,
+    "distance": 10,
+    "shielding": 11,
+    "hitPoints": 17450,
+    "manaPoints": 5645
+   },
+   "weapon": {
+    "id": 839,
+    "shieldId": 85
+   },
+   "perks": [
+    {
+     "id": 238,
+     "value": 2.5
+    },
+    {
+     "id": 51,
+     "value": 12
+    },
+    {
+     "id": 1,
+     "value": 2
+    },
+    {
+     "id": 275,
+     "value": 5
+    },
+    {
+     "id": 242,
+     "value": 6
+    },
+    {
+     "id": 54,
+     "value": 40
+    },
+    {
+     "id": 51,
+     "value": 12.5
+    },
+    {
+     "id": 249,
+     "value": 2
+    },
+    {
+     "id": 45,
+     "value": 5
+    },
+    {
+     "id": 46,
+     "value": 10
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 1,
+     "ratio": 1
+    },
+    {
+     "id": 2,
+     "targets": 6,
+     "ratio": 10
+    },
+    {
+     "id": 5,
+     "targets": 3,
+     "ratio": 10
+    },
+    {
+     "id": 4,
+     "targets": 6.22,
+     "ratio": 9
+    },
+    {
+     "id": 7,
+     "targets": 0,
+     "ratio": 1
+    },
+    {
+     "id": 6,
+     "targets": 3,
+     "ratio": 1
+    }
+   ],
+   "targets": [
+    {
+     "id": 140,
+     "ratio": 5.09768,
+     "charmId": 9,
+     "charmTier": 2
+    },
+    {
+     "id": 138,
+     "ratio": 2.61046,
+     "charmId": 10,
+     "charmTier": 2
+    },
+    {
+     "id": 133,
+     "ratio": 2.27186,
+     "charmId": 7,
+     "charmTier": 2
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 6947.41097,
+    "effectiveDamagePerHit": 1008.2847,
+    "damageFromCharms": 931.98445
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 412,
+      "avg": 608,
+      "max": 1000
+     },
+     "effective": {
+      "avg": 724.89579
+     }
+    },
+    {
+     "id": 2,
+     "name": "Fierce Berserk",
+     "raw": {
+      "min": 879,
+      "avg": 1110,
+      "max": 1341
+     },
+     "effective": {
+      "avg": 1275.04468
+     }
+    },
+    {
+     "id": 5,
+     "name": "Front Sweep",
+     "raw": {
+      "min": 1067,
+      "avg": 1252,
+      "max": 1437
+     },
+     "effective": {
+      "avg": 1435.57701
+     }
+    },
+    {
+     "id": 3,
+     "name": "Berserk",
+     "raw": {
+      "min": 513,
+      "avg": 624,
+      "max": 734
+     },
+     "effective": {
+      "avg": 691.61749
+     }
+    },
+    {
+     "id": 4,
+     "name": "Groundshaker",
+     "raw": {
+      "min": 506,
+      "avg": 590,
+      "max": 673
+     },
+     "effective": {
+      "avg": 653.2427
+     }
+    },
+    {
+     "id": 6,
+     "name": "Executioner's Throw (No Bonus)",
+     "raw": {
+      "min": 725,
+      "avg": 771,
+      "max": 818
+     },
+     "effective": {
+      "avg": 859.13487
+     }
+    },
+    {
+     "id": 7,
+     "name": "Executioner's Throw (Stage 1)",
+     "raw": {
+      "min": 1450,
+      "avg": 1542,
+      "max": 1636
+     },
+     "effective": {
+      "avg": 1790.78441
+     }
+    },
+    {
+     "id": 8,
+     "name": "Executioner's Throw (Stage 2)",
+     "raw": {
+      "min": 1632,
+      "avg": 1735,
+      "max": 1841
+     },
+     "effective": {
+      "avg": 2027.30733
+     }
+    },
+    {
+     "id": 9,
+     "name": "Executioner's Throw (Stage 3)",
+     "raw": {
+      "min": 1813,
+      "avg": 1928,
+      "max": 2045
+     },
+     "effective": {
+      "avg": 2263.71027
+     }
+    },
+    {
+     "id": 90,
+     "name": "Shield Slam",
+     "raw": {
+      "min": 261,
+      "avg": 263,
+      "max": 264
+     },
+     "effective": {
+      "avg": 195.37668
+     }
+    },
+    {
+     "id": 89,
+     "name": "Shield Bash",
+     "raw": {
+      "min": 264,
+      "avg": 265,
+      "max": 267
+     },
+     "effective": {
+      "avg": 198.73628
+     }
+    },
+    {
+     "id": 10,
+     "name": "Annihilation",
+     "raw": {
+      "min": 1002,
+      "avg": 1372,
+      "max": 1742
+     },
+     "effective": {
+      "avg": 1582.6812
+     }
+    },
+    {
+     "id": 11,
+     "name": "Brutal Strike",
+     "raw": {
+      "min": 485,
+      "avg": 577,
+      "max": 670
+     },
+     "effective": {
+      "avg": 638.73246
+     }
+    },
+    {
+     "id": 12,
+     "name": "Whirlwind Throw",
+     "raw": {
+      "min": 430,
+      "avg": 513,
+      "max": 596
+     },
+     "effective": {
+      "avg": 567.3071
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 238,
+      "avg": 253,
+      "max": 268
+     },
+     "effective": {
+      "avg": 249.19056
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 238,
+      "avg": 253,
+      "max": 268
+     },
+     "effective": {
+      "avg": 298.5084
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 238,
+      "avg": 253,
+      "max": 268
+     },
+     "effective": {
+      "avg": 232.75129
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 238,
+      "avg": 253,
+      "max": 268
+     },
+     "effective": {
+      "avg": 313.1725
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 246,
+      "avg": 260,
+      "max": 275
+     },
+     "effective": {
+      "avg": 193.13695
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 300,
+      "avg": 326,
+      "max": 352
+     },
+     "effective": {
+      "avg": 344.1809
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 249,
+      "avg": 260,
+      "max": 271
+     },
+     "effective": {
+      "avg": 256.08516
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 249,
+      "avg": 260,
+      "max": 271
+     },
+     "effective": {
+      "avg": 306.76752
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 231,
+      "avg": 238,
+      "max": 246
+     },
+     "effective": {
+      "avg": 294.60496
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 231,
+      "avg": 238,
+      "max": 246
+     },
+     "effective": {
+      "avg": 218.9518
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 224,
+      "avg": 227,
+      "max": 231
+     },
+     "effective": {
+      "avg": 208.83218
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 2,
+  "build": "B",
+  "status": 200,
+  "ms": 238,
+  "stats": {
+   "vocation": "knight",
+   "level": 1089,
+   "bonus": 23,
+   "skill": 155,
+   "magicLevel": 12,
+   "critChance": 10,
+   "critDamage": 58,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 12,
+   "axe": 155,
+   "club": 28,
+   "sword": 28,
+   "fist": 28,
+   "distance": 10,
+   "shielding": 11,
+   "hitPoints": 18050,
+   "manaPoints": 5845
+  },
+  "request": {
+   "stats": {
+    "vocation": "knight",
+    "level": 1089,
+    "bonus": 23,
+    "skill": 155,
+    "magicLevel": 12,
+    "critChance": 10,
+    "critDamage": 58,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 12,
+    "axe": 155,
+    "club": 28,
+    "sword": 28,
+    "fist": 28,
+    "distance": 10,
+    "shielding": 11,
+    "hitPoints": 18050,
+    "manaPoints": 5845
+   },
+   "weapon": {
+    "id": 839,
+    "shieldId": 85
+   },
+   "perks": [
+    {
+     "id": 238,
+     "value": 2.5
+    },
+    {
+     "id": 51,
+     "value": 12
+    },
+    {
+     "id": 1,
+     "value": 2
+    },
+    {
+     "id": 275,
+     "value": 5
+    },
+    {
+     "id": 242,
+     "value": 6
+    },
+    {
+     "id": 54,
+     "value": 40
+    },
+    {
+     "id": 51,
+     "value": 12.5
+    },
+    {
+     "id": 249,
+     "value": 2
+    },
+    {
+     "id": 46,
+     "value": 20
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 1,
+     "ratio": 1
+    },
+    {
+     "id": 2,
+     "targets": 6,
+     "ratio": 10
+    },
+    {
+     "id": 5,
+     "targets": 3,
+     "ratio": 10
+    },
+    {
+     "id": 4,
+     "targets": 6,
+     "ratio": 9
+    },
+    {
+     "id": 8,
+     "targets": 0,
+     "ratio": 1
+    },
+    {
+     "id": 6,
+     "targets": 4,
+     "ratio": 1
+    }
+   ],
+   "targets": [
+    {
+     "id": 140,
+     "ratio": 5.09768,
+     "charmId": 9,
+     "charmTier": 2
+    },
+    {
+     "id": 138,
+     "ratio": 2.61046,
+     "charmId": 10,
+     "charmTier": 2
+    },
+    {
+     "id": 133,
+     "ratio": 2.27186,
+     "charmId": 7,
+     "charmTier": 2
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 6873.86682,
+    "effectiveDamagePerHit": 1002.3024,
+    "damageFromCharms": 926.8726
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 416,
+      "avg": 612,
+      "max": 1004
+     },
+     "effective": {
+      "avg": 729.44236
+     }
+    },
+    {
+     "id": 2,
+     "name": "Fierce Berserk",
+     "raw": {
+      "min": 840,
+      "avg": 1071,
+      "max": 1302
+     },
+     "effective": {
+      "avg": 1239.00316
+     }
+    },
+    {
+     "id": 5,
+     "name": "Front Sweep",
+     "raw": {
+      "min": 1071,
+      "avg": 1256,
+      "max": 1441
+     },
+     "effective": {
+      "avg": 1440.46356
+     }
+    },
+    {
+     "id": 3,
+     "name": "Berserk",
+     "raw": {
+      "min": 517,
+      "avg": 628,
+      "max": 738
+     },
+     "effective": {
+      "avg": 696.12955
+     }
+    },
+    {
+     "id": 4,
+     "name": "Groundshaker",
+     "raw": {
+      "min": 510,
+      "avg": 594,
+      "max": 677
+     },
+     "effective": {
+      "avg": 657.72932
+     }
+    },
+    {
+     "id": 6,
+     "name": "Executioner's Throw (No Bonus)",
+     "raw": {
+      "min": 729,
+      "avg": 775,
+      "max": 822
+     },
+     "effective": {
+      "avg": 863.76897
+     }
+    },
+    {
+     "id": 7,
+     "name": "Executioner's Throw (Stage 1)",
+     "raw": {
+      "min": 1458,
+      "avg": 1550,
+      "max": 1644
+     },
+     "effective": {
+      "avg": 1800.58765
+     }
+    },
+    {
+     "id": 8,
+     "name": "Executioner's Throw (Stage 2)",
+     "raw": {
+      "min": 1641,
+      "avg": 1744,
+      "max": 1850
+     },
+     "effective": {
+      "avg": 2038.336
+     }
+    },
+    {
+     "id": 9,
+     "name": "Executioner's Throw (Stage 3)",
+     "raw": {
+      "min": 1823,
+      "avg": 1938,
+      "max": 2055
+     },
+     "effective": {
+      "avg": 2275.96437
+     }
+    },
+    {
+     "id": 90,
+     "name": "Shield Slam",
+     "raw": {
+      "min": 265,
+      "avg": 267,
+      "max": 268
+     },
+     "effective": {
+      "avg": 199.85622
+     }
+    },
+    {
+     "id": 89,
+     "name": "Shield Bash",
+     "raw": {
+      "min": 268,
+      "avg": 269,
+      "max": 271
+     },
+     "effective": {
+      "avg": 203.21583
+     }
+    },
+    {
+     "id": 10,
+     "name": "Annihilation",
+     "raw": {
+      "min": 1006,
+      "avg": 1376,
+      "max": 1746
+     },
+     "effective": {
+      "avg": 1587.56809
+     }
+    },
+    {
+     "id": 11,
+     "name": "Brutal Strike",
+     "raw": {
+      "min": 489,
+      "avg": 581,
+      "max": 674
+     },
+     "effective": {
+      "avg": 643.21272
+     }
+    },
+    {
+     "id": 12,
+     "name": "Whirlwind Throw",
+     "raw": {
+      "min": 434,
+      "avg": 517,
+      "max": 600
+     },
+     "effective": {
+      "avg": 571.75581
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 242,
+      "avg": 257,
+      "max": 272
+     },
+     "effective": {
+      "avg": 253.13059
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 242,
+      "avg": 257,
+      "max": 272
+     },
+     "effective": {
+      "avg": 303.2282
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 242,
+      "avg": 257,
+      "max": 272
+     },
+     "effective": {
+      "avg": 236.43139
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 242,
+      "avg": 257,
+      "max": 272
+     },
+     "effective": {
+      "avg": 318.12416
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 250,
+      "avg": 264,
+      "max": 279
+     },
+     "effective": {
+      "avg": 197.61648
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 304,
+      "avg": 330,
+      "max": 356
+     },
+     "effective": {
+      "avg": 348.40439
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 253,
+      "avg": 264,
+      "max": 275
+     },
+     "effective": {
+      "avg": 260.0252
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 253,
+      "avg": 264,
+      "max": 275
+     },
+     "effective": {
+      "avg": 311.48733
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 235,
+      "avg": 242,
+      "max": 250
+     },
+     "effective": {
+      "avg": 299.5566
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 235,
+      "avg": 242,
+      "max": 250
+     },
+     "effective": {
+      "avg": 222.63189
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 228,
+      "avg": 231,
+      "max": 235
+     },
+     "effective": {
+      "avg": 212.51226
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 3,
+  "build": "A",
+  "status": 200,
+  "ms": 224,
+  "stats": {
+   "vocation": "paladin",
+   "level": 990,
+   "bonus": 23,
+   "skill": 144,
+   "magicLevel": 39,
+   "critChance": 12,
+   "critDamage": 72,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 36,
+   "axe": 10,
+   "club": 10,
+   "sword": 10,
+   "fist": 10,
+   "distance": 144,
+   "shielding": 10,
+   "hitPoints": 10705,
+   "manaPoints": 15270
+  },
+  "request": {
+   "stats": {
+    "vocation": "paladin",
+    "level": 990,
+    "bonus": 23,
+    "skill": 144,
+    "magicLevel": 39,
+    "critChance": 12,
+    "critDamage": 72,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 36,
+    "axe": 10,
+    "club": 10,
+    "sword": 10,
+    "fist": 10,
+    "distance": 144,
+    "shielding": 10,
+    "hitPoints": 10705,
+    "manaPoints": 15270
+   },
+   "weapon": {
+    "id": 227,
+    "ammoId": 27
+   },
+   "perks": [
+    {
+     "id": 38,
+     "value": 11
+    },
+    {
+     "id": 69,
+     "value": 4
+    },
+    {
+     "id": 17,
+     "value": 10
+    },
+    {
+     "id": 70,
+     "value": 10
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 6,
+     "ratio": 1
+    },
+    {
+     "id": 84,
+     "targets": 6.5,
+     "ratio": 15
+    },
+    {
+     "id": 13,
+     "targets": 7.3,
+     "ratio": 12
+    },
+    {
+     "id": 15,
+     "targets": 7.5,
+     "ratio": 3
+    }
+   ],
+   "targets": [
+    {
+     "id": 533,
+     "ratio": 2.7077
+    },
+    {
+     "id": 503,
+     "ratio": 2.21889
+    },
+    {
+     "id": 49,
+     "ratio": 1.68058
+    },
+    {
+     "id": 672,
+     "ratio": 1.39282
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 7052.37899,
+    "effectiveDamagePerHit": 545.84977,
+    "damageFromCharms": 0
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 299,
+      "avg": 394,
+      "max": 584
+     },
+     "effective": {
+      "avg": 465.73573
+     }
+    },
+    {
+     "id": 13,
+     "name": "Divine Caldera",
+     "raw": {
+      "min": 524,
+      "avg": 569,
+      "max": 614
+     },
+     "effective": {
+      "avg": 632.61651
+     }
+    },
+    {
+     "id": 14,
+     "name": "Divine Grenade (Stage 1)",
+     "raw": {
+      "min": 533,
+      "avg": 645,
+      "max": 758
+     },
+     "effective": {
+      "avg": 709.27916
+     }
+    },
+    {
+     "id": 15,
+     "name": "Divine Grenade (Stage 2)",
+     "raw": {
+      "min": 600,
+      "avg": 713,
+      "max": 825
+     },
+     "effective": {
+      "avg": 784.05588
+     }
+    },
+    {
+     "id": 16,
+     "name": "Divine Grenade (Stage 3)",
+     "raw": {
+      "min": 668,
+      "avg": 780,
+      "max": 893
+     },
+     "effective": {
+      "avg": 857.73294
+     }
+    },
+    {
+     "id": 83,
+     "name": "Ethereal Barrage",
+     "raw": {
+      "min": 525,
+      "avg": 550,
+      "max": 575
+     },
+     "effective": {
+      "avg": 291.52038
+     }
+    },
+    {
+     "id": 84,
+     "name": "Divine Barrage",
+     "raw": {
+      "min": 488,
+      "avg": 510,
+      "max": 533
+     },
+     "effective": {
+      "avg": 560.82538
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 258,
+      "avg": 294,
+      "max": 330
+     },
+     "effective": {
+      "avg": 349.47293
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 258,
+      "avg": 294,
+      "max": 330
+     },
+     "effective": {
+      "avg": 222.87406
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 258,
+      "avg": 294,
+      "max": 330
+     },
+     "effective": {
+      "avg": 347.52869
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 258,
+      "avg": 294,
+      "max": 330
+     },
+     "effective": {
+      "avg": 159.54581
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 412,
+      "avg": 475,
+      "max": 538
+     },
+     "effective": {
+      "avg": 475.41826
+     }
+    },
+    {
+     "id": 17,
+     "name": "Strong Ethereal Spear",
+     "raw": {
+      "min": 372,
+      "avg": 411,
+      "max": 450
+     },
+     "effective": {
+      "avg": 196.57115
+     }
+    },
+    {
+     "id": 18,
+     "name": "Ethereal Spear",
+     "raw": {
+      "min": 318,
+      "avg": 343,
+      "max": 368
+     },
+     "effective": {
+      "avg": 150.12117
+     }
+    },
+    {
+     "id": 19,
+     "name": "Divine Missile",
+     "raw": {
+      "min": 319,
+      "avg": 353,
+      "max": 386
+     },
+     "effective": {
+      "avg": 388.17914
+     }
+    },
+    {
+     "id": 20,
+     "name": "Holy Missile Rune",
+     "raw": {
+      "min": 305,
+      "avg": 361,
+      "max": 417
+     },
+     "effective": {
+      "avg": 396.9764
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 276,
+      "avg": 312,
+      "max": 348
+     },
+     "effective": {
+      "avg": 128.94544
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 285,
+      "avg": 312,
+      "max": 339
+     },
+     "effective": {
+      "avg": 370.86923
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 285,
+      "avg": 312,
+      "max": 339
+     },
+     "effective": {
+      "avg": 236.51941
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 240,
+      "avg": 258,
+      "max": 276
+     },
+     "effective": {
+      "avg": 140.00959
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 240,
+      "avg": 258,
+      "max": 276
+     },
+     "effective": {
+      "avg": 304.97416
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 222,
+      "avg": 231,
+      "max": 240
+     },
+     "effective": {
+      "avg": 273.05826
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 3,
+  "build": "B",
+  "status": 200,
+  "ms": 225,
+  "stats": {
+   "vocation": "paladin",
+   "level": 990,
+   "bonus": 22,
+   "skill": 144,
+   "magicLevel": 39,
+   "critChance": 12,
+   "critDamage": 72,
+   "fatalChance": 0,
+   "transcendenceChance": 0,
+   "baseMagicLevel": 36,
+   "axe": 10,
+   "club": 10,
+   "sword": 10,
+   "fist": 10,
+   "distance": 144,
+   "shielding": 10,
+   "hitPoints": 10905,
+   "manaPoints": 15570
+  },
+  "request": {
+   "stats": {
+    "vocation": "paladin",
+    "level": 990,
+    "bonus": 22,
+    "skill": 144,
+    "magicLevel": 39,
+    "critChance": 12,
+    "critDamage": 72,
+    "fatalChance": 0,
+    "transcendenceChance": 0,
+    "baseMagicLevel": 36,
+    "axe": 10,
+    "club": 10,
+    "sword": 10,
+    "fist": 10,
+    "distance": 144,
+    "shielding": 10,
+    "hitPoints": 10905,
+    "manaPoints": 15570
+   },
+   "weapon": {
+    "id": 227,
+    "ammoId": 27
+   },
+   "perks": [
+    {
+     "id": 38,
+     "value": 11
+    },
+    {
+     "id": 69,
+     "value": 4
+    },
+    {
+     "id": 17,
+     "value": 10
+    },
+    {
+     "id": 246,
+     "value": 8
+    },
+    {
+     "id": 70,
+     "value": 10
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 6,
+     "ratio": 1
+    },
+    {
+     "id": 84,
+     "targets": 6.5,
+     "ratio": 15
+    },
+    {
+     "id": 13,
+     "targets": 7.3,
+     "ratio": 12
+    },
+    {
+     "id": 15,
+     "targets": 7.5,
+     "ratio": 3
+    }
+   ],
+   "targets": [
+    {
+     "id": 533,
+     "ratio": 2.7077
+    },
+    {
+     "id": 503,
+     "ratio": 2.21889
+    },
+    {
+     "id": 49,
+     "ratio": 1.68058
+    },
+    {
+     "id": 672,
+     "ratio": 1.39282
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 7119.84088,
+    "effectiveDamagePerHit": 551.07128,
+    "damageFromCharms": 0
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 298,
+      "avg": 393,
+      "max": 583
+     },
+     "effective": {
+      "avg": 464.55366
+     }
+    },
+    {
+     "id": 13,
+     "name": "Divine Caldera",
+     "raw": {
+      "min": 523,
+      "avg": 568,
+      "max": 613
+     },
+     "effective": {
+      "avg": 631.5047
+     }
+    },
+    {
+     "id": 14,
+     "name": "Divine Grenade (Stage 1)",
+     "raw": {
+      "min": 532,
+      "avg": 644,
+      "max": 757
+     },
+     "effective": {
+      "avg": 708.1795
+     }
+    },
+    {
+     "id": 15,
+     "name": "Divine Grenade (Stage 2)",
+     "raw": {
+      "min": 599,
+      "avg": 712,
+      "max": 824
+     },
+     "effective": {
+      "avg": 782.95622
+     }
+    },
+    {
+     "id": 16,
+     "name": "Divine Grenade (Stage 3)",
+     "raw": {
+      "min": 667,
+      "avg": 779,
+      "max": 892
+     },
+     "effective": {
+      "avg": 856.63328
+     }
+    },
+    {
+     "id": 83,
+     "name": "Ethereal Barrage",
+     "raw": {
+      "min": 524,
+      "avg": 549,
+      "max": 574
+     },
+     "effective": {
+      "avg": 290.8373
+     }
+    },
+    {
+     "id": 84,
+     "name": "Divine Barrage",
+     "raw": {
+      "min": 510,
+      "avg": 532,
+      "max": 555
+     },
+     "effective": {
+      "avg": 585.01785
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 257,
+      "avg": 293,
+      "max": 329
+     },
+     "effective": {
+      "avg": 348.28424
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 257,
+      "avg": 293,
+      "max": 329
+     },
+     "effective": {
+      "avg": 222.11599
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 257,
+      "avg": 293,
+      "max": 329
+     },
+     "effective": {
+      "avg": 346.34662
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 257,
+      "avg": 293,
+      "max": 329
+     },
+     "effective": {
+      "avg": 159.00314
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 411,
+      "avg": 474,
+      "max": 537
+     },
+     "effective": {
+      "avg": 474.41738
+     }
+    },
+    {
+     "id": 17,
+     "name": "Strong Ethereal Spear",
+     "raw": {
+      "min": 371,
+      "avg": 410,
+      "max": 449
+     },
+     "effective": {
+      "avg": 195.88806
+     }
+    },
+    {
+     "id": 18,
+     "name": "Ethereal Spear",
+     "raw": {
+      "min": 317,
+      "avg": 342,
+      "max": 367
+     },
+     "effective": {
+      "avg": 149.43808
+     }
+    },
+    {
+     "id": 19,
+     "name": "Divine Missile",
+     "raw": {
+      "min": 318,
+      "avg": 352,
+      "max": 385
+     },
+     "effective": {
+      "avg": 387.07948
+     }
+    },
+    {
+     "id": 20,
+     "name": "Holy Missile Rune",
+     "raw": {
+      "min": 304,
+      "avg": 360,
+      "max": 416
+     },
+     "effective": {
+      "avg": 395.87674
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 275,
+      "avg": 311,
+      "max": 347
+     },
+     "effective": {
+      "avg": 128.26235
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 284,
+      "avg": 311,
+      "max": 338
+     },
+     "effective": {
+      "avg": 369.68055
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 284,
+      "avg": 311,
+      "max": 338
+     },
+     "effective": {
+      "avg": 235.76134
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 239,
+      "avg": 257,
+      "max": 275
+     },
+     "effective": {
+      "avg": 139.46692
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 239,
+      "avg": 257,
+      "max": 275
+     },
+     "effective": {
+      "avg": 303.79209
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 221,
+      "avg": 230,
+      "max": 239
+     },
+     "effective": {
+      "avg": 271.87619
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 4,
+  "build": "A",
+  "status": 200,
+  "ms": 243,
+  "stats": {
+   "vocation": "knight",
+   "level": 770,
+   "bonus": 18,
+   "skill": 205,
+   "magicLevel": 11,
+   "critChance": 13,
+   "critDamage": 72,
+   "fatalChance": 1.14555,
+   "transcendenceChance": 0.48004,
+   "baseMagicLevel": 11,
+   "axe": 37,
+   "club": 37,
+   "sword": 205,
+   "fist": 37,
+   "distance": 10,
+   "shielding": 10,
+   "hitPoints": 12665,
+   "manaPoints": 4050
+  },
+  "request": {
+   "stats": {
+    "vocation": "knight",
+    "level": 770,
+    "bonus": 18,
+    "skill": 205,
+    "magicLevel": 11,
+    "critChance": 13,
+    "critDamage": 72,
+    "fatalChance": 1.14555,
+    "transcendenceChance": 0.48004,
+    "baseMagicLevel": 11,
+    "axe": 37,
+    "club": 37,
+    "sword": 205,
+    "fist": 37,
+    "distance": 10,
+    "shielding": 10,
+    "hitPoints": 12665,
+    "manaPoints": 4050
+   },
+   "weapon": {
+    "id": 598
+   },
+   "perks": [
+    {
+     "id": 46,
+     "value": 40
+    },
+    {
+     "id": 13,
+     "value": 10
+    },
+    {
+     "id": 54,
+     "value": 40
+    },
+    {
+     "id": 249,
+     "value": 1
+    },
+    {
+     "id": 45,
+     "value": 15
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 1,
+     "ratio": 1
+    },
+    {
+     "id": 2,
+     "targets": 5,
+     "ratio": 10.625
+    },
+    {
+     "id": 5,
+     "targets": 2.8,
+     "ratio": 10
+    },
+    {
+     "id": 3,
+     "targets": 5.14,
+     "ratio": 8.531
+    },
+    {
+     "id": 8,
+     "targets": 0,
+     "ratio": 0.844
+    },
+    {
+     "id": 6,
+     "targets": 4,
+     "ratio": 0.844
+    }
+   ],
+   "targets": [
+    {
+     "id": 112,
+     "ratio": 5.68822,
+     "charmId": 1,
+     "charmTier": 3
+    },
+    {
+     "id": 113,
+     "ratio": 2.40076,
+     "charmId": 2,
+     "charmTier": 3
+    },
+    {
+     "id": 114,
+     "ratio": 1.90101,
+     "charmId": 3,
+     "charmTier": 3
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 6874.76034,
+    "effectiveDamagePerHit": 1288.0553,
+    "damageFromCharms": 447.86722
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 420,
+      "avg": 678,
+      "max": 1193
+     },
+     "effective": {
+      "avg": 858.41885
+     }
+    },
+    {
+     "id": 2,
+     "name": "Fierce Berserk",
+     "raw": {
+      "min": 1165,
+      "avg": 1468,
+      "max": 1772
+     },
+     "effective": {
+      "avg": 1748.85082
+     }
+    },
+    {
+     "id": 5,
+     "name": "Front Sweep",
+     "raw": {
+      "min": 1301,
+      "avg": 1544,
+      "max": 1786
+     },
+     "effective": {
+      "avg": 1727.58199
+     }
+    },
+    {
+     "id": 3,
+     "name": "Berserk",
+     "raw": {
+      "min": 572,
+      "avg": 718,
+      "max": 864
+     },
+     "effective": {
+      "avg": 765.89671
+     }
+    },
+    {
+     "id": 4,
+     "name": "Groundshaker",
+     "raw": {
+      "min": 463,
+      "avg": 572,
+      "max": 682
+     },
+     "effective": {
+      "avg": 598.77104
+     }
+    },
+    {
+     "id": 6,
+     "name": "Executioner's Throw (No Bonus)",
+     "raw": {
+      "min": 852,
+      "avg": 912,
+      "max": 973
+     },
+     "effective": {
+      "avg": 991.51894
+     }
+    },
+    {
+     "id": 7,
+     "name": "Executioner's Throw (Stage 1)",
+     "raw": {
+      "min": 1704,
+      "avg": 1824,
+      "max": 1946
+     },
+     "effective": {
+      "avg": 2053.96193
+     }
+    },
+    {
+     "id": 8,
+     "name": "Executioner's Throw (Stage 2)",
+     "raw": {
+      "min": 1917,
+      "avg": 2052,
+      "max": 2190
+     },
+     "effective": {
+      "avg": 2319.62596
+     }
+    },
+    {
+     "id": 9,
+     "name": "Executioner's Throw (Stage 3)",
+     "raw": {
+      "min": 2130,
+      "avg": 2280,
+      "max": 2433
+     },
+     "effective": {
+      "avg": 2585.21895
+     }
+    },
+    {
+     "id": 90,
+     "name": "Shield Slam",
+     "raw": {
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 89,
+     "name": "Shield Bash",
+     "raw": {
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 10,
+     "name": "Annihilation",
+     "raw": {
+      "min": 1216,
+      "avg": 1702,
+      "max": 2187
+     },
+     "effective": {
+      "avg": 1911.63327
+     }
+    },
+    {
+     "id": 11,
+     "name": "Brutal Strike",
+     "raw": {
+      "min": 536,
+      "avg": 657,
+      "max": 779
+     },
+     "effective": {
+      "avg": 695.49861
+     }
+    },
+    {
+     "id": 12,
+     "name": "Whirlwind Throw",
+     "raw": {
+      "min": 463,
+      "avg": 572,
+      "max": 682
+     },
+     "effective": {
+      "avg": 598.77104
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.73167
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.73167
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.73167
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 190,
+      "avg": 204,
+      "max": 218
+     },
+     "effective": {
+      "avg": 139.2054
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 242,
+      "avg": 266,
+      "max": 290
+     },
+     "effective": {
+      "avg": 315.59707
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 194,
+      "avg": 204,
+      "max": 214
+     },
+     "effective": {
+      "avg": 242.03685
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 194,
+      "avg": 204,
+      "max": 214
+     },
+     "effective": {
+      "avg": 242.03685
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 176,
+      "avg": 183,
+      "max": 190
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 176,
+      "avg": 183,
+      "max": 190
+     },
+     "effective": {
+      "avg": 217.12129
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 169,
+      "avg": 173,
+      "max": 176
+     },
+     "effective": {
+      "avg": 205.25674
+     }
+    }
+   ]
+  }
+ },
+ {
+  "link": 4,
+  "build": "B",
+  "status": 200,
+  "ms": 251,
+  "stats": {
+   "vocation": "knight",
+   "level": 770,
+   "bonus": 18,
+   "skill": 205,
+   "magicLevel": 11,
+   "critChance": 13,
+   "critDamage": 72,
+   "fatalChance": 1.14555,
+   "transcendenceChance": 0.48004,
+   "baseMagicLevel": 11,
+   "axe": 37,
+   "club": 37,
+   "sword": 205,
+   "fist": 37,
+   "distance": 10,
+   "shielding": 10,
+   "hitPoints": 12665,
+   "manaPoints": 4050
+  },
+  "request": {
+   "stats": {
+    "vocation": "knight",
+    "level": 770,
+    "bonus": 18,
+    "skill": 205,
+    "magicLevel": 11,
+    "critChance": 13,
+    "critDamage": 72,
+    "fatalChance": 1.14555,
+    "transcendenceChance": 0.48004,
+    "baseMagicLevel": 11,
+    "axe": 37,
+    "club": 37,
+    "sword": 205,
+    "fist": 37,
+    "distance": 10,
+    "shielding": 10,
+    "hitPoints": 12665,
+    "manaPoints": 4050
+   },
+   "weapon": {
+    "id": 598
+   },
+   "perks": [
+    {
+     "id": 46,
+     "value": 70
+    },
+    {
+     "id": 13,
+     "value": 10
+    },
+    {
+     "id": 54,
+     "value": 40
+    },
+    {
+     "id": 249,
+     "value": 1
+    }
+   ],
+   "rotation": [
+    {
+     "id": 1,
+     "targets": 1,
+     "ratio": 1
+    },
+    {
+     "id": 2,
+     "targets": 5.36,
+     "ratio": 10.531
+    },
+    {
+     "id": 5,
+     "targets": 2.67,
+     "ratio": 10
+    },
+    {
+     "id": 3,
+     "targets": 5.5,
+     "ratio": 8.875
+    },
+    {
+     "id": 8,
+     "targets": 0,
+     "ratio": 0.594
+    },
+    {
+     "id": 6,
+     "targets": 4,
+     "ratio": 0.594
+    }
+   ],
+   "targets": [
+    {
+     "id": 112,
+     "ratio": 5.68822,
+     "charmId": 1,
+     "charmTier": 3
+    },
+    {
+     "id": 113,
+     "ratio": 2.40076,
+     "charmId": 2,
+     "charmTier": 3
+    },
+    {
+     "id": 114,
+     "ratio": 1.90101,
+     "charmId": 3,
+     "charmTier": 3
+    }
+   ]
+  },
+  "response": {
+   "summary": {
+    "effectiveDamagePerTurn": 6835.88806,
+    "effectiveDamagePerHit": 1233.53456,
+    "damageFromCharms": 474.59374
+   },
+   "spells": [
+    {
+     "id": 1,
+     "name": "Auto-attack",
+     "raw": {
+      "min": 420,
+      "avg": 678,
+      "max": 1193
+     },
+     "effective": {
+      "avg": 858.45835
+     }
+    },
+    {
+     "id": 2,
+     "name": "Fierce Berserk",
+     "raw": {
+      "min": 997,
+      "avg": 1301,
+      "max": 1604
+     },
+     "effective": {
+      "avg": 1613.69902
+     }
+    },
+    {
+     "id": 5,
+     "name": "Front Sweep",
+     "raw": {
+      "min": 1301,
+      "avg": 1544,
+      "max": 1786
+     },
+     "effective": {
+      "avg": 1727.6624
+     }
+    },
+    {
+     "id": 3,
+     "name": "Berserk",
+     "raw": {
+      "min": 572,
+      "avg": 718,
+      "max": 864
+     },
+     "effective": {
+      "avg": 765.93236
+     }
+    },
+    {
+     "id": 4,
+     "name": "Groundshaker",
+     "raw": {
+      "min": 463,
+      "avg": 572,
+      "max": 682
+     },
+     "effective": {
+      "avg": 598.79888
+     }
+    },
+    {
+     "id": 6,
+     "name": "Executioner's Throw (No Bonus)",
+     "raw": {
+      "min": 852,
+      "avg": 912,
+      "max": 973
+     },
+     "effective": {
+      "avg": 991.5651
+     }
+    },
+    {
+     "id": 7,
+     "name": "Executioner's Throw (Stage 1)",
+     "raw": {
+      "min": 1704,
+      "avg": 1824,
+      "max": 1946
+     },
+     "effective": {
+      "avg": 2054.05753
+     }
+    },
+    {
+     "id": 8,
+     "name": "Executioner's Throw (Stage 2)",
+     "raw": {
+      "min": 1917,
+      "avg": 2052,
+      "max": 2190
+     },
+     "effective": {
+      "avg": 2319.73393
+     }
+    },
+    {
+     "id": 9,
+     "name": "Executioner's Throw (Stage 3)",
+     "raw": {
+      "min": 2130,
+      "avg": 2280,
+      "max": 2433
+     },
+     "effective": {
+      "avg": 2585.33928
+     }
+    },
+    {
+     "id": 90,
+     "name": "Shield Slam",
+     "raw": {
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 89,
+     "name": "Shield Bash",
+     "raw": {
+      "min": 0,
+      "avg": 0,
+      "max": 0
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 10,
+     "name": "Annihilation",
+     "raw": {
+      "min": 1216,
+      "avg": 1702,
+      "max": 2187
+     },
+     "effective": {
+      "avg": 1911.72225
+     }
+    },
+    {
+     "id": 11,
+     "name": "Brutal Strike",
+     "raw": {
+      "min": 536,
+      "avg": 657,
+      "max": 779
+     },
+     "effective": {
+      "avg": 695.53098
+     }
+    },
+    {
+     "id": 12,
+     "name": "Whirlwind Throw",
+     "raw": {
+      "min": 463,
+      "avg": 572,
+      "max": 682
+     },
+     "effective": {
+      "avg": 598.79888
+     }
+    },
+    {
+     "id": 72,
+     "name": "Avalanche Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.74247
+     }
+    },
+    {
+     "id": 73,
+     "name": "Great Fireball Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.74247
+     }
+    },
+    {
+     "id": 74,
+     "name": "Thunderstorm Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 233.74247
+     }
+    },
+    {
+     "id": 75,
+     "name": "Stone Shower Rune",
+     "raw": {
+      "min": 183,
+      "avg": 197,
+      "max": 211
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 77,
+     "name": "Explosion Rune",
+     "raw": {
+      "min": 190,
+      "avg": 204,
+      "max": 218
+     },
+     "effective": {
+      "avg": 139.21236
+     }
+    },
+    {
+     "id": 76,
+     "name": "Sudden Death Rune",
+     "raw": {
+      "min": 242,
+      "avg": 266,
+      "max": 290
+     },
+     "effective": {
+      "avg": 315.61166
+     }
+    },
+    {
+     "id": 78,
+     "name": "Icicle Rune",
+     "raw": {
+      "min": 194,
+      "avg": 204,
+      "max": 214
+     },
+     "effective": {
+      "avg": 242.04804
+     }
+    },
+    {
+     "id": 79,
+     "name": "Fireball Rune",
+     "raw": {
+      "min": 194,
+      "avg": 204,
+      "max": 214
+     },
+     "effective": {
+      "avg": 242.04804
+     }
+    },
+    {
+     "id": 80,
+     "name": "Stalagmite Rune",
+     "raw": {
+      "min": 176,
+      "avg": 183,
+      "max": 190
+     },
+     "effective": {
+      "avg": 0
+     }
+    },
+    {
+     "id": 81,
+     "name": "Heavy Magic Missile Rune",
+     "raw": {
+      "min": 176,
+      "avg": 183,
+      "max": 190
+     },
+     "effective": {
+      "avg": 217.13133
+     }
+    },
+    {
+     "id": 82,
+     "name": "Light Magic Missile Rune",
+     "raw": {
+      "min": 169,
+      "avg": 173,
+      "max": 176
+     },
+     "effective": {
+      "avg": 205.26623
+     }
+    }
+   ]
+  }
+ }
+]

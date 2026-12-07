@@ -1,0 +1,2428 @@
+{
+ "description": "Wheel of Destiny layout per vocation: one entry per slice in the order of the 36 point bytes of a tibia.com planner code. Facts read from the official Wheel of Destiny Planner (2026-12-06).",
+ "vesselQualities": [
+  0,
+  1,
+  2,
+  0,
+  2,
+  1,
+  2,
+  2
+ ],
+ "revelationThresholds": [
+  250,
+  500,
+  1000
+ ],
+ "vocations": {
+  "knight": {
+   "revelations": [
+    {
+     "quarter": "TL",
+     "largePerkId": 0,
+     "name": "Gift of Life",
+     "optionId": "revelation-gift-of-life"
+    },
+    {
+     "quarter": "TR",
+     "largePerkId": 1,
+     "name": "Executioner's Throw",
+     "optionId": "revelation-executioner-s-throw"
+    },
+    {
+     "quarter": "BL",
+     "largePerkId": 2,
+     "name": "Combat Mastery",
+     "optionId": "revelation-combat-mastery"
+    },
+    {
+     "quarter": "BR",
+     "largePerkId": 3,
+     "name": "Avatar of Steel",
+     "optionId": "revelation-avatar-of-steel"
+    }
+   ],
+   "slices": [
+    {
+     "tile": "QTL8",
+     "quarter": "TL",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 8,
+     "convictionName": "Battle Instinct",
+     "convictionValue": 1,
+     "optionId": "conviction-battle-instinct"
+    },
+    {
+     "tile": "QTL7",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL6",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QTR6",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 7,
+     "convictionName": "Weapon Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR7",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR8",
+     "quarter": "TR",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 12,
+     "convictionName": "Augmented Front Sweep",
+     "convictionValue": 1,
+     "optionId": "augment-front-sweep"
+    },
+    {
+     "tile": "QTL5",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL4",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 14,
+     "convictionName": "Augmented Shield Slam",
+     "convictionValue": 1,
+     "optionId": "augment-shield-slam"
+    },
+    {
+     "tile": "QTL3",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR3",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR4",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 13,
+     "convictionName": "Augmented Groundshaker",
+     "convictionValue": 1,
+     "optionId": "augment-groundshaker"
+    },
+    {
+     "tile": "QTR5",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL2",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 11,
+     "convictionName": "Augmented Intense Wound Cleansing",
+     "convictionValue": 1,
+     "optionId": "augment-intense-wound-cleansing"
+    },
+    {
+     "tile": "QTL1",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 7,
+     "convictionName": "Weapon Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL0",
+     "quarter": "TL",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR0",
+     "quarter": "TR",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 10,
+     "convictionName": "Augmented Fierce Berserk",
+     "convictionValue": 1,
+     "optionId": "augment-fierce-berserk"
+    },
+    {
+     "tile": "QTR1",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR2",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL2",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBL1",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBL0",
+     "quarter": "BL",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 12,
+     "convictionName": "Augmented Front Sweep",
+     "convictionValue": 1,
+     "optionId": "augment-front-sweep"
+    },
+    {
+     "tile": "QBR0",
+     "quarter": "BR",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR1",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 7,
+     "convictionName": "Weapon Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR2",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 11,
+     "convictionName": "Augmented Intense Wound Cleansing",
+     "convictionValue": 1,
+     "optionId": "augment-intense-wound-cleansing"
+    },
+    {
+     "tile": "QBL5",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL4",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 13,
+     "convictionName": "Augmented Groundshaker",
+     "convictionValue": 1,
+     "optionId": "augment-groundshaker"
+    },
+    {
+     "tile": "QBL3",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR3",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBR4",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 14,
+     "convictionName": "Augmented Shield Slam",
+     "convictionValue": 1,
+     "optionId": "augment-shield-slam"
+    },
+    {
+     "tile": "QBR5",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL8",
+     "quarter": "BL",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 10,
+     "convictionName": "Augmented Fierce Berserk",
+     "convictionValue": 1,
+     "optionId": "augment-fierce-berserk"
+    },
+    {
+     "tile": "QBL7",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL6",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 7,
+     "convictionName": "Weapon Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR6",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBR7",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBR8",
+     "quarter": "BR",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 9,
+     "convictionName": "Battle Healing",
+     "convictionValue": 1,
+     "optionId": "conviction-battle-healing"
+    }
+   ]
+  },
+  "paladin": {
+   "revelations": [
+    {
+     "quarter": "TL",
+     "largePerkId": 0,
+     "name": "Gift of Life",
+     "optionId": "revelation-gift-of-life"
+    },
+    {
+     "quarter": "TR",
+     "largePerkId": 4,
+     "name": "Divine Grenade",
+     "optionId": "revelation-divine-grenade"
+    },
+    {
+     "quarter": "BL",
+     "largePerkId": 5,
+     "name": "Divine Empowerment",
+     "optionId": "revelation-divine-empowerment"
+    },
+    {
+     "quarter": "BR",
+     "largePerkId": 6,
+     "name": "Avatar of Light",
+     "optionId": "revelation-avatar-of-light"
+    }
+   ],
+   "slices": [
+    {
+     "tile": "QTL8",
+     "quarter": "TL",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 17,
+     "convictionName": "Positional Tactics",
+     "convictionValue": 1,
+     "optionId": "conviction-positional-tactics"
+    },
+    {
+     "tile": "QTL7",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL6",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QTR6",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 15,
+     "convictionName": "Distance Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR7",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR8",
+     "quarter": "TR",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 22,
+     "convictionName": "Augmented Ethereal Barrage",
+     "convictionValue": 1,
+     "optionId": "augment-ethereal-barrage"
+    },
+    {
+     "tile": "QTL5",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL4",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 21,
+     "convictionName": "Augmented Strong Ethereal Spear",
+     "convictionValue": 1,
+     "optionId": "augment-strong-ethereal-spear"
+    },
+    {
+     "tile": "QTL3",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR3",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR4",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 20,
+     "convictionName": "Augmented Divine Dazzle",
+     "convictionValue": 1,
+     "optionId": "augment-divine-dazzle"
+    },
+    {
+     "tile": "QTR5",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL2",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 19,
+     "convictionName": "Augmented Divine Barrage",
+     "convictionValue": 1,
+     "optionId": "augment-divine-barrage"
+    },
+    {
+     "tile": "QTL1",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 15,
+     "convictionName": "Distance Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL0",
+     "quarter": "TL",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR0",
+     "quarter": "TR",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 18,
+     "convictionName": "Augmented Divine Caldera",
+     "convictionValue": 1,
+     "optionId": "augment-divine-caldera"
+    },
+    {
+     "tile": "QTR1",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR2",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL2",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBL1",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBL0",
+     "quarter": "BL",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 22,
+     "convictionName": "Augmented Ethereal Barrage",
+     "convictionValue": 1,
+     "optionId": "augment-ethereal-barrage"
+    },
+    {
+     "tile": "QBR0",
+     "quarter": "BR",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR1",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 15,
+     "convictionName": "Distance Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR2",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 19,
+     "convictionName": "Augmented Divine Barrage",
+     "convictionValue": 1,
+     "optionId": "augment-divine-barrage"
+    },
+    {
+     "tile": "QBL5",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL4",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 20,
+     "convictionName": "Augmented Divine Dazzle",
+     "convictionValue": 1,
+     "optionId": "augment-divine-dazzle"
+    },
+    {
+     "tile": "QBL3",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR3",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBR4",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 21,
+     "convictionName": "Augmented Strong Ethereal Spear",
+     "convictionValue": 1,
+     "optionId": "augment-strong-ethereal-spear"
+    },
+    {
+     "tile": "QBR5",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL8",
+     "quarter": "BL",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 18,
+     "convictionName": "Augmented Divine Caldera",
+     "convictionValue": 1,
+     "optionId": "augment-divine-caldera"
+    },
+    {
+     "tile": "QBL7",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL6",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 15,
+     "convictionName": "Distance Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR6",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBR7",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBR8",
+     "quarter": "BR",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 16,
+     "convictionName": "Ballistic Mastery",
+     "convictionValue": 1,
+     "optionId": "conviction-ballistic-mastery"
+    }
+   ]
+  },
+  "sorcerer": {
+   "revelations": [
+    {
+     "quarter": "TL",
+     "largePerkId": 0,
+     "name": "Gift of Life",
+     "optionId": "revelation-gift-of-life"
+    },
+    {
+     "quarter": "TR",
+     "largePerkId": 7,
+     "name": "Beam Mastery",
+     "optionId": "revelation-beam-mastery"
+    },
+    {
+     "quarter": "BL",
+     "largePerkId": 8,
+     "name": "Lord of Destruction",
+     "optionId": "revelation-lord-of-destruction"
+    },
+    {
+     "quarter": "BR",
+     "largePerkId": 9,
+     "name": "Avatar of Storm",
+     "optionId": "revelation-avatar-of-storm"
+    }
+   ],
+   "slices": [
+    {
+     "tile": "QTL8",
+     "quarter": "TL",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 35,
+     "convictionName": "Runic Mastery",
+     "convictionValue": 1,
+     "optionId": "conviction-runic-mastery"
+    },
+    {
+     "tile": "QTL7",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL6",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QTR6",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR7",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR8",
+     "quarter": "TR",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 27,
+     "convictionName": "Augmented Focus Spells",
+     "convictionValue": 1,
+     "optionId": "augment-focus-spells"
+    },
+    {
+     "tile": "QTL5",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL4",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 26,
+     "convictionName": "Augmented Special Spells",
+     "convictionValue": 1,
+     "optionId": "augment-special-spells"
+    },
+    {
+     "tile": "QTL3",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR3",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR4",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 36,
+     "convictionName": "Augmented Death Echo",
+     "convictionValue": 1,
+     "optionId": "augment-death-echo"
+    },
+    {
+     "tile": "QTR5",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL2",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 25,
+     "convictionName": "Augmented Energy Wave",
+     "convictionValue": 1,
+     "optionId": "augment-energy-wave"
+    },
+    {
+     "tile": "QTL1",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL0",
+     "quarter": "TL",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR0",
+     "quarter": "TR",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 24,
+     "convictionName": "Augmented Great Fire Wave",
+     "convictionValue": 1,
+     "optionId": "augment-great-fire-wave"
+    },
+    {
+     "tile": "QTR1",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR2",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL2",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBL1",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBL0",
+     "quarter": "BL",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 27,
+     "convictionName": "Augmented Focus Spells",
+     "convictionValue": 1,
+     "optionId": "augment-focus-spells"
+    },
+    {
+     "tile": "QBR0",
+     "quarter": "BR",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR1",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR2",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 25,
+     "convictionName": "Augmented Energy Wave",
+     "convictionValue": 1,
+     "optionId": "augment-energy-wave"
+    },
+    {
+     "tile": "QBL5",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL4",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 36,
+     "convictionName": "Augmented Death Echo",
+     "convictionValue": 1,
+     "optionId": "augment-death-echo"
+    },
+    {
+     "tile": "QBL3",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR3",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBR4",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 26,
+     "convictionName": "Augmented Special Spells",
+     "convictionValue": 1,
+     "optionId": "augment-special-spells"
+    },
+    {
+     "tile": "QBR5",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL8",
+     "quarter": "BL",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 24,
+     "convictionName": "Augmented Great Fire Wave",
+     "convictionValue": 1,
+     "optionId": "augment-great-fire-wave"
+    },
+    {
+     "tile": "QBL7",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL6",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR6",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBR7",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBR8",
+     "quarter": "BR",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 23,
+     "convictionName": "Focus Mastery",
+     "convictionValue": 1,
+     "optionId": "conviction-focus-mastery"
+    }
+   ]
+  },
+  "druid": {
+   "revelations": [
+    {
+     "quarter": "TL",
+     "largePerkId": 0,
+     "name": "Gift of Life",
+     "optionId": "revelation-gift-of-life"
+    },
+    {
+     "quarter": "TR",
+     "largePerkId": 11,
+     "name": "Blessing of the Grove",
+     "optionId": "revelation-blessing-of-the-grove"
+    },
+    {
+     "quarter": "BL",
+     "largePerkId": 10,
+     "name": "Twin Bursts",
+     "optionId": "revelation-twin-bursts"
+    },
+    {
+     "quarter": "BR",
+     "largePerkId": 12,
+     "name": "Avatar of Nature",
+     "optionId": "revelation-avatar-of-nature"
+    }
+   ],
+   "slices": [
+    {
+     "tile": "QTL8",
+     "quarter": "TL",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 28,
+     "convictionName": "Healing Link",
+     "convictionValue": 1,
+     "optionId": "conviction-healing-link"
+    },
+    {
+     "tile": "QTL7",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL6",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QTR6",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR7",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR8",
+     "quarter": "TR",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 29,
+     "convictionName": "Augmented Forked Spells",
+     "convictionValue": 1,
+     "optionId": "augment-forked-spells"
+    },
+    {
+     "tile": "QTL5",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL4",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 32,
+     "convictionName": "Augmented Mass Healing",
+     "convictionValue": 1,
+     "optionId": "augment-mass-healing"
+    },
+    {
+     "tile": "QTL3",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR3",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR4",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 33,
+     "convictionName": "Augmented Heal Friend",
+     "convictionValue": 1,
+     "optionId": "augment-heal-friend"
+    },
+    {
+     "tile": "QTR5",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL2",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 30,
+     "convictionName": "Augmented Terra Wave",
+     "convictionValue": 1,
+     "optionId": "augment-terra-wave"
+    },
+    {
+     "tile": "QTL1",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL0",
+     "quarter": "TL",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR0",
+     "quarter": "TR",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 31,
+     "convictionName": "Augmented Strong Ice Wave",
+     "convictionValue": 1,
+     "optionId": "augment-strong-ice-wave"
+    },
+    {
+     "tile": "QTR1",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR2",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL2",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBL1",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBL0",
+     "quarter": "BL",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 29,
+     "convictionName": "Augmented Forked Spells",
+     "convictionValue": 1,
+     "optionId": "augment-forked-spells"
+    },
+    {
+     "tile": "QBR0",
+     "quarter": "BR",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR1",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR2",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 30,
+     "convictionName": "Augmented Terra Wave",
+     "convictionValue": 1,
+     "optionId": "augment-terra-wave"
+    },
+    {
+     "tile": "QBL5",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL4",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 33,
+     "convictionName": "Augmented Heal Friend",
+     "convictionValue": 1,
+     "optionId": "augment-heal-friend"
+    },
+    {
+     "tile": "QBL3",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR3",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBR4",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 32,
+     "convictionName": "Augmented Mass Healing",
+     "convictionValue": 1,
+     "optionId": "augment-mass-healing"
+    },
+    {
+     "tile": "QBR5",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL8",
+     "quarter": "BL",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 31,
+     "convictionName": "Augmented Strong Ice Wave",
+     "convictionValue": 1,
+     "optionId": "augment-strong-ice-wave"
+    },
+    {
+     "tile": "QBL7",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL6",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 34,
+     "convictionName": "Magic Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR6",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBR7",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBR8",
+     "quarter": "BR",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 35,
+     "convictionName": "Runic Mastery",
+     "convictionValue": 1,
+     "optionId": "conviction-runic-mastery"
+    }
+   ]
+  },
+  "monk": {
+   "revelations": [
+    {
+     "quarter": "TL",
+     "largePerkId": 0,
+     "name": "Gift of Life",
+     "optionId": "revelation-gift-of-life"
+    },
+    {
+     "quarter": "TR",
+     "largePerkId": 13,
+     "name": "Spiritual Outburst",
+     "optionId": "revelation-spiritual-outburst"
+    },
+    {
+     "quarter": "BL",
+     "largePerkId": 14,
+     "name": "Ascetic",
+     "optionId": "revelation-ascetic"
+    },
+    {
+     "quarter": "BR",
+     "largePerkId": 15,
+     "name": "Avatar of Balance",
+     "optionId": "revelation-avatar-of-balance"
+    }
+   ],
+   "slices": [
+    {
+     "tile": "QTL8",
+     "quarter": "TL",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 39,
+     "convictionName": "Guiding Presence",
+     "convictionValue": 1,
+     "optionId": "conviction-guiding-presence"
+    },
+    {
+     "tile": "QTL7",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL6",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QTR6",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 40,
+     "convictionName": "Fist Fighting Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR7",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR8",
+     "quarter": "TR",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 44,
+     "convictionName": "Augmented Chained Penance",
+     "convictionValue": 1,
+     "optionId": "augment-chained-penance"
+    },
+    {
+     "tile": "QTL5",
+     "quarter": "TL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL4",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 42,
+     "convictionName": "Augmented Mass Spirit Mend",
+     "convictionValue": 1,
+     "optionId": "augment-mass-spirit-mend"
+    },
+    {
+     "tile": "QTL3",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR3",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR4",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 43,
+     "convictionName": "Augmented Mystic Repulse",
+     "convictionValue": 1,
+     "optionId": "augment-mystic-repulse"
+    },
+    {
+     "tile": "QTR5",
+     "quarter": "TR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QTL2",
+     "quarter": "TL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 45,
+     "convictionName": "Augmented Flurry of Blows",
+     "convictionValue": 1,
+     "optionId": "augment-flurry-of-blows"
+    },
+    {
+     "tile": "QTL1",
+     "quarter": "TL",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 40,
+     "convictionName": "Fist Fighting Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTL0",
+     "quarter": "TL",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QTR0",
+     "quarter": "TR",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 41,
+     "convictionName": "Augmented Thousand Fist Blows",
+     "convictionValue": 1,
+     "optionId": "augment-thousand-fist-blows"
+    },
+    {
+     "tile": "QTR1",
+     "quarter": "TR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QTR2",
+     "quarter": "TR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL2",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBL1",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBL0",
+     "quarter": "BL",
+     "maxPoints": 50,
+     "convictionCategory": "Augmentation",
+     "convictionId": 44,
+     "convictionName": "Augmented Chained Penance",
+     "convictionValue": 1,
+     "optionId": "augment-chained-penance"
+    },
+    {
+     "tile": "QBR0",
+     "quarter": "BR",
+     "maxPoints": 50,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR1",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 40,
+     "convictionName": "Fist Fighting Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR2",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 45,
+     "convictionName": "Augmented Flurry of Blows",
+     "convictionValue": 1,
+     "optionId": "augment-flurry-of-blows"
+    },
+    {
+     "tile": "QBL5",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBL4",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 43,
+     "convictionName": "Augmented Mystic Repulse",
+     "convictionValue": 1,
+     "optionId": "augment-mystic-repulse"
+    },
+    {
+     "tile": "QBL3",
+     "quarter": "BL",
+     "maxPoints": 75,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR3",
+     "quarter": "BR",
+     "maxPoints": 75,
+     "convictionCategory": "RevelationMastery",
+     "convictionId": 46,
+     "convictionName": "Revelation Mastery",
+     "convictionValue": 125,
+     "optionId": null
+    },
+    {
+     "tile": "QBR4",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Augmentation",
+     "convictionId": 42,
+     "convictionName": "Augmented Mass Spirit Mend",
+     "convictionValue": 1,
+     "optionId": "augment-mass-spirit-mend"
+    },
+    {
+     "tile": "QBR5",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL8",
+     "quarter": "BL",
+     "maxPoints": 200,
+     "convictionCategory": "Augmentation",
+     "convictionId": 41,
+     "convictionName": "Augmented Thousand Fist Blows",
+     "convictionValue": 1,
+     "optionId": "augment-thousand-fist-blows"
+    },
+    {
+     "tile": "QBL7",
+     "quarter": "BL",
+     "maxPoints": 150,
+     "convictionCategory": "GemVessel",
+     "convictionId": 37,
+     "convictionName": "Gem Vessel",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBL6",
+     "quarter": "BL",
+     "maxPoints": 100,
+     "convictionCategory": "SkillBonus",
+     "convictionId": 40,
+     "convictionName": "Fist Fighting Skill Boost",
+     "convictionValue": 1,
+     "optionId": null
+    },
+    {
+     "tile": "QBR6",
+     "quarter": "BR",
+     "maxPoints": 100,
+     "convictionCategory": "Leech",
+     "convictionId": 5,
+     "convictionName": "Mana Leech",
+     "convictionValue": 25,
+     "optionId": null
+    },
+    {
+     "tile": "QBR7",
+     "quarter": "BR",
+     "maxPoints": 150,
+     "convictionCategory": "Leech",
+     "convictionId": 6,
+     "convictionName": "Life Leech",
+     "convictionValue": 75,
+     "optionId": null
+    },
+    {
+     "tile": "QBR8",
+     "quarter": "BR",
+     "maxPoints": 200,
+     "convictionCategory": "Unique",
+     "convictionId": 38,
+     "convictionName": "Sanctuary",
+     "convictionValue": 1,
+     "optionId": "conviction-sanctuary"
+    }
+   ]
+  }
+ },
+ "supremeMods": {
+  "0": {
+   "name": "Dodge",
+   "effectGradeIV": "+0.42% Dodge"
+  },
+  "1": {
+   "name": "Critical Extra Damage",
+   "effectGradeIV": "+3% Critical Extra Damage"
+  },
+  "2": {
+   "name": "Life Leech",
+   "effectGradeIV": "+3% Life Leech"
+  },
+  "3": {
+   "name": "Mana Leech",
+   "effectGradeIV": "+1.2% Mana Leech"
+  },
+  "4": {
+   "name": "Augmented Ultimate Healing",
+   "effectGradeIV": "+7.5% Base Healing"
+  },
+  "5": {
+   "name": "Revelation Mastery Gift of Life",
+   "effectGradeIV": "+225 Gift of Life"
+  },
+  "6": {
+   "name": "Augmented Avatar of Steel",
+   "effectGradeIV": "-900s Cooldown, +1% Momentum"
+  },
+  "7": {
+   "name": "Augmented Executioner's Throw",
+   "effectGradeIV": "-2s Cooldown, +1% Momentum"
+  },
+  "8": {
+   "name": "Augmented Executioner's Throw",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "9": {
+   "name": "Augmented Executioner's Throw",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "10": {
+   "name": "Augmented Fierce Berserk",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "11": {
+   "name": "Augmented Fierce Berserk",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "12": {
+   "name": "Augmented Berserk",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "13": {
+   "name": "Augmented Berserk",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "14": {
+   "name": "Augmented Front Sweep",
+   "effectGradeIV": "+10.5% Base Damage"
+  },
+  "15": {
+   "name": "Augmented Front Sweep",
+   "effectGradeIV": "+21% Critical Extra Damage"
+  },
+  "16": {
+   "name": "Augmented Groundshaker",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "17": {
+   "name": "Augmented Groundshaker",
+   "effectGradeIV": "+24% Critical Extra Damage"
+  },
+  "18": {
+   "name": "Augmented Annihilation",
+   "effectGradeIV": "+18% Base Damage"
+  },
+  "19": {
+   "name": "Augmented Annihilation",
+   "effectGradeIV": "+36% Critical Extra Damage"
+  },
+  "20": {
+   "name": "Augmented Fair Wound Cleansing",
+   "effectGradeIV": "+15% Base Healing"
+  },
+  "21": {
+   "name": "Revelation Mastery Avatar of Steel",
+   "effectGradeIV": "+225 Avatar of Steel"
+  },
+  "22": {
+   "name": "Revelation Mastery Executioner's Throw",
+   "effectGradeIV": "+225 Executioner's Throw"
+  },
+  "23": {
+   "name": "Revelation Mastery Combat Mastery",
+   "effectGradeIV": "+225 Combat Mastery"
+  },
+  "24": {
+   "name": "Augmented Avatar of Light",
+   "effectGradeIV": "-900s Cooldown, +1% Momentum"
+  },
+  "25": {
+   "name": "Augmented Divine Dazzle",
+   "effectGradeIV": "Range increased by 2, Jumps to +2 additional targets"
+  },
+  "26": {
+   "name": "Augmented Divine Grenade",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "27": {
+   "name": "Augmented Divine Grenade",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "28": {
+   "name": "Augmented Divine Caldera",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "29": {
+   "name": "Augmented Divine Caldera",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "30": {
+   "name": "Augmented Divine Missile",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "31": {
+   "name": "Augmented Divine Missile",
+   "effectGradeIV": "+24% Critical Extra Damage"
+  },
+  "32": {
+   "name": "Augmented Ethereal Spear",
+   "effectGradeIV": "+15% Base Damage"
+  },
+  "33": {
+   "name": "Augmented Ethereal Spear",
+   "effectGradeIV": "+30% Critical Extra Damage"
+  },
+  "34": {
+   "name": "Augmented Strong Ethereal Spear",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "35": {
+   "name": "Augmented Strong Ethereal Spear",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "36": {
+   "name": "Augmented Divine Empowerment",
+   "effectGradeIV": "-6s Cooldown, +1% Momentum"
+  },
+  "37": {
+   "name": "Augmented Divine Grenade",
+   "effectGradeIV": "-2s Cooldown, +1% Momentum"
+  },
+  "38": {
+   "name": "Augmented Salvation",
+   "effectGradeIV": "+9% Base Healing"
+  },
+  "39": {
+   "name": "Revelation Mastery Avatar of Light",
+   "effectGradeIV": "+225 Avatar of Light"
+  },
+  "40": {
+   "name": "Revelation Mastery Divine Grenade",
+   "effectGradeIV": "+225 Divine Grenade"
+  },
+  "41": {
+   "name": "Revelation Mastery Divine Empowerment",
+   "effectGradeIV": "+225 Divine Empowerment"
+  },
+  "42": {
+   "name": "Augmented Avatar of Storm",
+   "effectGradeIV": "-900s Cooldown, +1% Momentum"
+  },
+  "43": {
+   "name": "Augmented Energy Wave",
+   "effectGradeIV": "-1s Cooldown, +1% Momentum"
+  },
+  "44": {
+   "name": "Augmented Great Death Beam",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "45": {
+   "name": "Augmented Great Death Beam",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "46": {
+   "name": "Augmented Hell's Core",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "47": {
+   "name": "Augmented Hell's Core",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "48": {
+   "name": "Augmented Energy Wave",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "49": {
+   "name": "Augmented Energy Wave",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "50": {
+   "name": "Augmented Great Fire Wave",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "51": {
+   "name": "Augmented Great Fire Wave",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "52": {
+   "name": "Augmented Rage of the Skies",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "53": {
+   "name": "Augmented Rage of the Skies",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "54": {
+   "name": "Augmented Great Energy Beam",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "55": {
+   "name": "Augmented Great Energy Beam",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "56": {
+   "name": "Revelation Mastery Avatar of Storm",
+   "effectGradeIV": "+225 Avatar of Storm"
+  },
+  "57": {
+   "name": "Revelation Mastery Beam Mastery",
+   "effectGradeIV": "+225 Beam Mastery"
+  },
+  "58": {
+   "name": "Revelation Mastery Lord of Destruction",
+   "effectGradeIV": "+225 Lord of Destruction"
+  },
+  "59": {
+   "name": "Augmented Avatar of Nature",
+   "effectGradeIV": "-900s Cooldown, +1% Momentum"
+  },
+  "60": {
+   "name": "Augmented Nature's Embrace",
+   "effectGradeIV": "-10s Cooldown, +1% Momentum"
+  },
+  "61": {
+   "name": "Augmented Terra Burst",
+   "effectGradeIV": "+10.5% Base Damage"
+  },
+  "62": {
+   "name": "Augmented Terra Burst",
+   "effectGradeIV": "+21% Critical Extra Damage"
+  },
+  "63": {
+   "name": "Augmented Ice Burst",
+   "effectGradeIV": "+10.5% Base Damage"
+  },
+  "64": {
+   "name": "Augmented Ice Burst",
+   "effectGradeIV": "+21% Critical Extra Damage"
+  },
+  "65": {
+   "name": "Augmented Eternal Winter",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "66": {
+   "name": "Augmented Eternal Winter",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "67": {
+   "name": "Augmented Terra Wave",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "68": {
+   "name": "Augmented Terra Wave",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "69": {
+   "name": "Augmented Strong Ice Wave",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "70": {
+   "name": "Augmented Strong Ice Wave",
+   "effectGradeIV": "+22.5% Critical Extra Damage"
+  },
+  "71": {
+   "name": "Augmented Heal Friend",
+   "effectGradeIV": "+7.5% Base Healing"
+  },
+  "72": {
+   "name": "Augmented Mass Healing",
+   "effectGradeIV": "+7.5% Base Healing"
+  },
+  "73": {
+   "name": "Revelation Mastery Avatar of Nature",
+   "effectGradeIV": "+225 Avatar of Nature"
+  },
+  "74": {
+   "name": "Revelation Mastery Blessing of the Grove",
+   "effectGradeIV": "+225 Blessing of the Grove"
+  },
+  "75": {
+   "name": "Revelation Mastery Twin Bursts",
+   "effectGradeIV": "+225 Twin Bursts"
+  },
+  "76": {
+   "name": "Augmented Avatar of Balance",
+   "effectGradeIV": "-900s Cooldown, +1% Momentum"
+  },
+  "77": {
+   "name": "Augmented Spirit Mend",
+   "effectGradeIV": "+9% Base Healing"
+  },
+  "78": {
+   "name": "Augmented Spiritual Outburst",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "79": {
+   "name": "Augmented Spiritual Outburst",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "80": {
+   "name": "Augmented Forceful Uppercut",
+   "effectGradeIV": "+15% Base Damage"
+  },
+  "81": {
+   "name": "Augmented Forceful Uppercut",
+   "effectGradeIV": "+30% Critical Extra Damage"
+  },
+  "82": {
+   "name": "Augmented Flurry of Blows",
+   "effectGradeIV": "+10.5% Base Damage"
+  },
+  "83": {
+   "name": "Augmented Flurry of Blows",
+   "effectGradeIV": "+21% Critical Extra Damage"
+  },
+  "84": {
+   "name": "Augmented Greater Flurry of Blows",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "85": {
+   "name": "Augmented Greater Flurry of Blows",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "86": {
+   "name": "Augmented Sweeping Takedown",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "87": {
+   "name": "Augmented Sweeping Takedown",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "88": {
+   "name": "Augmented Focus Serenity",
+   "effectGradeIV": "-150s Cooldown, +1% Momentum"
+  },
+  "89": {
+   "name": "Augmented Focus Harmony",
+   "effectGradeIV": "-30s Cooldown, +1% Momentum"
+  },
+  "90": {
+   "name": "Augmented Mass Spirit Mend",
+   "effectGradeIV": "+7.5% Base Healing"
+  },
+  "91": {
+   "name": "Revelation Mastery Avatar of Balance",
+   "effectGradeIV": "+225 Avatar of Balance"
+  },
+  "92": {
+   "name": "Revelation Mastery Spiritual Outburst",
+   "effectGradeIV": "+225 Spiritual Outburst"
+  },
+  "93": {
+   "name": "Revelation Mastery Ascetic",
+   "effectGradeIV": "+225 Ascetic"
+  },
+  "94": {
+   "name": "Augmented Shield Slam",
+   "effectGradeIV": "+15% Base Damage"
+  },
+  "95": {
+   "name": "Augmented Shield Slam",
+   "effectGradeIV": "+22.5% Critical Extra Damage"
+  },
+  "96": {
+   "name": "Augmented Intense Wound Cleansing",
+   "effectGradeIV": "+30% Base Healing"
+  },
+  "97": {
+   "name": "Augmented Chivalrous Challenge",
+   "effectGradeIV": "Range increased by 2, Jumps to +2 additional targets"
+  },
+  "98": {
+   "name": "Augmented Divine Barrage",
+   "effectGradeIV": "+12% Base Damage"
+  },
+  "99": {
+   "name": "Augmented Divine Barrage",
+   "effectGradeIV": "+22.5% Critical Extra Damage"
+  },
+  "100": {
+   "name": "Augmented Ethereal Barrage",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "101": {
+   "name": "Augmented Ethereal Barrage",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "102": {
+   "name": "Augmented Death Echo",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "103": {
+   "name": "Augmented Death Echo",
+   "effectGradeIV": "+15% Critical Extra Damage"
+  },
+  "104": {
+   "name": "Augmented Lightning",
+   "effectGradeIV": "+15% Base Damage"
+  },
+  "105": {
+   "name": "Augmented Lightning",
+   "effectGradeIV": "Range increased by 2, Jumps to +2 additional targets"
+  },
+  "106": {
+   "name": "Augmented Forked Glacier",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "107": {
+   "name": "Augmented Forked Glacier",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "108": {
+   "name": "Augmented Forked Thorns",
+   "effectGradeIV": "+9% Base Damage"
+  },
+  "109": {
+   "name": "Augmented Forked Thorns",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "110": {
+   "name": "Augmented Chained Penance",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "111": {
+   "name": "Augmented Chained Penance",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  },
+  "112": {
+   "name": "Augmented Thousand Fist Blows",
+   "effectGradeIV": "+7.5% Base Damage"
+  },
+  "113": {
+   "name": "Augmented Thousand Fist Blows",
+   "effectGradeIV": "+18% Critical Extra Damage"
+  }
+ }
+}

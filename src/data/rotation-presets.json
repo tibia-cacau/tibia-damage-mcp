@@ -1,0 +1,179 @@
+{
+  "version": 2,
+  "notes": "Rotações comuns por vocação. Cada preset é UM ciclo: em 'sequence' a ordem de cast (ratio = quantas vezes a spell aparece); em 'ratios' as proporções prontas. 'user-confirmed' = descrita por jogador do projeto; 'tibiapal' = presets do TibiaPal (Kusnier), usados com permissão do autor.",
+  "presets": [
+    {
+      "id": "knight-exori-gran-exori-exori-min",
+      "vocation": "knight",
+      "name": "Exori Gran → Exori → Exori Min",
+      "sequence": ["exori gran", "exori", "exori min"],
+      "notes": "Rotação padrão de área (também é preset do TibiaPal). Executioner's Throw entra quando houver alvos com HP vermelho; adicione-o se o jogador usar.",
+      "status": "user-confirmed",
+      "source": "tibia-cacau",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "knight-exori-gran-exori-exori-mas",
+      "vocation": "knight",
+      "name": "Exori Gran → Exori → Exori Mas",
+      "ratios": [{ "spell": 2, "ratio": 1 }, { "spell": 3, "ratio": 1 }, { "spell": 4, "ratio": 1 }],
+      "notes": "Groundshaker no lugar do Front Sweep.",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "monk-gfob-tfb-chain-tfb-takedown",
+      "vocation": "monk",
+      "name": "GFoB → TFB → Chain → TFB → Sweeping Takedown",
+      "sequence": ["exori gran mas pug", "Thousand Fist Blows", "exori med pug", "Thousand Fist Blows", "exori mas nia"],
+      "notes": "Ciclo com Sweeping Takedown no último slot, quando o Spiritual Outburst está em cooldown. Mesmas proporções do preset do TibiaPal \"TFB - GFoB - Chain - TFB - Takedown\".",
+      "status": "user-confirmed",
+      "source": "tibia-cacau",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "monk-gfob-tfb-chain-tfb-outburst",
+      "vocation": "monk",
+      "name": "GFoB → TFB → Chain → TFB → Spiritual Outburst",
+      "sequence": ["exori gran mas pug", "Thousand Fist Blows", "exori med pug", "Thousand Fist Blows", "exori gran mas nia"],
+      "notes": "Mesmo ciclo com Spiritual Outburst no último slot, quando ele está fora de cooldown. Na prática o último slot alterna entre Outburst e Takedown conforme o cooldown: pergunte ao jogador a proporção.",
+      "status": "user-confirmed",
+      "source": "tibia-cacau",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "monk-voh-chain-gfob-chain-tfb-takedown",
+      "vocation": "monk",
+      "name": "VoH: Chain → GFoB → Chain → TFB → Takedown",
+      "ratios": [{ "spell": 55, "ratio": 2 }, { "spell": 56, "ratio": 1 }, { "spell": 88, "ratio": 1 }, { "spell": 58, "ratio": 1 }],
+      "notes": "Para quem usa a stance Virtue of Harmony.",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "monk-voj-chain-gfob-chain-tfb-chain-takedown",
+      "vocation": "monk",
+      "name": "VoJ: Chain → GFoB → Chain → TFB → Chain → Takedown",
+      "ratios": [{ "spell": 55, "ratio": 3 }, { "spell": 56, "ratio": 1 }, { "spell": 88, "ratio": 1 }, { "spell": 58, "ratio": 1 }],
+      "notes": "Para quem usa a stance Virtue of Justice. Lembrete: o motor do TibiaTools ainda calcula monk como Virtue of Harmony (aviso MONK_APPROXIMATION).",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "paladin-ethereal-barrage-divine-caldera",
+      "vocation": "paladin",
+      "name": "Ethereal Barrage → Divine Caldera",
+      "ratios": [{ "spell": 83, "ratio": 1 }, { "spell": 13, "ratio": 1 }],
+      "notes": "",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "paladin-divine-barrage-divine-caldera",
+      "vocation": "paladin",
+      "name": "Divine Barrage → Divine Caldera",
+      "ratios": [{ "spell": 84, "ratio": 1 }, { "spell": 13, "ratio": 1 }],
+      "notes": "",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "paladin-divine-barrage-ethereal-barrage",
+      "vocation": "paladin",
+      "name": "Divine Barrage → Ethereal Barrage",
+      "ratios": [{ "spell": 84, "ratio": 1 }, { "spell": 83, "ratio": 1 }],
+      "notes": "",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "sorcerer-gfw-death-echo",
+      "vocation": "sorcerer",
+      "name": "Great Fire Wave → Death Echo (+ Hell's Core)",
+      "ratios": [{ "spell": 22, "ratio": 10 }, { "spell": 85, "ratio": 10 }, { "spell": 23, "ratio": 1 }],
+      "notes": "Hell's Core uma vez a cada ciclo de ~20 casts (cooldown do UE).",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "sorcerer-death-echo-ew-death-echo-gdb",
+      "vocation": "sorcerer",
+      "name": "Death Echo → Energy Wave → Death Echo → Great Death Beam (+ Hell's Core)",
+      "ratios": [{ "spell": 85, "ratio": 10 }, { "spell": 21, "ratio": 5 }, { "spell": 26, "ratio": 5 }, { "spell": 23, "ratio": 1 }],
+      "notes": "Great Death Beam: informe o estágio do Beam Mastery (stage) para incluir as laterais.",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "sorcerer-gfw-ew-gfw-geb",
+      "vocation": "sorcerer",
+      "name": "Great Fire Wave → Energy Wave → Great Fire Wave → Great Energy Beam (+ Hell's Core)",
+      "ratios": [{ "spell": 22, "ratio": 10 }, { "spell": 21, "ratio": 5 }, { "spell": 25, "ratio": 5 }, { "spell": 23, "ratio": 1 }],
+      "notes": "Great Energy Beam: informe o estágio do Beam Mastery (stage) para incluir as laterais.",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "sorcerer-ew-death-echo-geb-death-echo",
+      "vocation": "sorcerer",
+      "name": "Energy Wave → Death Echo → Great Energy Beam → Death Echo (+ Hell's Core)",
+      "ratios": [{ "spell": 21, "ratio": 5 }, { "spell": 85, "ratio": 10 }, { "spell": 25, "ratio": 5 }, { "spell": 23, "ratio": 1 }],
+      "notes": "Great Energy Beam: informe o estágio do Beam Mastery (stage) para incluir as laterais.",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "druid-2x-fork",
+      "vocation": "druid",
+      "name": "2x Fork (Forked Thorns → Forked Glacier)",
+      "ratios": [{ "spell": 87, "ratio": 1 }, { "spell": 86, "ratio": 1 }],
+      "notes": "",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "druid-2x-fork-ice-burst-eternal-winter",
+      "vocation": "druid",
+      "name": "2x Fork + Ice Burst + Eternal Winter",
+      "ratios": [{ "spell": 87, "ratio": 8 }, { "spell": 86, "ratio": 9 }, { "spell": 38, "ratio": 2 }, { "spell": 46, "ratio": 1 }],
+      "notes": "Ciclo de ~20 casts com um Eternal Winter (cooldown do UE). Ice Burst: informe o estágio (stage) para incluir a parte \"Green HP\".",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    },
+    {
+      "id": "druid-forked-glacier-strong-ice-wave",
+      "vocation": "druid",
+      "name": "Forked Glacier → Strong Ice Wave",
+      "ratios": [{ "spell": 86, "ratio": 1 }, { "spell": 48, "ratio": 1 }],
+      "notes": "",
+      "status": "tibiapal",
+      "source": "TibiaPal (Kusnier)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "recordedAt": "2026-12-06"
+    }
+  ]
+}

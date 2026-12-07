@@ -1,0 +1,3971 @@
+{
+  "description": "Wheel of Destiny options per vocation and how each one enters the TibiaTools damage engine. Structure and vocations from TibiaWiki (CC BY-SA); values checked against the official Wheel of Destiny Planner on tibia.com (2026-12-06). Only damage-relevant effects are mapped; the rest carry a note.",
+  "sources": [
+    "https://tibia.fandom.com/wiki/Wheel_of_Destiny/Conviction_Perks",
+    "https://tibia.fandom.com/wiki/Wheel_of_Destiny/Revelation_Perks",
+    "https://tibia.fandom.com/wiki/Supreme_Mod",
+    "https://www.tibia.com/community/?subtopic=wheelofdestinyplanner"
+  ],
+  "recordedAt": "2026-12-06",
+  "options": [
+    {
+      "id": "augment-fierce-berserk",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "augment",
+      "name": "Augmented Fierce Berserk",
+      "spells": [
+        "Fierce Berserk"
+      ],
+      "maxLevel": 2,
+      "convictionId": 10,
+      "levelTexts": [
+        "-30 Mana Cost",
+        "+10% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Fierce Berserk base damage",
+          "value": 10,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-intense-wound-cleansing",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "augment",
+      "name": "Augmented Intense Wound Cleansing",
+      "spells": [
+        "Intense Wound Cleansing"
+      ],
+      "maxLevel": 2,
+      "convictionId": 11,
+      "levelTexts": [
+        "+125% Base Healing",
+        "-60s Cooldown"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-front-sweep",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "augment",
+      "name": "Augmented Front Sweep",
+      "spells": [
+        "Front Sweep"
+      ],
+      "maxLevel": 2,
+      "convictionId": 12,
+      "levelTexts": [
+        "+40% Base Damage",
+        "Expanded Shape"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Front Sweep base damage",
+          "value": 40,
+          "fromLevel": 1
+        },
+        {
+          "type": "area",
+          "scopes": [
+            "front-sweep"
+          ],
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-groundshaker",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "augment",
+      "name": "Augmented Groundshaker",
+      "spells": [
+        "Groundshaker"
+      ],
+      "maxLevel": 2,
+      "convictionId": 13,
+      "levelTexts": [
+        "-2s Cooldown",
+        "+12.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Groundshaker"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Groundshaker base damage",
+          "value": 12.5,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-shield-slam",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "augment",
+      "name": "Augmented Shield Slam",
+      "spells": [
+        "Shield Slam"
+      ],
+      "maxLevel": 2,
+      "convictionId": 14,
+      "levelTexts": [
+        "Adds 15% life leech to this spell",
+        "-25% damage from the next hostile auto attack"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-divine-caldera",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "augment",
+      "name": "Augmented Divine Caldera",
+      "spells": [
+        "Divine Caldera"
+      ],
+      "maxLevel": 2,
+      "convictionId": 18,
+      "levelTexts": [
+        "-20 Mana Cost",
+        "+10% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Caldera base damage",
+          "value": 10,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-divine-barrage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "augment",
+      "name": "Augmented Divine Barrage",
+      "spells": [
+        "Divine Barrage"
+      ],
+      "maxLevel": 2,
+      "convictionId": 19,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Barrage base damage",
+          "value": 8,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Divine Barrage base damage",
+          "value": 12,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-divine-dazzle",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "augment",
+      "name": "Augmented Divine Dazzle",
+      "spells": [
+        "Divine Dazzle"
+      ],
+      "maxLevel": 2,
+      "convictionId": 20,
+      "levelTexts": [
+        "Jumps to +2 additional targets",
+        "Duration increased; -8s Cooldown"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-strong-ethereal-spear",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "augment",
+      "name": "Augmented Strong Ethereal Spear",
+      "spells": [
+        "Strong Ethereal Spear"
+      ],
+      "maxLevel": 2,
+      "convictionId": 21,
+      "levelTexts": [
+        "-2s Cooldown",
+        "+380% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Strong Ethereal Spear"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Strong Ethereal Spear base damage",
+          "value": 380,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-ethereal-barrage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "augment",
+      "name": "Augmented Ethereal Barrage",
+      "spells": [
+        "Ethereal Barrage"
+      ],
+      "maxLevel": 2,
+      "convictionId": 22,
+      "levelTexts": [
+        "Adds 10% life leech to this spell",
+        "Adds 10% critical hit chance for this spell."
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ethereal Barrage critical hit chance",
+          "value": 10,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-great-fire-wave",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "augment",
+      "name": "Augmented Great Fire Wave",
+      "spells": [
+        "Great Fire Wave"
+      ],
+      "maxLevel": 2,
+      "convictionId": 24,
+      "levelTexts": [
+        "Adds 15% critical extra damage for this spell.",
+        "+5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Fire Wave critical hit damage",
+          "value": 15,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Great Fire Wave base damage",
+          "value": 5,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-energy-wave",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "augment",
+      "name": "Augmented Energy Wave",
+      "spells": [
+        "Energy Wave"
+      ],
+      "maxLevel": 2,
+      "convictionId": 25,
+      "levelTexts": [
+        "Affected area enlarged",
+        "+10% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "area",
+          "scopes": [
+            "energy-wave"
+          ],
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Energy Wave base damage",
+          "value": 10,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-special-spells",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "augment",
+      "name": "Augmented Special Spells",
+      "spells": [
+        "Lightning",
+        "Strong Energy Strike",
+        "Strong Flame Strike"
+      ],
+      "maxLevel": 2,
+      "convictionId": 26,
+      "levelTexts": [
+        "-4s Cooldown for Lightning, Strong Energy Strike and Strong Flame Strike",
+        "+50% Base Damage for Lightning, Strong Energy Strike and Strong Flame Strike"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Lightning",
+            "Strong Energy Strike",
+            "Strong Flame Strike"
+          ],
+          "seconds": 4,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Lightning base damage",
+          "value": 50,
+          "fromLevel": 2
+        },
+        {
+          "type": "perk",
+          "perk": "Strong Energy Strike base damage",
+          "value": 50,
+          "fromLevel": 2
+        },
+        {
+          "type": "perk",
+          "perk": "Strong Flame Strike base damage",
+          "value": 50,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-focus-spells",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "augment",
+      "name": "Augmented Focus Spells",
+      "spells": [
+        "Hell's Core",
+        "Rage of the Skies"
+      ],
+      "maxLevel": 2,
+      "convictionId": 27,
+      "levelTexts": [
+        "+5% Base Damage for Hell's Core and Rage of the Skies",
+        "-4s Cooldown; Focus secondary group cooldown -4s for Hell's Core and Rage of the Skies"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Hell's Core base damage",
+          "value": 5,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Rage of the Skies base damage",
+          "value": 5,
+          "fromLevel": 1
+        },
+        {
+          "type": "cooldown",
+          "spells": [
+            "Hell's Core",
+            "Rage of the Skies"
+          ],
+          "seconds": 4,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-forked-spells",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "augment",
+      "name": "Augmented Forked Spells",
+      "spells": [
+        "Forked Thorns",
+        "Forked Glacier"
+      ],
+      "maxLevel": 2,
+      "convictionId": 29,
+      "levelTexts": [
+        "-2s Cooldown for Forked Thorns and Forked Glacier",
+        "Jumps to +1 additional target for Forked Thorns and Forked Glacier"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Forked Thorns",
+            "Forked Glacier"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        },
+        {
+          "type": "creaturesHit",
+          "scopes": [
+            "forked-thorns",
+            "forked-glacier"
+          ],
+          "extraTargets": 1,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-terra-wave",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "augment",
+      "name": "Augmented Terra Wave",
+      "spells": [
+        "Terra Wave"
+      ],
+      "maxLevel": 2,
+      "convictionId": 30,
+      "levelTexts": [
+        "+6.5% Base Damage",
+        "Adds 10% life leech to this spell"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Terra Wave base damage",
+          "value": 6.5,
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "augment-strong-ice-wave",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "augment",
+      "name": "Augmented Strong Ice Wave",
+      "spells": [
+        "Strong Ice Wave"
+      ],
+      "maxLevel": 2,
+      "convictionId": 31,
+      "levelTexts": [
+        "+6% Base Damage",
+        "Expanded Shape"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Strong Ice Wave base damage",
+          "value": 6,
+          "fromLevel": 1
+        },
+        {
+          "type": "area",
+          "scopes": [
+            "strong-ice-wave"
+          ],
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-mass-healing",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "augment",
+      "name": "Augmented Mass Healing",
+      "spells": [
+        "Mass Healing"
+      ],
+      "maxLevel": 2,
+      "convictionId": 32,
+      "levelTexts": [
+        "+4% Base Healing",
+        "Affected area enlarged"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-heal-friend",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "augment",
+      "name": "Augmented Heal Friend",
+      "spells": [
+        "Heal Friend"
+      ],
+      "maxLevel": 2,
+      "convictionId": 33,
+      "levelTexts": [
+        "+4% Base Healing",
+        "+6% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-death-echo",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "augment",
+      "name": "Augmented Death Echo",
+      "spells": [
+        "Death Echo"
+      ],
+      "maxLevel": 2,
+      "convictionId": 36,
+      "levelTexts": [
+        "-2s Cooldown",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Death Echo"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Death Echo base damage",
+          "value": 12,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-thousand-fist-blows",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "augment",
+      "name": "Augmented Thousand Fist Blows",
+      "spells": [
+        "Thousand Fist Blows"
+      ],
+      "maxLevel": 2,
+      "convictionId": 41,
+      "levelTexts": [
+        "Adds 40% critical extra damage for this spell.",
+        "-4s Cooldown"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Thousand Fist Blows critical hit damage",
+          "value": 40,
+          "fromLevel": 1
+        },
+        {
+          "type": "cooldown",
+          "spells": [
+            "Thousand Fist Blows"
+          ],
+          "seconds": 4,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-mass-spirit-mend",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "augment",
+      "name": "Augmented Mass Spirit Mend",
+      "spells": [
+        "Mass Spirit Mend"
+      ],
+      "maxLevel": 2,
+      "convictionId": 42,
+      "levelTexts": [
+        "+8% Base Healing",
+        "-4s Cooldown"
+      ],
+      "effects": []
+    },
+    {
+      "id": "augment-mystic-repulse",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "augment",
+      "name": "Augmented Mystic Repulse",
+      "spells": [
+        "Mystic Repulse"
+      ],
+      "maxLevel": 2,
+      "convictionId": 43,
+      "levelTexts": [
+        "-4s Cooldown",
+        "+60% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Mystic Repulse"
+          ],
+          "seconds": 4,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Mystic Repulse base damage",
+          "value": 60,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-chained-penance",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "augment",
+      "name": "Augmented Chained Penance",
+      "spells": [
+        "Chained Penance"
+      ],
+      "maxLevel": 2,
+      "convictionId": 44,
+      "levelTexts": [
+        "Jumps to +1 additional target",
+        "+18% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "creaturesHit",
+          "scopes": [
+            "chained-penance"
+          ],
+          "extraTargets": 1,
+          "fromLevel": 1
+        },
+        {
+          "type": "perk",
+          "perk": "Chained Penance base damage",
+          "value": 18,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "augment-flurry-of-blows",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "augment",
+      "name": "Augmented Flurry of Blows",
+      "spells": [
+        "Flurry of Blows"
+      ],
+      "maxLevel": 2,
+      "convictionId": 45,
+      "levelTexts": [
+        "Range increased by 1",
+        "+15% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Flurry of Blows base damage",
+          "value": 15,
+          "fromLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "gem-ultimate-healing-base-healing",
+      "vocations": [
+        "sorcerer",
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ultimate Healing — Base Healing",
+      "spells": [
+        "Ultimate Healing"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 4,
+      "levelTexts": [
+        "+5% Base Healing",
+        "+5.5% Base Healing",
+        "+6% Base Healing",
+        "+7.5% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-avatar-of-steel-cooldown",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Avatar of Steel — Cooldown",
+      "spells": [
+        "Avatar of Steel"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 6,
+      "levelTexts": [
+        "-900s Cooldown",
+        "-900s Cooldown, +0.33% Momentum",
+        "-900s Cooldown, +0.66% Momentum",
+        "-900s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-executioner-s-throw-cooldown",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Executioner's Throw — Cooldown",
+      "spells": [
+        "Executioner's Throw"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 7,
+      "levelTexts": [
+        "-2s Cooldown",
+        "-2s Cooldown, +0.33% Momentum",
+        "-2s Cooldown, +0.66% Momentum",
+        "-2s Cooldown, +1% Momentum"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Executioner's Throw"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-executioner-s-throw-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Executioner's Throw — Base Damage",
+      "spells": [
+        "Executioner's Throw"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 8,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Executioner's Throw base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-executioner-s-throw-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Executioner's Throw — Critical Extra Damage",
+      "spells": [
+        "Executioner's Throw"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 9,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Executioner's Throw critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-fierce-berserk-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Fierce Berserk — Base Damage",
+      "spells": [
+        "Fierce Berserk"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 10,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Fierce Berserk base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-fierce-berserk-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Fierce Berserk — Critical Extra Damage",
+      "spells": [
+        "Fierce Berserk"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 11,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Fierce Berserk critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-berserk-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Berserk — Base Damage",
+      "spells": [
+        "Berserk"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 12,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Berserk base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-berserk-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Berserk — Critical Extra Damage",
+      "spells": [
+        "Berserk"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 13,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Berserk critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-front-sweep-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Front Sweep — Base Damage",
+      "spells": [
+        "Front Sweep"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 14,
+      "levelTexts": [
+        "+7% Base Damage",
+        "+7.7% Base Damage",
+        "+8.4% Base Damage",
+        "+10.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Front Sweep base damage",
+          "valuesByLevel": [
+            7,
+            7.7,
+            8.4,
+            10.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-front-sweep-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Front Sweep — Critical Extra Damage",
+      "spells": [
+        "Front Sweep"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 15,
+      "levelTexts": [
+        "+14% Critical Extra Damage",
+        "+15.4% Critical Extra Damage",
+        "+16.8% Critical Extra Damage",
+        "+21% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Front Sweep critical hit damage",
+          "valuesByLevel": [
+            14,
+            15.4,
+            16.8,
+            21
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-groundshaker-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Groundshaker — Base Damage",
+      "spells": [
+        "Groundshaker"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 16,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Groundshaker base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-groundshaker-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Groundshaker — Critical Extra Damage",
+      "spells": [
+        "Groundshaker"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 17,
+      "levelTexts": [
+        "+16% Critical Extra Damage",
+        "+17.6% Critical Extra Damage",
+        "+19.2% Critical Extra Damage",
+        "+24% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Groundshaker critical hit damage",
+          "valuesByLevel": [
+            16,
+            17.6,
+            19.2,
+            24
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-annihilation-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Annihilation — Base Damage",
+      "spells": [
+        "Annihilation"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 18,
+      "levelTexts": [
+        "+12% Base Damage",
+        "+13.2% Base Damage",
+        "+14.4% Base Damage",
+        "+18% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Annihilation base damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-annihilation-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Annihilation — Critical Extra Damage",
+      "spells": [
+        "Annihilation"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 19,
+      "levelTexts": [
+        "+24% Critical Extra Damage",
+        "+26.4% Critical Extra Damage",
+        "+28.8% Critical Extra Damage",
+        "+36% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Annihilation critical hit damage",
+          "valuesByLevel": [
+            24,
+            26.4,
+            28.8,
+            36
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-fair-wound-cleansing-base-healing",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Fair Wound Cleansing — Base Healing",
+      "spells": [
+        "Fair Wound Cleansing"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 20,
+      "levelTexts": [
+        "+10% Base Healing",
+        "+11% Base Healing",
+        "+12% Base Healing",
+        "+15% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-avatar-of-light-cooldown",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Avatar of Light — Cooldown",
+      "spells": [
+        "Avatar of Light"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 24,
+      "levelTexts": [
+        "-900s Cooldown",
+        "-900s Cooldown, +0.33% Momentum",
+        "-900s Cooldown, +0.66% Momentum",
+        "-900s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-divine-dazzle-jumps",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Dazzle — Jumps",
+      "spells": [
+        "Divine Dazzle"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 25,
+      "levelTexts": [
+        "Jumps to +1 additional target",
+        "Range increased by 1, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +2 additional targets"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-divine-grenade-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Grenade — Base Damage",
+      "spells": [
+        "Divine Grenade"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 26,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Grenade base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-grenade-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Grenade — Critical Extra Damage",
+      "spells": [
+        "Divine Grenade"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 27,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Grenade critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-caldera-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Caldera — Base Damage",
+      "spells": [
+        "Divine Caldera"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 28,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Caldera base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-caldera-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Caldera — Critical Extra Damage",
+      "spells": [
+        "Divine Caldera"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 29,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Caldera critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-missile-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Missile — Base Damage",
+      "spells": [
+        "Divine Missile"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 30,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Missile base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-missile-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Missile — Critical Extra Damage",
+      "spells": [
+        "Divine Missile"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 31,
+      "levelTexts": [
+        "+16% Critical Extra Damage",
+        "+17.6% Critical Extra Damage",
+        "+19.2% Critical Extra Damage",
+        "+24% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Missile critical hit damage",
+          "valuesByLevel": [
+            16,
+            17.6,
+            19.2,
+            24
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ethereal-spear-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ethereal Spear — Base Damage",
+      "spells": [
+        "Ethereal Spear"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 32,
+      "levelTexts": [
+        "+10% Base Damage",
+        "+11% Base Damage",
+        "+12% Base Damage",
+        "+15% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ethereal Spear base damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ethereal-spear-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ethereal Spear — Critical Extra Damage",
+      "spells": [
+        "Ethereal Spear"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 33,
+      "levelTexts": [
+        "+20% Critical Extra Damage",
+        "+22% Critical Extra Damage",
+        "+24% Critical Extra Damage",
+        "+30% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ethereal Spear critical hit damage",
+          "valuesByLevel": [
+            20,
+            22,
+            24,
+            30
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-strong-ethereal-spear-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Strong Ethereal Spear — Base Damage",
+      "spells": [
+        "Strong Ethereal Spear"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 34,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Strong Ethereal Spear base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-strong-ethereal-spear-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Strong Ethereal Spear — Critical Extra Damage",
+      "spells": [
+        "Strong Ethereal Spear"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 35,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Strong Ethereal Spear critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-empowerment-cooldown",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Empowerment — Cooldown",
+      "spells": [
+        "Divine Empowerment"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 36,
+      "levelTexts": [
+        "-6s Cooldown",
+        "-6s Cooldown, +0.33% Momentum",
+        "-6s Cooldown, +0.66% Momentum",
+        "-6s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-divine-grenade-cooldown",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Grenade — Cooldown",
+      "spells": [
+        "Divine Grenade"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 37,
+      "levelTexts": [
+        "-2s Cooldown",
+        "-2s Cooldown, +0.33% Momentum",
+        "-2s Cooldown, +0.66% Momentum",
+        "-2s Cooldown, +1% Momentum"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Divine Grenade"
+          ],
+          "seconds": 2,
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-salvation-base-healing",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Salvation — Base Healing",
+      "spells": [
+        "Salvation"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 38,
+      "levelTexts": [
+        "+6% Base Healing",
+        "+6.6% Base Healing",
+        "+7.2% Base Healing",
+        "+9% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-avatar-of-storm-cooldown",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Avatar of Storm — Cooldown",
+      "spells": [
+        "Avatar of Storm"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 42,
+      "levelTexts": [
+        "-900s Cooldown",
+        "-900s Cooldown, +0.33% Momentum",
+        "-900s Cooldown, +0.66% Momentum",
+        "-900s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-energy-wave-cooldown",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Energy Wave — Cooldown",
+      "spells": [
+        "Energy Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 43,
+      "levelTexts": [
+        "-1s Cooldown",
+        "-1s Cooldown, +0.33% Momentum",
+        "-1s Cooldown, +0.66% Momentum",
+        "-1s Cooldown, +1% Momentum"
+      ],
+      "effects": [
+        {
+          "type": "cooldown",
+          "spells": [
+            "Energy Wave"
+          ],
+          "seconds": 1,
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-death-beam-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Death Beam — Base Damage",
+      "spells": [
+        "Great Death Beam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 44,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Death Beam base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-death-beam-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Death Beam — Critical Extra Damage",
+      "spells": [
+        "Great Death Beam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 45,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Death Beam critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-hell-s-core-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Hell's Core — Base Damage",
+      "spells": [
+        "Hell's Core"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 46,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Hell's Core base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-hell-s-core-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Hell's Core — Critical Extra Damage",
+      "spells": [
+        "Hell's Core"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 47,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Hell's Core critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-energy-wave-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Energy Wave — Base Damage",
+      "spells": [
+        "Energy Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 48,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Energy Wave base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-energy-wave-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Energy Wave — Critical Extra Damage",
+      "spells": [
+        "Energy Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 49,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Energy Wave critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-fire-wave-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Fire Wave — Base Damage",
+      "spells": [
+        "Great Fire Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 50,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Fire Wave base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-fire-wave-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Fire Wave — Critical Extra Damage",
+      "spells": [
+        "Great Fire Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 51,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Fire Wave critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-rage-of-the-skies-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Rage of the Skies — Base Damage",
+      "spells": [
+        "Rage of the Skies"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 52,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Rage of the Skies base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-rage-of-the-skies-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Rage of the Skies — Critical Extra Damage",
+      "spells": [
+        "Rage of the Skies"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 53,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Rage of the Skies critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-energy-beam-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Energy Beam — Base Damage",
+      "spells": [
+        "Great Energy Beam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 54,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Energy Beam base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-great-energy-beam-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Great Energy Beam — Critical Extra Damage",
+      "spells": [
+        "Great Energy Beam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 55,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Great Energy Beam critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-avatar-of-nature-cooldown",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Avatar of Nature — Cooldown",
+      "spells": [
+        "Avatar of Nature"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 59,
+      "levelTexts": [
+        "-900s Cooldown",
+        "-900s Cooldown, +0.33% Momentum",
+        "-900s Cooldown, +0.66% Momentum",
+        "-900s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-nature-s-embrace-cooldown",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Nature's Embrace — Cooldown",
+      "spells": [
+        "Nature's Embrace"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 60,
+      "levelTexts": [
+        "-10s Cooldown",
+        "-10s Cooldown, +0.33% Momentum",
+        "-10s Cooldown, +0.66% Momentum",
+        "-10s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-terra-burst-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Terra Burst — Base Damage",
+      "spells": [
+        "Terra Burst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 61,
+      "levelTexts": [
+        "+7% Base Damage",
+        "+7.7% Base Damage",
+        "+8.4% Base Damage",
+        "+10.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Terra Burst base damage",
+          "valuesByLevel": [
+            7,
+            7.7,
+            8.4,
+            10.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-terra-burst-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Terra Burst — Critical Extra Damage",
+      "spells": [
+        "Terra Burst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 62,
+      "levelTexts": [
+        "+14% Critical Extra Damage",
+        "+15.4% Critical Extra Damage",
+        "+16.8% Critical Extra Damage",
+        "+21% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Terra Burst critical hit damage",
+          "valuesByLevel": [
+            14,
+            15.4,
+            16.8,
+            21
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ice-burst-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ice Burst — Base Damage",
+      "spells": [
+        "Ice Burst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 63,
+      "levelTexts": [
+        "+7% Base Damage",
+        "+7.7% Base Damage",
+        "+8.4% Base Damage",
+        "+10.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ice Burst base damage",
+          "valuesByLevel": [
+            7,
+            7.7,
+            8.4,
+            10.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ice-burst-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ice Burst — Critical Extra Damage",
+      "spells": [
+        "Ice Burst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 64,
+      "levelTexts": [
+        "+14% Critical Extra Damage",
+        "+15.4% Critical Extra Damage",
+        "+16.8% Critical Extra Damage",
+        "+21% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ice Burst critical hit damage",
+          "valuesByLevel": [
+            14,
+            15.4,
+            16.8,
+            21
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-eternal-winter-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Eternal Winter — Base Damage",
+      "spells": [
+        "Eternal Winter"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 65,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Eternal Winter base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-eternal-winter-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Eternal Winter — Critical Extra Damage",
+      "spells": [
+        "Eternal Winter"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 66,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Eternal Winter critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-terra-wave-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Terra Wave — Base Damage",
+      "spells": [
+        "Terra Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 67,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Terra Wave base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-terra-wave-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Terra Wave — Critical Extra Damage",
+      "spells": [
+        "Terra Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 68,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Terra Wave critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-strong-ice-wave-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Strong Ice Wave — Base Damage",
+      "spells": [
+        "Strong Ice Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 69,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Strong Ice Wave base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-strong-ice-wave-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Strong Ice Wave — Critical Extra Damage",
+      "spells": [
+        "Strong Ice Wave"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 70,
+      "levelTexts": [
+        "+15% Critical Extra Damage",
+        "+16.5% Critical Extra Damage",
+        "+18% Critical Extra Damage",
+        "+22.5% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Strong Ice Wave critical hit damage",
+          "valuesByLevel": [
+            15,
+            16.5,
+            18,
+            22.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-heal-friend-base-healing",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Heal Friend — Base Healing",
+      "spells": [
+        "Heal Friend"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 71,
+      "levelTexts": [
+        "+5% Base Healing",
+        "+5.5% Base Healing",
+        "+6% Base Healing",
+        "+7.5% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-mass-healing-base-healing",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Mass Healing — Base Healing",
+      "spells": [
+        "Mass Healing"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 72,
+      "levelTexts": [
+        "+5% Base Healing",
+        "+5.5% Base Healing",
+        "+6% Base Healing",
+        "+7.5% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-avatar-of-balance-cooldown",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Avatar of Balance — Cooldown",
+      "spells": [
+        "Avatar of Balance"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 76,
+      "levelTexts": [
+        "-900s Cooldown",
+        "-900s Cooldown, +0.33% Momentum",
+        "-900s Cooldown, +0.66% Momentum",
+        "-900s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-spirit-mend-base-healing",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Spirit Mend — Base Healing",
+      "spells": [
+        "Spirit Mend"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 77,
+      "levelTexts": [
+        "+6% Base Healing",
+        "+6.6% Base Healing",
+        "+7.2% Base Healing",
+        "+9% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-spiritual-outburst-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Spiritual Outburst — Base Damage",
+      "spells": [
+        "Spiritual Outburst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 78,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Spiritual Outburst base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-spiritual-outburst-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Spiritual Outburst — Critical Extra Damage",
+      "spells": [
+        "Spiritual Outburst"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 79,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Spiritual Outburst critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forceful-uppercut-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forceful Uppercut — Base Damage",
+      "spells": [
+        "Forceful Uppercut"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 80,
+      "levelTexts": [
+        "+10% Base Damage",
+        "+11% Base Damage",
+        "+12% Base Damage",
+        "+15% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forceful Uppercut base damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forceful-uppercut-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forceful Uppercut — Critical Extra Damage",
+      "spells": [
+        "Forceful Uppercut"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 81,
+      "levelTexts": [
+        "+20% Critical Extra Damage",
+        "+22% Critical Extra Damage",
+        "+24% Critical Extra Damage",
+        "+30% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forceful Uppercut critical hit damage",
+          "valuesByLevel": [
+            20,
+            22,
+            24,
+            30
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-flurry-of-blows-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Flurry of Blows — Base Damage",
+      "spells": [
+        "Flurry of Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 82,
+      "levelTexts": [
+        "+7% Base Damage",
+        "+7.7% Base Damage",
+        "+8.4% Base Damage",
+        "+10.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Flurry of Blows base damage",
+          "valuesByLevel": [
+            7,
+            7.7,
+            8.4,
+            10.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-flurry-of-blows-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Flurry of Blows — Critical Extra Damage",
+      "spells": [
+        "Flurry of Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 83,
+      "levelTexts": [
+        "+14% Critical Extra Damage",
+        "+15.4% Critical Extra Damage",
+        "+16.8% Critical Extra Damage",
+        "+21% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Flurry of Blows critical hit damage",
+          "valuesByLevel": [
+            14,
+            15.4,
+            16.8,
+            21
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-greater-flurry-of-blows-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Greater Flurry of Blows — Base Damage",
+      "spells": [
+        "Greater Flurry of Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 84,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Greater Flurry of Blows base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-greater-flurry-of-blows-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Greater Flurry of Blows — Critical Extra Damage",
+      "spells": [
+        "Greater Flurry of Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 85,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Greater Flurry of Blows critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-sweeping-takedown-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Sweeping Takedown — Base Damage",
+      "spells": [
+        "Sweeping Takedown"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 86,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Sweeping Takedown base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-sweeping-takedown-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Sweeping Takedown — Critical Extra Damage",
+      "spells": [
+        "Sweeping Takedown"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 87,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Sweeping Takedown critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-focus-serenity-cooldown",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Focus Serenity — Cooldown",
+      "spells": [
+        "Focus Serenity"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 88,
+      "levelTexts": [
+        "-150s Cooldown",
+        "-150s Cooldown, +0.33% Momentum",
+        "-150s Cooldown, +0.66% Momentum",
+        "-150s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-focus-harmony-cooldown",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Focus Harmony — Cooldown",
+      "spells": [
+        "Focus Harmony"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 89,
+      "levelTexts": [
+        "-30s Cooldown",
+        "-30s Cooldown, +0.33% Momentum",
+        "-30s Cooldown, +0.66% Momentum",
+        "-30s Cooldown, +1% Momentum"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-mass-spirit-mend-base-healing",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Mass Spirit Mend — Base Healing",
+      "spells": [
+        "Mass Spirit Mend"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 90,
+      "levelTexts": [
+        "+5% Base Healing",
+        "+5.5% Base Healing",
+        "+6% Base Healing",
+        "+7.5% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-shield-slam-base-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Shield Slam — Base Damage",
+      "spells": [
+        "Shield Slam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 94,
+      "levelTexts": [
+        "+10% Base Damage",
+        "+11% Base Damage",
+        "+12% Base Damage",
+        "+15% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Shield Slam base damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-shield-slam-critical-extra-damage",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Shield Slam — Critical Extra Damage",
+      "spells": [
+        "Shield Slam"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 95,
+      "levelTexts": [
+        "+15% Critical Extra Damage",
+        "+16.5% Critical Extra Damage",
+        "+18% Critical Extra Damage",
+        "+22.5% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Shield Slam critical hit damage",
+          "valuesByLevel": [
+            15,
+            16.5,
+            18,
+            22.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-intense-wound-cleansing-base-healing",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Intense Wound Cleansing — Base Healing",
+      "spells": [
+        "Intense Wound Cleansing"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 96,
+      "levelTexts": [
+        "+20% Base Healing",
+        "+22% Base Healing",
+        "+24% Base Healing",
+        "+30% Base Healing"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-chivalrous-challenge-jumps",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Chivalrous Challenge — Jumps",
+      "spells": [
+        "Chivalrous Challenge"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 97,
+      "levelTexts": [
+        "Jumps to +1 additional target",
+        "Range increased by 1, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +2 additional targets"
+      ],
+      "effects": []
+    },
+    {
+      "id": "gem-divine-barrage-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Barrage — Base Damage",
+      "spells": [
+        "Divine Barrage"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 98,
+      "levelTexts": [
+        "+8% Base Damage",
+        "+8.8% Base Damage",
+        "+9.6% Base Damage",
+        "+12% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Barrage base damage",
+          "valuesByLevel": [
+            8,
+            8.8,
+            9.6,
+            12
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-divine-barrage-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Divine Barrage — Critical Extra Damage",
+      "spells": [
+        "Divine Barrage"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 99,
+      "levelTexts": [
+        "+15% Critical Extra Damage",
+        "+16.5% Critical Extra Damage",
+        "+18% Critical Extra Damage",
+        "+22.5% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Divine Barrage critical hit damage",
+          "valuesByLevel": [
+            15,
+            16.5,
+            18,
+            22.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ethereal-barrage-base-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ethereal Barrage — Base Damage",
+      "spells": [
+        "Ethereal Barrage"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 100,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ethereal Barrage base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-ethereal-barrage-critical-extra-damage",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Ethereal Barrage — Critical Extra Damage",
+      "spells": [
+        "Ethereal Barrage"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 101,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Ethereal Barrage critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-death-echo-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Death Echo — Base Damage",
+      "spells": [
+        "Death Echo"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 102,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Death Echo base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-death-echo-critical-extra-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Death Echo — Critical Extra Damage",
+      "spells": [
+        "Death Echo"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 103,
+      "levelTexts": [
+        "+10% Critical Extra Damage",
+        "+11% Critical Extra Damage",
+        "+12% Critical Extra Damage",
+        "+15% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Death Echo critical hit damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-lightning-base-damage",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Lightning — Base Damage",
+      "spells": [
+        "Lightning"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 104,
+      "levelTexts": [
+        "+10% Base Damage",
+        "+11% Base Damage",
+        "+12% Base Damage",
+        "+15% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Lightning base damage",
+          "valuesByLevel": [
+            10,
+            11,
+            12,
+            15
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-lightning-jumps",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Lightning — Jumps",
+      "spells": [
+        "Lightning"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 105,
+      "levelTexts": [
+        "Jumps to +1 additional target",
+        "Range increased by 1, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +1 additional target",
+        "Range increased by 2, Jumps to +2 additional targets"
+      ],
+      "effects": [
+        {
+          "type": "creaturesHit",
+          "scopes": [
+            "lightning"
+          ],
+          "extraTargetsByLevel": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forked-glacier-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forked Glacier — Base Damage",
+      "spells": [
+        "Forked Glacier"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 106,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forked Glacier base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forked-glacier-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forked Glacier — Critical Extra Damage",
+      "spells": [
+        "Forked Glacier"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 107,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forked Glacier critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forked-thorns-base-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forked Thorns — Base Damage",
+      "spells": [
+        "Forked Thorns"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 108,
+      "levelTexts": [
+        "+6% Base Damage",
+        "+6.6% Base Damage",
+        "+7.2% Base Damage",
+        "+9% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forked Thorns base damage",
+          "valuesByLevel": [
+            6,
+            6.6,
+            7.2,
+            9
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-forked-thorns-critical-extra-damage",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Forked Thorns — Critical Extra Damage",
+      "spells": [
+        "Forked Thorns"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 109,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Forked Thorns critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-chained-penance-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Chained Penance — Base Damage",
+      "spells": [
+        "Chained Penance"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 110,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Chained Penance base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-chained-penance-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Chained Penance — Critical Extra Damage",
+      "spells": [
+        "Chained Penance"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 111,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Chained Penance critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-thousand-fist-blows-base-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Thousand Fist Blows — Base Damage",
+      "spells": [
+        "Thousand Fist Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 112,
+      "levelTexts": [
+        "+5% Base Damage",
+        "+5.5% Base Damage",
+        "+6% Base Damage",
+        "+7.5% Base Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Thousand Fist Blows base damage",
+          "valuesByLevel": [
+            5,
+            5.5,
+            6,
+            7.5
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "gem-thousand-fist-blows-critical-extra-damage",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "gem",
+      "name": "Gem: Augmented Thousand Fist Blows — Critical Extra Damage",
+      "spells": [
+        "Thousand Fist Blows"
+      ],
+      "maxLevel": 4,
+      "supremeModId": 113,
+      "levelTexts": [
+        "+12% Critical Extra Damage",
+        "+13.2% Critical Extra Damage",
+        "+14.4% Critical Extra Damage",
+        "+18% Critical Extra Damage"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Thousand Fist Blows critical hit damage",
+          "valuesByLevel": [
+            12,
+            13.2,
+            14.4,
+            18
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-executioner-s-throw",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "revelation",
+      "name": "Executioner's Throw",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Throwing attack that deals massive damage to enemies with low hit points.",
+      "effects": [
+        {
+          "type": "stage",
+          "scopes": [
+            "exec-throw"
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-combat-mastery",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "revelation",
+      "name": "Combat Mastery",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Improve your combat prowess based on the equipment you use.",
+      "effects": [
+        {
+          "type": "stagedPerk",
+          "perk": "Combat Mastery",
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-avatar-of-steel",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "revelation",
+      "name": "Avatar of Steel",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Transforms you into a powerful form that reduces damage taken and increases damage dealt.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-divine-grenade",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "revelation",
+      "name": "Divine Grenade",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Deploy a powerful delayed effect that deals holy damage.",
+      "effects": [
+        {
+          "type": "stage",
+          "scopes": [
+            "divine-grenade"
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-divine-empowerment",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "revelation",
+      "name": "Divine Empowerment",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "This support spell creates a field that increases your dealt damage.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-avatar-of-light",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "revelation",
+      "name": "Avatar of Light",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Transforms you into a powerful form that reduces damage taken and increases damage dealt.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-beam-mastery",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "revelation",
+      "name": "Beam Mastery",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Boosts all of your beam spells.",
+      "effects": [
+        {
+          "type": "stage",
+          "scopes": [
+            "great-death-beam",
+            "great-energy-beam",
+            "energy-beam"
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-lord-of-destruction",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "revelation",
+      "name": "Lord of Destruction",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Improve damage, critical hit chance and critical damage for spells with the damage type of your elemental stance.",
+      "effects": [
+        {
+          "type": "stagedPerk",
+          "perk": "Lord of Destruction",
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-avatar-of-storm",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "revelation",
+      "name": "Avatar of Storm",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Transforms you into a powerful form that reduces damage taken and increases damage dealt.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-twin-bursts",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "revelation",
+      "name": "Twin Bursts",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Powerful ring spell that deals ice or earth damage that is enhanced against targets with high hit points.",
+      "effects": [
+        {
+          "type": "stage",
+          "scopes": [
+            "ice-burst",
+            "terra-burst"
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-blessing-of-the-grove",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "revelation",
+      "name": "Blessing of the Grove",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Allows your healing spells to achieve critical hits and increases your healing if the target's missing hit points is below certain thresholds.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-avatar-of-nature",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "revelation",
+      "name": "Avatar of Nature",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Transforms you into a powerful form that reduces damage taken and increases damage dealt.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-spiritual-outburst",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "revelation",
+      "name": "Spiritual Outburst",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "A powerful spell that consumes Harmony to release a massive chain attack.",
+      "effects": [
+        {
+          "type": "stage",
+          "scopes": [
+            "spiritual-outburst"
+          ],
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-ascetic",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "revelation",
+      "name": "Ascetic",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Improve all spenders and allows mantra to improve the damage of your attacks.",
+      "effects": [
+        {
+          "type": "stagedPerk",
+          "perk": "Ascetic",
+          "fromLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "revelation-avatar-of-balance",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "revelation",
+      "name": "Avatar of Balance",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Transforms you into a powerful form that reduces damage taken and increases damage dealt.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "revelation-gift-of-life",
+      "vocations": [
+        "knight",
+        "paladin",
+        "sorcerer",
+        "druid",
+        "monk"
+      ],
+      "kind": "revelation",
+      "name": "Gift of Life",
+      "maxLevel": 3,
+      "levelTexts": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3"
+      ],
+      "summary": "Allows you to survive an otherwise fatal blow.",
+      "effects": [],
+      "note": "O motor do TibiaTools não modela este perk no dano por turno."
+    },
+    {
+      "id": "conviction-runic-mastery",
+      "vocations": [
+        "sorcerer",
+        "druid"
+      ],
+      "kind": "conviction",
+      "name": "Runic Mastery",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [
+        {
+          "type": "perk",
+          "perk": "Runic mastery",
+          "value": 1,
+          "fromLevel": 1
+        }
+      ],
+      "note": "Só precisa estar presente."
+    },
+    {
+      "id": "conviction-focus-mastery",
+      "vocations": [
+        "sorcerer"
+      ],
+      "kind": "conviction",
+      "name": "Focus Mastery",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [
+        {
+          "type": "focusMastery",
+          "fromLevel": 1
+        }
+      ],
+      "note": "O valor do perk é a magia lançada logo depois do focus spell (UE)."
+    },
+    {
+      "id": "conviction-battle-instinct",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "conviction",
+      "name": "Battle Instinct",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Bônus situacional (5+ criaturas adjacentes): não modelado."
+    },
+    {
+      "id": "conviction-battle-healing",
+      "vocations": [
+        "knight"
+      ],
+      "kind": "conviction",
+      "name": "Battle Healing",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Cura: não afeta o dano."
+    },
+    {
+      "id": "conviction-positional-tactics",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "conviction",
+      "name": "Positional Tactics",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Bônus situacional de skill/magic level: não modelado; se estiver ativo na ficha, já conta."
+    },
+    {
+      "id": "conviction-ballistic-mastery",
+      "vocations": [
+        "paladin"
+      ],
+      "kind": "conviction",
+      "name": "Ballistic Mastery",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Crossbow: +10% critical extra damage; bow: +4% physical e holy pierce. Adicione como perk se usar essa arma."
+    },
+    {
+      "id": "conviction-healing-link",
+      "vocations": [
+        "druid"
+      ],
+      "kind": "conviction",
+      "name": "Healing Link",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Cura: não afeta o dano."
+    },
+    {
+      "id": "conviction-sanctuary",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "conviction",
+      "name": "Sanctuary",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "+10% de dano contra alvos adjacentes: não modelado."
+    },
+    {
+      "id": "conviction-guiding-presence",
+      "vocations": [
+        "monk"
+      ],
+      "kind": "conviction",
+      "name": "Guiding Presence",
+      "maxLevel": 1,
+      "levelTexts": [
+        "Ativo"
+      ],
+      "effects": [],
+      "note": "Bônus de party: não afeta o dano."
+    }
+  ]
+}

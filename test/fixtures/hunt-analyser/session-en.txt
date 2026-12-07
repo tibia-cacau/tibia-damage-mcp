@@ -1,0 +1,21 @@
+Session data: From 2026-11-20, 14:02:11 to 2026-11-20, 15:23:40
+Session: 01:21h
+Raw XP Gain: 4,512,330
+XP Gain: 6,768,495
+Raw XP/h: 3,342,467
+XP/h: 5,013,700
+Loot: 1,204,551
+Supplies: 803,227
+Balance: 401,324
+Damage: 18,233,904
+Damage/h: 13,506,595
+Healing: 2,330,118
+Healing/h: 1,726,013
+Killed Monsters:
+  1,234x dragon lord
+  412x dragon
+  37x frost dragons
+  2x dragon lord hatchling
+Looted Items:
+  3,456x gold coin
+  12x dragon ham

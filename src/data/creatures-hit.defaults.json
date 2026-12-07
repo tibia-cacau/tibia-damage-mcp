@@ -1,0 +1,668 @@
+{
+  "description": "Default creatures hit per cast (average creatures hit by each cast of a rotation part, area hunts). Values come from TibiaPal's \"Average Targets\" table (Kusnier, used with permission, 2026-12-06), which was built from Porfz's Classificador study. Rows with permission 'pending' are never served. 'isBundleTotal' marks a value that is the total across every part of a bundled spell, recorded on the base spell id; it is split with BUNDLE_SPLIT_RULES.",
+  "rows": [
+    {
+      "spellId": 73,
+      "creaturesHit": 9.1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 73,
+      "creaturesHit": 9.1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 73,
+      "creaturesHit": 9.1,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 73,
+      "creaturesHit": 9.1,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 73,
+      "creaturesHit": 9.1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 72,
+      "creaturesHit": 9.1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 72,
+      "creaturesHit": 9.1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 72,
+      "creaturesHit": 9.1,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 72,
+      "creaturesHit": 9.1,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 72,
+      "creaturesHit": 9.1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 74,
+      "creaturesHit": 9.1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 74,
+      "creaturesHit": 9.1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 74,
+      "creaturesHit": 9.1,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 74,
+      "creaturesHit": 9.1,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 74,
+      "creaturesHit": 9.1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 75,
+      "creaturesHit": 9.1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 75,
+      "creaturesHit": 9.1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 75,
+      "creaturesHit": 9.1,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 75,
+      "creaturesHit": 9.1,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 75,
+      "creaturesHit": 9.1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 76,
+      "creaturesHit": 1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 76,
+      "creaturesHit": 1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 76,
+      "creaturesHit": 1,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 76,
+      "creaturesHit": 1,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 76,
+      "creaturesHit": 1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 2,
+      "creaturesHit": 6,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 3,
+      "creaturesHit": 6.3,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 4,
+      "creaturesHit": 6.3,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 5,
+      "creaturesHit": 4,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 6,
+      "creaturesHit": 3.2,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (total das duas partes; dividido pela fração medida)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01",
+      "isBundleTotal": true
+    },
+    {
+      "spellId": 10,
+      "creaturesHit": 1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 12,
+      "creaturesHit": 1,
+      "vocation": "knight",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 14,
+      "creaturesHit": 7.5,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 15,
+      "creaturesHit": 7.5,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 16,
+      "creaturesHit": 7.5,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 13,
+      "creaturesHit": 7.3,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 83,
+      "creaturesHit": 6.5,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 84,
+      "creaturesHit": 6.5,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 17,
+      "creaturesHit": 1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 19,
+      "creaturesHit": 1,
+      "vocation": "paladin",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 24,
+      "creaturesHit": 15.5,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 23,
+      "creaturesHit": 13.7,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 85,
+      "creaturesHit": 5.9,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 26,
+      "creaturesHit": 2.4,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (central)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 91,
+      "creaturesHit": 3.7,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (laterais)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 25,
+      "creaturesHit": 2.4,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (central)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 94,
+      "creaturesHit": 3.7,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (laterais)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 21,
+      "creaturesHit": 6.4,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 22,
+      "creaturesHit": 6.3,
+      "vocation": "sorcerer",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 47,
+      "creaturesHit": 15.5,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 46,
+      "creaturesHit": 13.7,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 38,
+      "creaturesHit": 9.5,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (total das duas partes; dividido pela fração medida)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01",
+      "isBundleTotal": true
+    },
+    {
+      "spellId": 42,
+      "creaturesHit": 9.5,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (total das duas partes; dividido pela fração medida)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01",
+      "isBundleTotal": true
+    },
+    {
+      "spellId": 86,
+      "creaturesHit": 7.5,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 87,
+      "creaturesHit": 6.7,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 37,
+      "creaturesHit": 5.8,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 48,
+      "creaturesHit": 5.3,
+      "vocation": "druid",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 59,
+      "creaturesHit": 5.9,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (primeira explosão)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 60,
+      "creaturesHit": 5.9,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador (segunda explosão: mesmo valor da primeira)",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 58,
+      "creaturesHit": 6.4,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 55,
+      "creaturesHit": 5,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 56,
+      "creaturesHit": 5.8,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 88,
+      "creaturesHit": 7.1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 57,
+      "creaturesHit": 4.3,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 63,
+      "creaturesHit": 1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "spellId": 64,
+      "creaturesHit": 1,
+      "vocation": "monk",
+      "huntType": "area",
+      "source": "TibiaPal (Kusnier): tabela \"Average Targets\", a partir do estudo do Porfz com o Classificador",
+      "sourceUrl": "https://tibiapal.com/damage-calculator",
+      "permission": "granted",
+      "recordedAt": "2026-12-01"
+    }
+  ]
+}

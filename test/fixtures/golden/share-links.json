@@ -1,0 +1,27 @@
+[
+ {
+  "name": "empty-default",
+  "url": "https://tibiatools.io/tools/calculator?s=NoJgNMwIwg7GAGMAORYpKRsBWBBddCQ4E-E6ONVLTdJPQqYl0s1wpEfIA",
+  "isDefaultEmptyState": true
+ },
+ {
+  "name": "link1-sorcerer",
+  "goldenLink": 1,
+  "url": "https://tibiatools.io/tools/calculator?s=NoJgNMwMwOxQrIgjGcSAcJ5gCzaQAxhIBsRhYJOYR5Wx5jDzFhBMR8AnDgUcDAC6giOhwoiOLiMggSqGVxToZ6bCohZli%2BUIhcuYPdHwyoaGVk6X44EADp4lmNRyWc4Eouv6oYJ5rwdIqGXvryYaAk2CDOfnLCEFGo9jjUhIp%2BUKnpBJYoJKlgGsBq-vaGJSB%2BSNkwCjLAeNQOINUk8jGWBCgOBAiuChCI6fYwtiQoSL0yvPj2IOIE1PWxmkiGSPZIbQSbQ8AkcMT2-VBHzGtNSjSOXAS2YIaxiZCwCMioxJjYeCxkzCoNGBO3wTFY4MY7E4PD4ECEqnEwKkjTkBxuJTKVXg2nCRhC%2BIgCGIZgsgR8oEeDgCoBcuHcnm8-kyzPJxCuVgYlmiBxAxwSqPkDjSXN8YGyIoy60oRUx2HgFWKlhqdQaSWaKTa506vJ6KX68EGVxGJ3GcimMwgcxOi0IK15GxOOxAe2IByONVOUHO9QoVykEjuD3Az2E3KeyhiOKe8gM4uw5lQQSTdjpixDRC48R5fKg4ZAkdQeathtQepN1oLoWOAZEMyAA"
+ },
+ {
+  "name": "link2-knight-axe",
+  "goldenLink": 2,
+  "url": "https://tibiatools.io/tools/calculator?s=NoJgNMwIwGwMwA44E5lgAxiuhap4FYCtxswCEMqpSiwRKH7KyoosB2AFgMwJh4BdCEjSYEBYZBCJ6AOkkQC7GlPYgpIDsUWgu4GFIJcwXdEZUgFmrmg0Qe5KVxhZzU6Fiyawr7EbA4N2dfORBwZCkOailXIKhBDygzcjl0ZA4YSjs1WSsYbBc3elygqy0oBFdojUSIaHhRMTdceni6GmKKKkxOqDomQZZelQR0XnIEIREUKgkPGUZrJUs1EogtHRsDIxMzCxJlvRyHVxB3epVvDd9gpUC74BNXSJEYiFcTBKSUgjSMrJgE7QPJyAroIpkewgsphDiVaolOqgWTKLybej6cgmEC2UzEFxrcAEsAcNQpKCySlwYTqQRAA"
+ },
+ {
+  "name": "link3-paladin",
+  "goldenLink": 3,
+  "url": "https://tibiatools.io/tools/calculator?s=NoJgNMwIwGwMwA44E5limVAGMI7oBYCwV1wB2cHHOGdHKBpw4x%2B8rAVnU5A4F0IIPrnKDIidFHEw0BcVHL1xHZeOhg60iAmIwAdNyicF%2BcvvxQQC7ue5x%2B6znHwh9HcmIicsr-SCgEBGRxAjQofRgELgQZSnQLZBAEa0cIaHgkVHRMZBxhFhJwiiowGi1mNiqieno8o05OASERPnVJKG1gWTB5CEVlIQI6WIhVRjTIDC1xXU1DHlMwc0trftsFhycXXHcsT3EfPwCgkIgwhKiYuPAIlGTU8UkegdUQYYUwOahLPuBnfBHXpoGCUQQYaxAA"
+ },
+ {
+  "name": "link4-knight-sword",
+  "goldenLink": 4,
+  "url": "https://tibiatools.io/tools/calculator?s=NoJgNMwIwGwMwA44E5lgAxgOxc1BYI6ArGFFGXNuFAHRQAsxzGtDC66DZFcWYfQiQH8oePCBgxSDEugC6YYsgKQGMMLMXQqY7cW5aIIBmijamZYvO3QyZbeFJjaMENYikQtAnohViem4EWmI4cwgCTHQfBgZtDW4YhDibCGgoJ1cEBBAaAW1yKm9ZdCwNcDhCxjJaZHQxXgK0yFhEFDRMHDwCImcKKCosGiDmUhj2Tm5yEVm%2B2bEyCSkZOUVlVWB1bAUIQaX9Q13QUwdbAYdjJVo4DRcwiOAvV1FjgNCwEIQsD2Ao1mU8QgiQByHi50y1xgOTy9iqe32JU45UIBQR0zqDQaAmaFjuAW4JjQTEKqNIQ2qNH25CBFBA8iAA"
+ }
+]

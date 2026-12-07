@@ -1,0 +1,12 @@
+rotação — hits e dano por componente/spell
+componente	turnos (uptime)	hits méd	Hits médios ajustados (grav san)	Dano médio sem crítico / hit	Dano médio com crítico / hit	Dano médio efetivo / turno	dano total
+Auto ataque	500 (83.3%)	5.20	5.80	400	460	1993.3	1196000 (55.0%)
+Divine Caldera	200 (33.3%)	7.90	8.60	500	580	763.7	458200 (21.1%)
+Divine Grenade	40 (6.7%)	8.40	9.10	900	1010	226.2	135700 (6.2%)
+Holy Flash	25 (4.2%)	3.00	3.20	150	170	21.3	12750 (0.6%)
+Total da sessão (600 turnos)						3004.5	1802650
+rotação — grav san ativo (utevo grav san confirmado)
+componentes de grav san aproveitados: 3/4 (75%)
+componente	turnos	hits méd	Dano médio sem crítico / hit	Dano médio com crítico / hit
+Auto ataque	120	5.10	420	480
+Divine Caldera	50	7.70	900	1000

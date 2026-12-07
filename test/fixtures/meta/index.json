@@ -1,0 +1,58 @@
+{
+ "resources": [
+  {
+   "name": "vocations",
+   "description": "Character vocation.",
+   "count": 5,
+   "url": "/api/v1/meta/vocations"
+  },
+  {
+   "name": "stances",
+   "description": "Only selectable stances affect damage.",
+   "count": 14,
+   "url": "/api/v1/meta/stances"
+  },
+  {
+   "name": "weapons",
+   "description": "Weapon id 1 (fists) is the default when no weapon is sent.",
+   "count": 861,
+   "url": "/api/v1/meta/weapons"
+  },
+  {
+   "name": "ammo",
+   "description": "Its type must match the weapon's ammoType.",
+   "count": 27,
+   "url": "/api/v1/meta/ammo"
+  },
+  {
+   "name": "shields",
+   "description": "Only use with one-handed weapons.",
+   "count": 115,
+   "url": "/api/v1/meta/shields"
+  },
+  {
+   "name": "perks",
+   "description": "The valueType says what type to send. A perk only applies to a spell matching every one of its scopes.",
+   "count": 286,
+   "url": "/api/v1/meta/perks"
+  },
+  {
+   "name": "spells",
+   "description": "If bundledSpellIds lists multiple spells, you need to send them all, sharing one ratio.",
+   "count": 104,
+   "url": "/api/v1/meta/spells"
+  },
+  {
+   "name": "creatures",
+   "description": "Creatures.",
+   "count": 846,
+   "url": "/api/v1/meta/creatures"
+  },
+  {
+   "name": "charms",
+   "description": "Charms. The charmTier is a range of 1-3.",
+   "count": 11,
+   "url": "/api/v1/meta/charms"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+component	turns (uptime)	avg hits	avg dmg (no crit) / hit	avg dmg (with crit) / hit	avg effective dmg / turn	total dmg
+Auto attack	90 (40.0%)	1.00	120	130	52.0	11700 (1.0%)
+Terra Burst	136 (60.4%)	8.94	700	800	3178.7	715200 (60.0%)
+└ no bonus		3.10	—	720	992.0	223200 (18.7%)
+└ with bonus (×1.40)		5.84	—	850	2186.7	492000 (41.3%)
+Ice Burst	40 (17.8%)	9.48	650	760	1601.2	360270 (30.2%)
+Avalanche	12 (5.3%)	7.00	280	300	112.0	25200 (2.1%)
+Session total (225 turns)					5299.9	1192470

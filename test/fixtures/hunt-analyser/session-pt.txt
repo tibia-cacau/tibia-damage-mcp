@@ -1,0 +1,10 @@
+Dados da sessão: De 2026-11-21, 10:00:00 a 2026-11-21, 12:05:00
+Sessão: 02:05h
+XP Bruta: 2.100.000
+Saque: 900.000
+Monstros mortos:
+    1.050x hydra
+    300x serpent spawn
+    45 × medusa
+Itens saqueados:
+    10x gold coin

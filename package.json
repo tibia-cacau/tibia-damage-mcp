@@ -1,0 +1,42 @@
+{
+  "name": "tibia-damage-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets AI assistants calculate Tibia damage with the TibiaTools engine and a measured creatures-hit layer.",
+  "license": "EUPL-1.2",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "tibia-damage-mcp": "dist/stdio.js"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "prebuild": "npm run build:ui",
+    "build": "tsup",
+    "dev": "npm run build:ui && tsx src/stdio.ts",
+    "pretypecheck": "npm run build:ui",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.ui.json",
+    "pretest": "npm run build:ui",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "npm run build:ui && vitest run --coverage",
+    "test:live": "vitest run --config vitest.live.config.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "lz-string": "^1.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@total-typescript/shoehorn": "^0.1.2",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,3222 @@
+{
+ "description": "Random wheels resolved by the official Wheel of Destiny Planner (outputs only), used to check our own decoder.",
+ "cases": [
+  {
+   "vocation": "knight",
+   "code": "K1Y2AgDP7jAAA",
+   "spent": 0,
+   "convictions": [],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BAAUZgQhNV8D8OAAA",
+   "spent": 141,
+   "convictions": [
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BAAt4gQtbbyMg7BVlY6T92AAA",
+   "spent": 454,
+   "convictions": [
+    {
+     "id": 7,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 11,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 2
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 1
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1OzEthQEIUry9bRkYvI2MvBkYBMGkmTcDDKj__8_K8V9fUPw_KgAA",
+   "spent": 1332,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 7,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 8,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 14,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 1
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 1,
+     "stage": 1
+    },
+    {
+     "largePerkId": 2,
+     "stage": 1
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 23,
+     "value": 225
+    }
+   ]
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BAAUZIJBww_8cOAA",
+   "spent": 100,
+   "convictions": [
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1O8GtzMDAMC3FG0imeBsZASkGCIkA____V-H9Ly8m_B8VAAA",
+   "spent": 946,
+   "convictions": [
+    {
+     "id": 7,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 8,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 11,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 14,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 19,
+     "value": 0.36
+    }
+   ]
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2CAAm8QYWQEIcEc7xSo1P___9W4_mMCAA",
+   "spent": 525,
+   "convictions": [
+    {
+     "id": 7,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 14,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 3
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2CAAgsQYWTkDSIZUIHif-wAAA",
+   "spent": 281,
+   "convictions": [
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 1
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 1
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2CAAG9vEGlkBOYYeTMgA7b___UF_stJcPxHBQA",
+   "spent": 375,
+   "convictions": [
+    {
+     "id": 7,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 8,
+     "value": 0.09
+    }
+   ]
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BAgBRJdiMg6W0EJKeleHsDhaYxpHAzaP4HARUZwf-oAAA",
+   "spent": 1118,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 11,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 13,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 2
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 3
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 2
+    },
+    {
+     "largePerkId": 3,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 17,
+     "value": 0.24
+    }
+   ]
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BABkZGEMo7BVn0Pw4AAA",
+   "spent": 325,
+   "convictions": [
+    {
+     "id": 7,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 10,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 11,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "knight",
+   "code": "K1Y2BAASogwghVjOE_DgAA",
+   "spent": 86,
+   "convictions": [
+    {
+     "id": 12,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 1,
+     "stage": 0
+    },
+    {
+     "largePerkId": 2,
+     "stage": 0
+    },
+    {
+     "largePerkId": 3,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2CAAm8QYWQEpLzBJEQADP7__y_H959FTOk_KgAA",
+   "spent": 575,
+   "convictions": [
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 18,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 4
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 5
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 1
+    },
+    {
+     "largePerkId": 5,
+     "stage": 1
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 34,
+     "value": 0.12
+    }
+   ]
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1O8GQwsDAMI3B2zuFIcXbyMiGgcGbwYgBBLzBJFD6PxjICzKx_EcBAA",
+   "spent": 1335,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 17,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 18,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 19,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 20,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 5
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 6
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 4,
+     "stage": 1
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 2,
+     "value": 3
+    }
+   ]
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2BAAUbeRkACVYzhPw4AAA",
+   "spent": 225,
+   "convictions": [
+    {
+     "id": 18,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 4
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 1
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2DAAozApDeMK_cfOwAA",
+   "spent": 125,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 6
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2CAAu8UIDYyAlFGEA5YGMhg0Pz_X57vPyYAAA",
+   "spent": 925,
+   "convictions": [
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 15,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 18,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 19,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 20,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 4
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 2
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2BISWFgENT39mZgSPE2YvAGkUYMDNNSQCInpqWkZDHo_wcBDUY5uf__FVmT_sMAAA",
+   "spent": 2045,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 150,
+     "largePerkId": 0
+    },
+    {
+     "id": 15,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 18,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 19,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 20,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 5,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 4
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 5
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 6
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 4,
+     "stage": 1
+    },
+    {
+     "largePerkId": 5,
+     "stage": 3
+    },
+    {
+     "largePerkId": 6,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 5,
+   "supremeMods": [
+    {
+     "id": 30,
+     "value": 0.12
+    },
+    {
+     "id": 98,
+     "value": 0.12
+    }
+   ]
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2BAAt5GDNgA63_sAAA",
+   "spent": 125,
+   "convictions": [
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2DABEZG3kDSG87X-f9fk_k_JgAA",
+   "spent": 250,
+   "convictions": [
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2AAgWkM3kAyhcHICEh6Gxl5p0xL8QYSJ6YBBRl0_v_XFPrPwpKs8v-_uqDkfxgAAA",
+   "spent": 1975,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 18,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 19,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 20,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 21,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 6,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 5
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 6
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 3
+    },
+    {
+     "largePerkId": 6,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 6,
+   "supremeMods": [
+    {
+     "id": 25,
+     "value": 2
+    },
+    {
+     "id": 25,
+     "value": 2
+    },
+    {
+     "id": 99,
+     "value": 0.225
+    }
+   ]
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2DABEZo_P84AAA",
+   "spent": 50,
+   "convictions": [
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2BABkYM2MB_HAAA",
+   "spent": 50,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "paladin",
+   "code": "P1Y2DABEZG3iBKAcaX_48dAAA",
+   "spent": 207,
+   "convictions": [
+    {
+     "id": 15,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 22,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 4,
+     "stage": 0
+    },
+    {
+     "largePerkId": 5,
+     "stage": 0
+    },
+    {
+     "largePerkId": 6,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2AgDP7jAAA",
+   "spent": 0,
+   "convictions": [],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2CAAG8wYWTkncKAAXT_YwcA",
+   "spent": 425,
+   "convictions": [
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 7,
+     "stage": 1
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2CAgRQQYeQNpIzApDeDCVRG_T92AAA",
+   "spent": 727,
+   "convictions": [
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 25,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 36,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 1
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BgSJnGwMDg7Q2ijIy8U4AkA4hEAMX__5lZ_6uwWP5HBQA",
+   "spent": 1150,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 25,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 36,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 7,
+     "stage": 3
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 57,
+     "value": 225
+    }
+   ]
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BAAUYgQtAIVfA_DgAA",
+   "spent": 117,
+   "convictions": [
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BAAUbeYBJVUO4_dgAA",
+   "spent": 175,
+   "convictions": [
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 1
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2CAgRQGBi8jI28gC0IigN5_7AAA",
+   "spent": 524,
+   "convictions": [
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 36,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 1
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BAAUYMWMB_HAAA",
+   "spent": 50,
+   "convictions": [
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y5iWwgAEKd4gksHICEIxoACd___Vmf5jAgA",
+   "spent": 575,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 26,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BABkZAnOJtBKHAIikpDAz6___rcP9XFNP7jwoA",
+   "spent": 700,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 36,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 8
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 2
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 46,
+     "value": 0.09
+    }
+   ]
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BgYJA7wcBg5s0wjYHByMg7JcXbyIgByPEGyjBMS0lhYFD5_19N_L-qMIv6__8G3Iz_YQAA",
+   "spent": 1634,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 150,
+     "largePerkId": 0
+    },
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 5,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 7
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 8
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 2
+    },
+    {
+     "largePerkId": 8,
+     "stage": 2
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 5,
+   "supremeMods": [
+    {
+     "id": 1,
+     "value": 3
+    },
+    {
+     "id": 4,
+     "value": 0.075
+    }
+   ]
+  },
+  {
+   "vocation": "sorcerer",
+   "code": "S1Y2BAAUZuIAJVjOE_DgAA",
+   "spent": 170,
+   "convictions": [
+    {
+     "id": 24,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 27,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 7,
+     "stage": 0
+    },
+    {
+     "largePerkId": 8,
+     "stage": 0
+    },
+    {
+     "largePerkId": 9,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2DABEZGqHy9_9gBAA",
+   "spent": 100,
+   "convictions": [
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y5iWksIABN7eKQwp3kZG3kAmkASKeTPAwP___1n4_8uzear8RwEA",
+   "spent": 1375,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 30,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 31,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 33,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 11
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 10
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 11,
+     "stage": 2
+    },
+    {
+     "largePerkId": 10,
+     "stage": 1
+    },
+    {
+     "largePerkId": 12,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 73,
+     "value": 225
+    }
+   ]
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2DAAoy8UbiK_7EDAA",
+   "spent": 125,
+   "convictions": [
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2BABkYQ0ghFkOH___-awv8xAQA",
+   "spent": 150,
+   "convictions": [
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2BAAoxGQCLF2whCeQPJaSBh9f__lUT-s3Hb_0cFAA",
+   "spent": 726,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 33,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 10
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 12
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 2
+    },
+    {
+     "largePerkId": 12,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 63,
+     "value": 0.105
+    }
+   ]
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2BIYQABbzBpxADiGhl5gwS9U6aBxKYx6P3_r8P1HxMAAA",
+   "spent": 1075,
+   "convictions": [
+    {
+     "id": 6,
+     "value": 225,
+     "largePerkId": 0
+    },
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 30,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 32,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 12
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2CAAG8waQThGHmngIRABAOQUPqPHQAA",
+   "spent": 625,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 30,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 32,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 12
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2BgYJhWAiS8GaYBSX7vFAYGIyMQaenNAAV6_0FAnyXnPyoAAA",
+   "spent": 1088,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 75,
+     "largePerkId": 0
+    },
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 30,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 11
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 12
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 2
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": [
+    {
+     "id": 108,
+     "value": 0.09
+    }
+   ]
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2BISWE4Mc3V2ztlWoq3kRFDCgOQ9E5hYACJMIBkGf7__68mCyT-y4GI_6zc_yEAAA",
+   "spent": 2344,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 150,
+     "largePerkId": 0
+    },
+    {
+     "id": 29,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 30,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 31,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 32,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 33,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 6,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 10
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 12
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 2
+    },
+    {
+     "largePerkId": 11,
+     "stage": 2
+    },
+    {
+     "largePerkId": 10,
+     "stage": 1
+    },
+    {
+     "largePerkId": 12,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 6,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2CAAGswaWQEInWNGFAAy3_sAAA",
+   "spent": 254,
+   "convictions": [
+    {
+     "id": 31,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 0
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2CAAG8waWTkDSYZUMD___9Zef5jAgA",
+   "spent": 350,
+   "convictions": [
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 31,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 11
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 11,
+     "stage": 1
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "druid",
+   "code": "D1Y2CAAm8waQSijMCkN0MKVErl_391pv-YAAA",
+   "spent": 550,
+   "convictions": [
+    {
+     "id": 29,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 31,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 32,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 34,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 3,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 11
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 11,
+     "stage": 1
+    },
+    {
+     "largePerkId": 10,
+     "stage": 0
+    },
+    {
+     "largePerkId": 12,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 3,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2BABkZIpDdc9P___6qs_zEBAA",
+   "spent": 175,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2BAAUZwAgn8xwEA",
+   "spent": 100,
+   "convictions": [
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2AwYwCCFG8gEcxgBGJ7G_EyoID_OAAA",
+   "spent": 500,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 42,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 14
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 1
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2AAgcgUbzBtBCK8jYDUtBRvkNC0lJRpJ9j-_1dj-q_OFsLyHwUAAA",
+   "spent": 1589,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 25,
+     "largePerkId": 0
+    },
+    {
+     "id": 6,
+     "value": 150,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 38,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 40,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 42,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 43,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 14
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 15
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 2
+    },
+    {
+     "largePerkId": 15,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 84,
+     "value": 0.075
+    }
+   ]
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2CAgRQgNjLyBjGNGFCA-v__egz_MQEA",
+   "spent": 325,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 43,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 13
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 1
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2CAgRQQYeQNIoxATG-4jPJ_7AAA",
+   "spent": 400,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 43,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 13
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 1
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2BABkZALOFtZATmeMNElf__V2P_jwkA",
+   "spent": 324,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 14
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 15
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 1
+    },
+    {
+     "largePerkId": 15,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 2,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2AgDP7jAAA",
+   "spent": 0,
+   "convictions": [],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2AgDP7jAAA",
+   "spent": 0,
+   "convictions": [],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 0
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 0,
+   "supremeMods": []
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2Bg8GUAAm9vEGlk5A0mESIgoPr_vx4PEDHJ_UcBAA",
+   "spent": 652,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 13
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 15
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 1
+    },
+    {
+     "largePerkId": 13,
+     "stage": 1
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 1
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 2,
+     "value": 3
+    }
+   ]
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2Bg4Jx2ggEIUqYBCSNvBgYmMJni7Z3CwDCNAUjI__-vLPFfXjzoPyoAAA",
+   "spent": 1461,
+   "convictions": [
+    {
+     "id": 5,
+     "value": 50,
+     "largePerkId": 0
+    },
+    {
+     "id": 37,
+     "value": 4,
+     "largePerkId": 0
+    },
+    {
+     "id": 40,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 42,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 43,
+     "value": 2,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 13
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 15
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 2
+    },
+    {
+     "largePerkId": 14,
+     "stage": 1
+    },
+    {
+     "largePerkId": 15,
+     "stage": 2
+    }
+   ],
+   "unlockedVessels": 4,
+   "supremeMods": [
+    {
+     "id": 82,
+     "value": 0.105
+    }
+   ]
+  },
+  {
+   "vocation": "monk",
+   "code": "M1Y2CAAUEgNjLyZmBgNmJABQb_sQMA",
+   "spent": 245,
+   "convictions": [
+    {
+     "id": 37,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 41,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 44,
+     "value": 1,
+     "largePerkId": 0
+    },
+    {
+     "id": 46,
+     "value": 125,
+     "largePerkId": 13
+    }
+   ],
+   "revelations": [
+    {
+     "largePerkId": 0,
+     "stage": 0
+    },
+    {
+     "largePerkId": 13,
+     "stage": 1
+    },
+    {
+     "largePerkId": 14,
+     "stage": 0
+    },
+    {
+     "largePerkId": 15,
+     "stage": 0
+    }
+   ],
+   "unlockedVessels": 1,
+   "supremeMods": []
+  }
+ ]
+}
