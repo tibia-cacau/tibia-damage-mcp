@@ -11,7 +11,10 @@ import {
   isMageVocation,
   isPlayerValue,
   applyWheelStages,
+  countShapedLevels,
   mergePerks,
+  proficiencyPerks,
+  setProficiencyChoice,
   partLabelsFor,
   rotationFromRequest,
   stageOptionsFor,
@@ -19,6 +22,7 @@ import {
   validateFormState,
   variantFor,
   type BuildFormState,
+  type FormProficiency,
 } from './form-model.js';
 
 const catalog = loadFixtureCatalog();
@@ -334,5 +338,56 @@ describe('form-model wheel', () => {
 
     expect(rotation[0]?.stage).toBe(0);
     expect(rotation[0]?.parts.map((part) => part.label)).toEqual(['No bonus']);
+  });
+});
+
+
+describe('weapon proficiency picks', () => {
+  const tree: FormProficiency = {
+    weaponId: 507,
+    table: 'Sanguine 2H Fist',
+    levels: [
+      { level: 1, options: [{ index: 0, text: '+1 Fist Fighting', perk: { id: 208, name: '+ fist fighting', value: 1 }, info: null }] },
+      {
+        level: 2,
+        options: [
+          { index: 0, text: '+5% of your Fist Fighting as extra damage for auto-attacks', perk: { id: 14, name: '% fist fighting as extra damage for auto-attacks', value: 5 }, info: null },
+          { index: 1, text: '+5% life leech for Sweeping Takedown', perk: null, info: 'leech/recuperação: não entra no dano' },
+          { index: 2, text: '+4% critical extra damage', perk: { id: 2, name: 'Critical hit extra damage', value: 4 }, info: null },
+        ],
+      },
+      { level: 3, options: [{ index: 0, text: '+8% critical extra damage', perk: { id: 2, name: 'Critical hit extra damage', value: 8 }, info: null }] },
+    ],
+    choices: {},
+  };
+
+  it('turns the picked options into engine perks and skips info-only options', () => {
+    let proficiency = setProficiencyChoice({ proficiency: tree, level: 1, choice: { optionIndex: 0, isShaped: false, shaped: null } });
+    proficiency = setProficiencyChoice({ proficiency, level: 2, choice: { optionIndex: 1, isShaped: false, shaped: null } });
+
+    expect(proficiencyPerks(proficiency).map((perk) => [perk.id, perk.value])).toEqual([[208, 1]]);
+  });
+
+  it('uses the shaped perk of a customized level instead of its options', () => {
+    const shaped = { id: 3, name: 'Critical hit chance', value: 1.5 };
+    const proficiency = setProficiencyChoice({ proficiency: tree, level: 3, choice: { optionIndex: 0, isShaped: true, shaped } });
+
+    expect(proficiencyPerks(proficiency)).toEqual([{ ...shaped, group: 'proficiência' }]);
+    expect(countShapedLevels(proficiency)).toBe(1);
+  });
+
+  it('sums proficiency perks with the same manual perk in the build', () => {
+    const proficiency = setProficiencyChoice({ proficiency: tree, level: 2, choice: { optionIndex: 2, isShaped: false, shaped: null } });
+    const state: BuildFormState = { ...completeKnight(), proficiency, perks: [{ id: 2, name: 'Critical hit extra damage', value: 3, group: 'link' }] };
+
+    expect(toBuildInput(state).perks).toEqual([{ perk: 2, value: 7 }]);
+  });
+
+  it('refuses more than two shaped levels', () => {
+    const shapedChoice = { optionIndex: null, isShaped: true, shaped: null };
+    let proficiency = tree;
+    for (const level of [1, 2, 3]) proficiency = setProficiencyChoice({ proficiency, level, choice: shapedChoice });
+
+    expect(validateFormState({ ...completeKnight(), proficiency })).toContain('A proficiência só permite personalizar 2 níveis (Perk Shaping).');
   });
 });

@@ -7,12 +7,14 @@ import { registerCalculateDamageTool } from './tools/calculate-damage.tool.js';
 import { registerDecodeShareLinkTool } from './tools/decode-share-link.tool.js';
 import { registerEncodeShareLinkTool } from './tools/encode-share-link.tool.js';
 import { registerEstimateCreaturesHitTool } from './tools/estimate-creatures-hit.tool.js';
+import { registerHuntReportTool } from './tools/hunt-report.tool.js';
 import { registerImportWheelTool } from './tools/import-wheel.tool.js';
 import { registerMeasureCreaturesHitTool } from './tools/measure-creatures-hit.tool.js';
 import { registerOpenBuildFormTool } from './tools/open-build-form.tool.js';
 import { registerParseHuntAnalyserTool } from './tools/parse-hunt-analyser.tool.js';
 import { registerRankSpellsTool } from './tools/rank-spells.tool.js';
 import { registerSearchGameDataTool } from './tools/search-game-data.tool.js';
+import { registerWeaponProficiencyTool } from './tools/weapon-proficiency.tool.js';
 import type { ToolDependencies } from './tools/tool-dependencies.js';
 
 const SERVER_INSTRUCTIONS = `Calcula dano de personagens de Tibia com o motor do TibiaTools (by Kikaro) e uma camada de "criaturas atingidas por cast".
@@ -20,7 +22,9 @@ const SERVER_INSTRUCTIONS = `Calcula dano de personagens de Tibia com o motor do
 - "creaturesHit" = média de criaturas atingidas por cast de cada spell; "creatureMix" = quais criaturas a hunt tem. Não confunda os dois.
 - Para montar uma build do zero, abra o formulário com tibia_open_build_form; se o app não mostrar janelas, faça a entrevista em texto.
 - Nunca invente a rotação: monte-a com tibia_build_rotation a partir do ciclo que o jogador usa (ou de um preset).
+- Proficiência da arma: mostre a árvore da arma com tibia_weapon_proficiency e pergunte qual opção o jogador escolheu em cada nível (e se algum nível foi personalizado).
 - Wheel of Destiny: peça o link/código do planner do tibia.com antes da rotação e leia com tibia_import_wheel; use buildPatch.perks e rotationStages no cálculo.
+- Tabela do Classificador (by Porfz): para ver a hunt em gráficos, gere o relatório com tibia_hunt_report; para usar as criaturas medidas no cálculo, use tibia_measure_creatures_hit.
 - Skills, magic level e crit devem ser os valores FINAIS da ficha do personagem (não some buffs de novo).
 - Mostre os avisos (warnings) relevantes e o crédito ao TibiaTools.
 - Responda ao jogador em português do Brasil.`;
@@ -38,7 +42,9 @@ export function createServer(dependencies: ToolDependencies): McpServer {
   registerRankSpellsTool(server, dependencies);
   registerParseHuntAnalyserTool(server, dependencies);
   registerMeasureCreaturesHitTool(server, dependencies);
+  registerHuntReportTool(server, dependencies);
   registerImportWheelTool(server, dependencies);
+  registerWeaponProficiencyTool(server, dependencies);
   registerOpenBuildFormTool(server, dependencies);
   registerResources(server, dependencies);
   registerPrompts(server, dependencies);

@@ -56,6 +56,18 @@ describe('measured-mapping', () => {
         expect(result.rotation[0]?.spellId).toBe(4);
       });
 
+      it('resolves the Classificador "Name (incantation)" label by its incantation', () => {
+        const result = map({ rows: [row({ label: 'Berserk forte (exori gran)' })] });
+
+        expect(result.rotation[0]?.spellId).toBe(2);
+      });
+
+      it('resolves a "Name (unknown words)" label by the name alone', () => {
+        const result = map({ rows: [row({ label: 'Groundshaker (exori nada)' })] });
+
+        expect(result.rotation[0]?.spellId).toBe(4);
+      });
+
       it('skips aliases whose spell is missing from the catalog', () => {
         const partialCatalog = { ...catalog, spells: catalog.spells.filter((spell) => spell.id !== 2) };
 

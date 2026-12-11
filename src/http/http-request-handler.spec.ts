@@ -73,7 +73,7 @@ describe('http-request-handler', () => {
       const result = await client.callTool({ name: 'tibia_search_game_data', arguments: { resource: 'vocations', query: 'knight' } });
 
       await client.close();
-      expect(tools).toHaveLength(11);
+      expect(tools).toHaveLength(13);
       expect(result.isError).toBeFalsy();
     });
 

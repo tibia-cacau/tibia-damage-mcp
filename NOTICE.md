@@ -66,9 +66,14 @@ e referências ao código original.
 - Site: https://tibia.fandom.com
 - Dados de criaturas, armas, munições e escudos usados pelo TibiaTools vêm da TibiaWiki (CC BY-SA), em parte via
   [tibia-json](https://github.com/mathiasbynens/tibia-json).
-- Este projeto **não redistribui** esses dados: eles são lidos da API do TibiaTools em tempo de execução e guardados
+- Esses dados de jogo **não são redistribuídos**: são lidos da API do TibiaTools em tempo de execução e guardados
   só em cache local. Os arquivos em `test/fixtures/meta/` são respostas da API gravadas em 2026-12-05 para testes,
   com os mesmos créditos.
+- **Dados derivados da TibiaWiki incluídos neste repositório** (CC BY-SA 3.0, créditos aos colaboradores da
+  TibiaWiki; esses arquivos continuam sob CC BY-SA, e não sob a EUPL):
+  - `src/data/weapon-proficiency.json`: textos das árvores de Weapon Proficiency de cada arma, das páginas
+    "Weapon Proficiency Tables" e "Template:Weapon Proficiency Name" (lidos em 2026-12-07);
+  - `src/data/wheel-catalog.json`: estrutura das opções da Wheel of Destiny, com valores conferidos no planner oficial.
 
 ### Tibia
 

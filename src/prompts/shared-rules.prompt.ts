@@ -14,6 +14,7 @@ export enum TibiaToolName {
   BuildRotation = 'tibia_build_rotation',
   OpenBuildForm = 'tibia_open_build_form',
   ImportWheel = 'tibia_import_wheel',
+  WeaponProficiency = 'tibia_weapon_proficiency',
 }
 
 /** Rule: stats come from the character sheet, already including buffs and equipment. */

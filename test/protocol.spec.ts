@@ -11,12 +11,14 @@ const EXPECTED_TOOLS = [
   'tibia_decode_share_link',
   'tibia_encode_share_link',
   'tibia_estimate_creatures_hit',
+  'tibia_hunt_report',
   'tibia_import_wheel',
   'tibia_measure_creatures_hit',
   'tibia_open_build_form',
   'tibia_parse_hunt_analyser',
   'tibia_rank_spells',
   'tibia_search_game_data',
+  'tibia_weapon_proficiency',
 ];
 
 const EXPECTED_PROMPTS = ['analisar_hunt', 'comparar_equipamento', 'medir_alvos', 'melhor_spell', 'montar_build'];

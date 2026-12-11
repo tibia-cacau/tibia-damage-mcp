@@ -63,6 +63,7 @@ Outros scripts:
 | Script | O que faz |
 |---|---|
 | `npm run dev` | roda `src/stdio.ts` direto com tsx |
+| `npm run preview:form` | abre o formulário de build no navegador (http://127.0.0.1:5199; o relatório da hunt fica em `/?view=hunt-report`), com o MCP real; F5 recarrega o formulário com o código atual e o painel ao lado mostra as ferramentas chamadas e a mensagem que iria para o chat |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run test:coverage` | testes com cobertura |
 | `npm run test:live` | testes contra a API real (opt-in; poucas chamadas, respeitando 1 req/s) |
@@ -140,6 +141,8 @@ O servidor se identifica com `User-Agent: tibia-damage-mcp/<versão>` e nunca re
 | `tibia_rank_spells` | ranqueia as spells pelo dano por turno para um número de alvos |
 | `tibia_parse_hunt_analyser` | lê o Hunt Analyser e devolve o mix de criaturas da hunt (não o número de alvos) |
 | `tibia_measure_creatures_hit` | importa a tabela copiada do Classificador e converte em criaturas atingidas por spell |
+| `tibia_hunt_report` | gera o relatório visual da hunt (janela no chat) a partir da tabela do Classificador: resumo, composição do dano, rotação e gráficos por componente |
+| `tibia_weapon_proficiency` | árvore de Weapon Proficiency da arma (TibiaWiki): níveis, opções e o perk do TibiaTools de cada opção; o formulário usa para o jogador marcar as escolhas e os níveis personalizados (Perk Shaping) |
 | `tibia_import_wheel` | lê a Wheel of Destiny do link/código do planner oficial do tibia.com e devolve os perks do TibiaTools e o estágio das magias com Revelation |
 
 ### Resources

@@ -67,6 +67,43 @@ export interface FormWheelGem {
   readonly grade: number;
 }
 
+/** At most this many proficiency levels can hold a shaped perk (Perk Shaping, Summer Update 2026). */
+export const MAX_SHAPED_LEVELS = 2;
+
+/** One option of a weapon proficiency level, as returned by `tibia_weapon_proficiency`. */
+export interface FormProficiencyOption {
+  readonly index: number;
+  readonly text: string;
+  /** Engine perk of the option; null when it does not change damage. */
+  readonly perk: { readonly id: number; readonly name: string; readonly value: number } | null;
+  /** Why the option is not in the calculation (pt-BR), when `perk` is null. */
+  readonly info: string | null;
+}
+
+export interface FormProficiencyLevel {
+  /** 1-based proficiency level. */
+  readonly level: number;
+  readonly options: readonly FormProficiencyOption[];
+}
+
+/** The player's pick for one level: one of the listed options, or a shaped perk. */
+export interface FormProficiencyChoice {
+  readonly optionIndex: number | null;
+  /** Perk Shaping: the level's perk was replaced by this one (with its refined value). */
+  readonly isShaped: boolean;
+  readonly shaped: FormPerk | null;
+}
+
+/** Weapon proficiency tree of the chosen weapon and the player's picks. */
+export interface FormProficiency {
+  readonly weaponId: number;
+  /** TibiaWiki table title; null when the wiki has no tree for the weapon. */
+  readonly table: string | null;
+  readonly levels: readonly FormProficiencyLevel[];
+  /** Keyed by level (1-based). */
+  readonly choices: Readonly<Record<number, FormProficiencyChoice>>;
+}
+
 /** The imported Wheel of Destiny, as returned by `tibia_import_wheel`. */
 export interface FormWheel {
   readonly link: string;
@@ -109,6 +146,8 @@ export interface BuildFormState {
   readonly imbuementElement: ImbuementElement | null;
   readonly imbuementTier: 1 | 2 | 3 | null;
   readonly perks: readonly FormPerk[];
+  /** Proficiency tree of the weapon (`tibia_weapon_proficiency`) and the option picked per level. */
+  readonly proficiency: FormProficiency | null;
   /** Wheel of Destiny imported from a tibia.com planner link (`tibia_import_wheel`). */
   readonly wheel: FormWheel | null;
   readonly rotation: readonly FormRotationEntry[];
@@ -140,6 +179,7 @@ export function createEmptyFormState(): BuildFormState {
     imbuementElement: null,
     imbuementTier: null,
     perks: [],
+    proficiency: null,
     wheel: null,
     rotation: [],
     autoAttackCreaturesHit: null,
@@ -264,7 +304,7 @@ export function toBuildInput(state: BuildFormState): BuildInput {
     weapon: state.weapon?.id,
     ammo: state.ammo?.id,
     shield: state.shield?.id,
-    perks: mergePerks(state.perks, state.wheel?.perks ?? []),
+    perks: mergePerks([...state.perks, ...proficiencyPerks(state.proficiency)], state.wheel?.perks ?? []),
     rotation: [autoAttack, ...state.rotation.map(toRotationInput)],
     creatureMix: state.creatureMix.map(toCreatureMixInput),
   };
@@ -278,6 +318,9 @@ export function validateFormState(state: BuildFormState): string[] {
   if (isMageVocation(state.vocation) && state.magicLevel === null) problems.push('Informe o magic level final (da ficha).');
   if (!isMageVocation(state.vocation) && state.vocation !== null && state.skill === null) problems.push('Informe a skill da arma final (da ficha).');
   if (state.weapon === null) problems.push('Escolha a arma.');
+  if (countShapedLevels(state.proficiency) > MAX_SHAPED_LEVELS) {
+    problems.push(`A proficiência só permite personalizar ${MAX_SHAPED_LEVELS} níveis (Perk Shaping).`);
+  }
   if (state.rotation.length === 0) problems.push('Monte a rotação (escolha um preset ou adicione as magias do ciclo).');
   const negativeRatio = state.rotation.find((entry) => !(entry.ratio > 0));
   if (negativeRatio) problems.push(`O ratio de ${negativeRatio.name} precisa ser maior que zero.`);
@@ -306,6 +349,34 @@ export function rotationFromRequest(params: {
   return [...groups.values()].map((group) =>
     createRotationEntry({ base: group.base, spells: params.spells, ratio: group.ratio, stage: group.stage, previousParts: group.parts }),
   );
+}
+
+/**
+ * Engine perks of the picked proficiency options: a shaped level contributes its shaped perk,
+ * any other level the perk of its option (options without an engine perk add nothing).
+ */
+export function proficiencyPerks(proficiency: FormProficiency | null): FormPerk[] {
+  if (!proficiency) return [];
+  return proficiency.levels.flatMap((level): FormPerk[] => {
+    const choice = proficiency.choices[level.level];
+    if (!choice) return [];
+    if (choice.isShaped) return choice.shaped ? [{ ...choice.shaped, group: 'proficiência' }] : [];
+    const option = level.options.find((item) => item.index === choice.optionIndex);
+    return option?.perk ? [{ id: option.perk.id, name: option.perk.name, value: option.perk.value, group: 'proficiência' }] : [];
+  });
+}
+
+export function countShapedLevels(proficiency: FormProficiency | null): number {
+  return proficiency ? Object.values(proficiency.choices).filter((choice) => choice.isShaped).length : 0;
+}
+
+/** New picks with one level changed (the other levels keep theirs). */
+export function setProficiencyChoice(params: {
+  readonly proficiency: FormProficiency;
+  readonly level: number;
+  readonly choice: FormProficiencyChoice;
+}): FormProficiency {
+  return { ...params.proficiency, choices: { ...params.proficiency.choices, [params.level]: params.choice } };
 }
 
 /** Manual perks plus the wheel's, summed by perk id (the same perk from two sources adds up). */

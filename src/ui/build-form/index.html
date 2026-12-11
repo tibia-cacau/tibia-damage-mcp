@@ -62,12 +62,22 @@
       .ok, .field small.ok { color: var(--ok); }
       .field small.error, td small.error { color: var(--error); }
       fieldset { border: 1px solid var(--border); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+      .prof-level { border-top: 1px solid var(--border); padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+      .prof-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .prof-shaped { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; font-weight: 400; }
+      .prof-options { display: flex; flex-direction: column; gap: 2px; }
+      .prof-option { display: flex; align-items: baseline; justify-content: flex-start; gap: 6px; font-size: 13px; font-weight: 400; text-align: left; cursor: pointer; }
+      .prof-option input, .prof-shaped input { width: auto; flex: none; margin: 0; padding: 0; }
+      .prof-option small { flex: none; }
+      .row.shaped { align-items: flex-end; flex-wrap: wrap; }
       legend { font-weight: 600; padding: 0 4px; }
       .search { position: relative; }
       .suggestions { position: absolute; top: 100%; left: 0; right: 0; z-index: 10; margin: 2px 0 0; padding: 0; list-style: none; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; max-height: 220px; overflow-y: auto; }
       .suggestions:empty { display: none; }
       .suggestions li { padding: 6px 8px; cursor: pointer; }
       .suggestions li:hover { background: var(--border); }
+      .suggestions li.problem { color: var(--muted); cursor: default; font-style: italic; }
+      .suggestions li.problem:hover { background: none; }
       .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
       .chips li { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; }
       table { width: 100%; border-collapse: collapse; }

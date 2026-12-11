@@ -16,6 +16,7 @@
     "prebuild": "npm run build:ui",
     "build": "tsup",
     "dev": "npm run build:ui && tsx src/stdio.ts",
+    "preview:form": "npm run build:ui && tsx watch --clear-screen=false scripts/form-preview.ts",
     "pretypecheck": "npm run build:ui",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.ui.json",
     "pretest": "npm run build:ui",

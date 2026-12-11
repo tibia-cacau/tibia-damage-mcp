@@ -7,7 +7,10 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SCRIPT_PLACEHOLDER = '/*__BUILD_FORM_SCRIPT__*/';
-const VIEWS = [{ name: 'build-form', entry: 'src/ui/build-form/main.ts', template: 'src/ui/build-form/index.html', exportName: 'BUILD_FORM_HTML' }];
+const VIEWS = [
+  { name: 'build-form', entry: 'src/ui/build-form/main.ts', template: 'src/ui/build-form/index.html', exportName: 'BUILD_FORM_HTML' },
+  { name: 'hunt-report', entry: 'src/ui/hunt-report/main.ts', template: 'src/ui/hunt-report/index.html', exportName: 'HUNT_REPORT_HTML' },
+];
 
 for (const view of VIEWS) {
   const result = await build({

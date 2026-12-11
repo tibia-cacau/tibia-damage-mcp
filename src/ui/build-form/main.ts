@@ -15,7 +15,10 @@ import {
   createRotationEntry,
   isMageVocation,
   applyWheelStages,
+  countShapedLevels,
   isPlayerValue,
+  MAX_SHAPED_LEVELS,
+  setProficiencyChoice,
   rotationFromRequest,
   toBuildInput,
   validateFormState,
@@ -23,6 +26,9 @@ import {
   type BuildFormState,
   type FormCreature,
   type FormPerk,
+  type FormProficiency,
+  type FormProficiencyChoice,
+  type FormProficiencyLevel,
   type FormReference,
   type FormRotationEntry,
   type FormWheel,
@@ -247,7 +253,15 @@ function searchBox(params: {
       void app
         .callServerTool({ name: 'tibia_search_game_data', arguments: args })
         .then((result) => {
+          if (result.isError) {
+            list.replaceChildren(searchProblem(`a busca falhou: ${toolErrorText(result)}`));
+            return;
+          }
           const items = readData<{ readonly items: readonly SearchItem[] }>(result)?.items ?? [];
+          if (items.length === 0) {
+            list.replaceChildren(searchProblem('nada encontrado'));
+            return;
+          }
           list.replaceChildren(
             ...items.map((item) => {
               const option = el('li', { role: 'option' }, [item.name]);
@@ -261,12 +275,25 @@ function searchBox(params: {
             }),
           );
         })
-        .catch(() => list.replaceChildren());
+        // The app may refuse tool calls from the form (e.g. a permission it did not grant): say so.
+        .catch((error: unknown) =>
+          list.replaceChildren(searchProblem(`o app não deixou o formulário buscar (${error instanceof Error ? error.message : String(error)})`)),
+        );
     }, SEARCH_DEBOUNCE_MS);
   });
   input.addEventListener('blur', () => setTimeout(() => list.replaceChildren(), 150));
 
   return el('label', { class: 'field search' }, [el('span', {}, [params.label]), input, list]);
+}
+
+/** Non-selectable line in the suggestions list explaining why there are no options. */
+function searchProblem(text: string): HTMLElement {
+  return el('li', { class: 'problem', 'aria-disabled': 'true' }, [text]);
+}
+
+function toolErrorText(result: CallToolResult): string {
+  const block = result.content.find((item) => item.type === 'text');
+  return block && block.type === 'text' ? block.text.slice(0, 200) : 'erro desconhecido';
 }
 
 // ---------------------------------------------------------------- perk list (proficiency, wheel, gems, equipment)
@@ -426,10 +453,120 @@ function stepCharacter(): HTMLElement {
   ]);
 }
 
+// ---------------------------------------------------------------- weapon proficiency
+
+/** Weapon id whose tree is being fetched (avoids duplicate calls while rendering). */
+let loadingProficiencyFor: number | null = null;
+
+/** Fetches the proficiency tree when the chosen weapon has none loaded yet. */
+function ensureProficiencyLoaded(): void {
+  const weapon = state.weapon;
+  if (!weapon || state.proficiency?.weaponId === weapon.id || loadingProficiencyFor === weapon.id) return;
+  loadingProficiencyFor = weapon.id;
+  void callTool<{ readonly table: string | null; readonly levels: readonly FormProficiencyLevel[] }>('tibia_weapon_proficiency', { weapon: weapon.id })
+    .then(({ data }) => {
+      if (state.weapon?.id !== weapon.id) return;
+      setState({ proficiency: { weaponId: weapon.id, table: data?.table ?? null, levels: data?.levels ?? [], choices: {} } });
+    })
+    .catch(() => {
+      if (state.weapon?.id === weapon.id) setState({ proficiency: { weaponId: weapon.id, table: null, levels: [], choices: {} } });
+    })
+    .finally(() => {
+      loadingProficiencyFor = null;
+      render();
+    });
+}
+
+function updateProficiencyChoice(level: number, choice: FormProficiencyChoice): void {
+  if (!state.proficiency) return;
+  setState({ proficiency: setProficiencyChoice({ proficiency: state.proficiency, level, choice }) });
+  render();
+}
+
+/** Perk + value inputs of a shaped (Perk Shaping) level. */
+function shapedPerkEditor(level: number, choice: FormProficiencyChoice): HTMLElement {
+  let pending: SearchItem | null = choice.shaped ? { id: choice.shaped.id, name: choice.shaped.name } : null;
+  const valueInput = el('input', { type: 'number', inputmode: 'decimal', step: 'any', placeholder: 'valor', value: choice.shaped ? String(choice.shaped.value) : '' });
+  const apply = el('button', { type: 'button', class: 'secondary' }, ['OK']);
+  apply.addEventListener('click', () => {
+    const value = numberOrNull(valueInput.value);
+    if (!pending || value === null) return;
+    updateProficiencyChoice(level, { ...choice, shaped: { id: pending.id, name: pending.name, value } });
+  });
+  return el('div', { class: 'row shaped' }, [
+    searchBox({ label: 'Perk personalizado', resource: 'perks', placeholder: 'ex.: critical hit chance', selected: pending, useVocation: true, onSelect: (item) => (pending = item) }),
+    el('label', { class: 'field small' }, [el('span', {}, ['Valor (refino)']), valueInput]),
+    apply,
+    choice.shaped ? el('small', { class: 'ok' }, [`${choice.shaped.name} = ${choice.shaped.value}`]) : null,
+  ]);
+}
+
+function proficiencyLevelView(level: FormProficiencyLevel, proficiency: FormProficiency): HTMLElement {
+  const choice: FormProficiencyChoice = proficiency.choices[level.level] ?? { optionIndex: null, isShaped: false, shaped: null };
+  const groupName = `prof-level-${level.level}`;
+  const radio = (optionIndex: number | null, label: Child[], title?: string): HTMLElement => {
+    const input = el('input', { type: 'radio', name: groupName });
+    input.checked = !choice.isShaped && choice.optionIndex === optionIndex;
+    input.disabled = choice.isShaped;
+    input.addEventListener('change', () => updateProficiencyChoice(level.level, { ...choice, optionIndex }));
+    return el('label', { class: 'prof-option', ...(title ? { title } : {}) }, [input, ...label]);
+  };
+
+  const shapedCount = countShapedLevels(proficiency);
+  const shapedToggle = el('input', { type: 'checkbox' });
+  shapedToggle.checked = choice.isShaped;
+  shapedToggle.disabled = !choice.isShaped && shapedCount >= MAX_SHAPED_LEVELS;
+  shapedToggle.addEventListener('change', () => updateProficiencyChoice(level.level, { ...choice, isShaped: shapedToggle.checked }));
+
+  return el('div', { class: 'prof-level' }, [
+    el('div', { class: 'prof-head' }, [
+      el('strong', {}, [`Nível ${level.level}`]),
+      el('label', { class: 'prof-shaped', title: 'Perk Shaping: o perk deste nível foi trocado por outro (até 2 níveis)' }, [shapedToggle, ' personalizado']),
+    ]),
+    choice.isShaped
+      ? shapedPerkEditor(level.level, choice)
+      : el('div', { class: 'prof-options' }, [
+          radio(null, ['nenhuma']),
+          ...level.options.map((option) =>
+            radio(option.index, [option.text, option.perk ? null : el('small', { class: 'hint' }, [` (${option.info ?? 'não entra no cálculo'})`])], option.perk ? `${option.perk.name} = ${option.perk.value}` : undefined),
+          ),
+        ]),
+  ]);
+}
+
+function proficiencyEditor(): HTMLElement | null {
+  if (!state.weapon) return null;
+  ensureProficiencyLoaded();
+  const proficiency = state.proficiency;
+  if (!proficiency || proficiency.weaponId !== state.weapon.id) {
+    return el('p', { class: 'hint' }, ['Carregando a proficiência da arma…']);
+  }
+  if (proficiency.levels.length === 0) {
+    return el('p', { class: 'hint' }, ['A TibiaWiki ainda não tem a árvore de proficiência desta arma: adicione os perks escolhidos no campo abaixo.']);
+  }
+  const linkPerks = state.perks.filter((perk) => perk.group === 'link');
+  return el('fieldset', {}, [
+    el('legend', {}, [`Proficiência — ${state.weapon.name}`]),
+    el('p', { class: 'hint' }, [
+      `Em cada nível, marque a opção ativa no jogo (só uma por nível). As opções em cinza não mudam o dano. Se você trocou o perk de um nível com Perk Shaping (até ${MAX_SHAPED_LEVELS} níveis), marque "personalizado" e informe o perk e o valor do refino.`,
+    ]),
+    linkPerks.length > 0
+      ? el('p', { class: 'hint' }, ['O link do TibiaTools já trouxe perks (lista "link"). Se eles são desta proficiência, remova-os ao marcar aqui, para não contar duas vezes.'])
+      : null,
+    ...proficiency.levels.map((level) => proficiencyLevelView(level, proficiency)),
+    el('p', { class: 'hint' }, [`Árvore: "${proficiency.table ?? ''}" (TibiaWiki, CC BY-SA).`]),
+  ]);
+}
+
 function stepWeapon(): HTMLElement {
   const elements: readonly ImbuementElement[] = ['death', 'earth', 'energy', 'fire', 'ice'];
   return el('section', {}, [
-    searchBox({ label: 'Arma', resource: 'weapons', placeholder: 'ex.: Sanguine Razor', selected: state.weapon, useVocation: true, onSelect: (item) => setState({ weapon: item ? { id: item.id, name: item.name } : null }) }),
+    searchBox({ label: 'Arma', resource: 'weapons', placeholder: 'ex.: Sanguine Razor', selected: state.weapon, useVocation: true, onSelect: (item) => {
+        setState({ weapon: item ? { id: item.id, name: item.name } : null, proficiency: null });
+        render();
+      },
+    }),
+    proficiencyEditor(),
     state.vocation === 'paladin'
       ? searchBox({ label: 'Munição', resource: 'ammo', placeholder: 'ex.: Diamond Arrow', selected: state.ammo, onSelect: (item) => setState({ ammo: item ? { id: item.id, name: item.name } : null }) })
       : null,
@@ -444,9 +581,9 @@ function stepWeapon(): HTMLElement {
       }),
     ]),
     perkEditor({
-      title: 'Proficiência da arma',
+      title: 'Outros perks de proficiência (manual)',
       group: 'proficiência',
-      hint: 'Adicione cada perk que você escolheu na proficiência (ex.: "% sword fighting as extra damage for spells" = 10, "+ attack" = 1, "Earth pierce (weapon)" = 5). Se o +skill/+crit já aparece na ficha, não adicione de novo.',
+      hint: 'Só para armas sem árvore acima, ou um perk que não está na lista. Ex.: "% sword fighting as extra damage for spells" = 10, "+ attack" = 1, "Earth pierce (weapon)" = 5. Se o +skill/+crit já aparece na ficha, não adicione de novo.',
     }),
   ]);
 }

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório da hunt</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface-1: #ffffff; --text-primary: #191919; --text-secondary: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10); --wash: rgba(11,11,11,0.04);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --other: #9c9c9c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --wash: rgba(255,255,255,0.05);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --other: #6b6b6b;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --wash: rgba(255,255,255,0.05);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --other: #6b6b6b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body.viz-root { background: var(--page); color: var(--text-primary); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px 20px 40px; }
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+h2 { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+h3 { font-size: 13px; font-weight: 600; margin: 0 0 6px; }
+.sub { color: var(--text-secondary); margin: 0; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+.card > .sub { margin-bottom: 16px; }
+button { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+button:hover { background: var(--wash); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; min-width: 0; }
+.tile .label { color: var(--text-secondary); font-size: 12px; }
+.tile .value { font-size: 22px; font-weight: 600; margin-top: 2px; overflow-wrap: anywhere; }
+.tile .note { color: var(--text-secondary); font-size: 12px; }
+.tile.hero { grid-column: span 2; }
+.tile.hero .value { font-size: 44px; line-height: 1.1; }
+.segbar { display: flex; gap: 2px; height: 28px; margin: 8px 0 12px; }
+.segbar div { border-radius: 4px; min-width: 2px; color: #fff; font-size: 12px; font-weight: 600; display: flex; align-items: center; padding-left: 8px; white-space: nowrap; overflow: hidden; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--text-secondary); font-size: 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 7px 8px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th { color: var(--text-secondary); font-weight: 500; font-size: 12px; white-space: normal; vertical-align: bottom; }
+th:first-child, td:first-child { text-align: left; }
+td { font-variant-numeric: tabular-nums; }
+tr.child td { color: var(--text-secondary); }
+tr.child td:first-child { padding-left: 28px; }
+tr.total th, tr.total td { font-weight: 600; border-bottom: 0; }
+td .key { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.scroll { overflow-x: auto; }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px 28px; }
+.charts svg { max-width: 460px; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+svg text.name { fill: var(--text-primary); }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; z-index: 10; min-width: 160px; }
+.tip .row { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.tip .row span:first-child { color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px; }
+.tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.tip .head { color: var(--text-secondary); margin-bottom: 4px; }
+.tip i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; }
+.mark { cursor: default; }
+.mark:hover, .mark:focus { filter: brightness(1.15); outline: none; }
+.notes { color: var(--text-secondary); font-size: 13px; }
+.notes h2 { color: var(--text-primary); }
+.notes li { margin-bottom: 6px; }
+.empty { color: var(--text-secondary); padding: 40px 0; text-align: center; }
+footer { color: var(--text-secondary); font-size: 12px; margin-top: 24px; }
+footer a { color: inherit; }
+[hidden] { display: none !important; }
+@media (max-width: 420px) { .tile.hero { grid-column: auto; } }
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <header>
+    <div>
+      <h1 id="title">Relatório da hunt</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <button id="theme" type="button" aria-label="Alternar tema claro/escuro">Tema</button>
+  </header>
+
+  <p class="empty" id="waiting">Carregando o relatório…</p>
+
+  <div id="report" hidden>
+    <section class="tiles" id="tiles" aria-label="Resumo"></section>
+
+    <section class="card" id="composition">
+      <h2>Composição do dano</h2>
+      <p class="sub">Parte do dano total da sessão que veio de cada componente da rotação.</p>
+      <div class="segbar" id="segbar" role="img"></div>
+      <div class="legend" id="seglegend"></div>
+    </section>
+
+    <section class="card">
+      <h2>Rotação: hits e dano por componente</h2>
+      <p class="sub" id="tablesub"></p>
+      <div class="scroll"><table id="rotation"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>Comparação por componente</h2>
+      <p class="sub">Mesma ordem e mesmas cores da tabela. Passe o mouse para ver os valores.</p>
+      <div class="charts">
+        <div><h3>Criaturas atingidas por cast</h3><div id="hitschart"></div></div>
+        <div id="damagebox"><h3>Dano por hit: sem e com crítico</h3><div id="damagechart"></div></div>
+        <div><h3>Uptime (% dos turnos)</h3><div id="uptimechart"></div></div>
+      </div>
+    </section>
+
+    <section class="card notes">
+      <h2>Como ler</h2>
+      <ul>
+        <li>Turno = 1 cast de ataque alinhado entre o Server Log e o Local Chat, como no Classificador.</li>
+        <li><b>Hits méd</b> conta só os casts que acertaram alguma criatura. Nas magias com partes (bônus, lateral, segunda explosão), a barra é dividida pelas partes.</li>
+        <li><b>Dano efetivo / turno</b> espalha o dano do componente por todos os turnos da sessão; a soma dá o dano efetivo da sessão.</li>
+        <li><b>Ganho do crítico</b> = dano médio com crítico ÷ sem crítico − 1: quanto os críticos somaram, em média, a cada hit.</li>
+        <li>Este relatório lê só a tabela de resultados. Histogramas de criaturas e gráficos turno a turno precisam dos logs e ficam no próprio Classificador.</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    Medição: <a href="https://lucasporfz.github.io/classificador/" id="classificador-link">Classificador (by Porfz)</a>.
+    Powered by TibiaTools (<a href="https://tibiatools.io" id="tibiatools-link">https://tibiatools.io</a>), by Kikaro.
+  </footer>
+</main>
+<div class="tip" id="tip" role="tooltip"></div>
+<script type="module">/*__BUILD_FORM_SCRIPT__*/</script>
+</body>
+</html>

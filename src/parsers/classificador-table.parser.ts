@@ -53,6 +53,8 @@ export interface MeasuredTier {
   readonly multiplier?: number;
   /** `Stage N` of a delayed blast, when shown. */
   readonly stage?: BundleStage;
+  /** Damage columns, only when parsed with `isDamageRead` and the table has them. */
+  readonly damage?: MeasuredDamage;
 }
 
 /** One measured row: a spell, rune, grenade or the auto-attack. */
@@ -67,6 +69,35 @@ export interface MeasuredRow {
   /** Average creatures hit per cast that hit something ("hits méd" / "avg hits"). */
   readonly hitsMean: number;
   readonly tiers: readonly MeasuredTier[];
+  /** Damage columns, only when parsed with `isDamageRead` and the table has them. */
+  readonly damage?: MeasuredDamage;
+  /** "Hits médios ajustados (grav san)" cell, only with `isDamageRead`. Never a creatures-hit value. */
+  readonly gravSanAdjustedHits?: number;
+}
+
+/** Damage columns of a row or sub-line ("—" cells are left out). */
+export interface MeasuredDamage {
+  /** "Dano médio sem crítico / hit" (sub-lines show "—"). */
+  readonly perHitNoCrit?: number;
+  /** "Dano médio com crítico / hit". */
+  readonly perHitWithCrit?: number;
+  /** "Dano médio efetivo / turno": the component's damage spread over every session turn. */
+  readonly effectivePerTurn?: number;
+  /** "dano total". */
+  readonly total?: number;
+  /** "%" next to the total: share of the session's damage. */
+  readonly totalShare?: number;
+}
+
+/** The "Total da sessão" row, only with `isDamageRead`. */
+export interface SessionDamage {
+  readonly effectivePerTurn: number;
+  readonly total: number;
+}
+
+export interface ClassificadorParseOptions {
+  /** Also read the damage columns (`damage`, `gravSanAdjustedHits`, `sessionDamage`). */
+  readonly isDamageRead?: boolean;
 }
 
 export interface ExcludedTurns {
@@ -86,6 +117,8 @@ export interface ClassificadorTableParseResult {
   readonly totalTurns?: number;
   /** "{u}/{n} turnos excluídos…" note below the table. */
   readonly excludedTurns?: ExcludedTurns;
+  /** Damage of the "Total" row, only with `isDamageRead`. */
+  readonly sessionDamage?: SessionDamage;
 }
 
 export enum ClassificadorParseErrorKind {
@@ -134,6 +167,11 @@ const SUB_ROW_HITS_PATTERN = /\s+(?<hits>\d+(?:\.\d+)?)(?=\s|$)/y;
 export const MAX_TABLE_LINE_LENGTH = 1_000;
 const TURNS_CELL_PATTERN = /^(?<turns>\d+)\s*(?:\(\s*(?<pct>\d+(?:\.\d+)?)\s*%\s*\))?$/u;
 const NUMBER_CELL_PATTERN = /^\d+(?:\.\d+)?$/;
+/** `(12.1%)` after the total damage cell. */
+const DAMAGE_SHARE_PATTERN = /\(\s*(?<share>\d+(?:\.\d+)?)\s*%\s*\)\s*$/u;
+/** noCrit, withCrit, effective/turn and total. */
+const DAMAGE_COLUMN_COUNT = 4;
+const EMPTY_CELLS: ReadonlySet<string> = new Set(['—', '–', '-']);
 const MULTIPLIER_PATTERN = /[×xX*]\s*(?<value>\d+(?:[.,]\d+)?)/u;
 const STAGE_PATTERN = /(?:stage|est[aá]gio)\s*(?<stage>[123])/iu;
 const PARENTHETICAL_PATTERN = /\([^)]*\)/g;
@@ -268,6 +306,8 @@ interface ParseContext {
   ignoredLineCount: number;
   totalTurns?: number;
   excludedTurns?: ExcludedTurns;
+  sessionDamage?: SessionDamage;
+  readonly isDamageRead: boolean;
   readonly rows: MutableRow[];
 }
 
@@ -278,12 +318,18 @@ interface ParseContext {
  *
  * @throws ClassificadorParseError when the text is a raw log or holds no table row.
  */
-export function parseClassificadorTable(text: string): ClassificadorTableParseResult {
+export function parseClassificadorTable(text: string, options: ClassificadorParseOptions = {}): ClassificadorTableParseResult {
   assertNotRawLog(text);
 
   const lines = text.split(LINE_BREAK_PATTERN);
   const isHeaderPresent = lines.some((line) => line.length <= MAX_TABLE_LINE_LENGTH && detectHeader(line)?.isRotation === true);
-  const context: ParseContext = { state: ParseState.BeforeTable, header: null, ignoredLineCount: 0, rows: [] };
+  const context: ParseContext = {
+    state: ParseState.BeforeTable,
+    header: null,
+    ignoredLineCount: 0,
+    isDamageRead: options.isDamageRead === true,
+    rows: [],
+  };
 
   for (const line of lines) {
     readLine({ line, context, isHeaderPresent });
@@ -301,6 +347,7 @@ export function parseClassificadorTable(text: string): ClassificadorTableParseRe
     language: context.header?.language ?? TableLanguage.Unknown,
     ...(context.totalTurns === undefined ? {} : { totalTurns: context.totalTurns }),
     ...(context.excludedTurns === undefined ? {} : { excludedTurns: context.excludedTurns }),
+    ...(context.sessionDamage === undefined ? {} : { sessionDamage: context.sessionDamage }),
   };
 }
 
@@ -334,7 +381,9 @@ function readLine(params: { readonly line: string; readonly context: ParseContex
   }
 
   const canStartWithoutHeader = context.state === ParseState.BeforeTable && !params.isHeaderPresent;
-  const row = canStartWithoutHeader ? parseMainRow({ line, columns: CANONICAL_COLUMNS, isPercentRequired: true }) : null;
+  const row = canStartWithoutHeader
+    ? parseMainRow({ line, columns: CANONICAL_COLUMNS, isPercentRequired: true, isDamageRead: context.isDamageRead })
+    : null;
   if (!row) {
     context.ignoredLineCount += 1;
     return;
@@ -367,6 +416,7 @@ function readTableLine(params: { readonly line: string; readonly normalized: str
   if (startsWithAny(normalized, TOTAL_ROW_PREFIXES)) {
     const turns = TOTAL_TURNS_PATTERN.exec(line)?.groups?.['turns'];
     context.totalTurns = turns === undefined ? undefined : Number(turns);
+    context.sessionDamage = context.isDamageRead ? parseSessionDamage(line) : undefined;
     context.state = ParseState.Done;
     return;
   }
@@ -380,7 +430,12 @@ function readTableLine(params: { readonly line: string; readonly normalized: str
     return;
   }
 
-  const row = parseMainRow({ line, columns: context.header?.columns ?? CANONICAL_COLUMNS, isPercentRequired: false });
+  const row = parseMainRow({
+    line,
+    columns: context.header?.columns ?? CANONICAL_COLUMNS,
+    isPercentRequired: false,
+    isDamageRead: context.isDamageRead,
+  });
   if (row) {
     context.rows.push({ row, tiers: [] });
     return;
@@ -395,7 +450,7 @@ function readTableLine(params: { readonly line: string; readonly normalized: str
 
 function readSubRow(params: { readonly line: string; readonly context: ParseContext }): void {
   const parent = params.context.rows.at(-1);
-  const tier = parseSubRow(params.line);
+  const tier = parseSubRow({ line: params.line, isDamageRead: params.context.isDamageRead });
   if (!parent || !tier) {
     params.context.ignoredLineCount += 1;
     return;
@@ -441,6 +496,7 @@ function parseMainRow(params: {
   readonly line: string;
   readonly columns: ColumnMap;
   readonly isPercentRequired: boolean;
+  readonly isDamageRead: boolean;
 }): Omit<MeasuredRow, 'tiers'> | null {
   const fromCells = params.line.includes(TAB) ? parseMainRowCells(params) : null;
   const parsed = fromCells ?? parseMainRowText(params.line);
@@ -452,7 +508,16 @@ function parseMainRow(params: {
     return null;
   }
 
-  return { ...parsed, kind: inferRowKind(parsed.label) };
+  const { tail, ...cells } = parsed;
+  const damageCells = params.isDamageRead ? parseDamageCells(tail) : null;
+  const gravSanAdjustedHits = damageCells?.leading[0];
+
+  return {
+    ...cells,
+    kind: inferRowKind(parsed.label),
+    ...(damageCells === null ? {} : { damage: damageCells.damage }),
+    ...(gravSanAdjustedHits === undefined ? {} : { gravSanAdjustedHits }),
+  };
 }
 
 interface ParsedMainRow {
@@ -460,6 +525,8 @@ interface ParsedMainRow {
   readonly turns: number;
   readonly turnsPct?: number;
   readonly hitsMean: number;
+  /** Text after the hits cell (the damage columns, when the table has them). */
+  readonly tail: string;
 }
 
 function parseMainRowCells(params: { readonly line: string; readonly columns: ColumnMap }): ParsedMainRow | null {
@@ -471,17 +538,27 @@ function parseMainRowCells(params: { readonly line: string; readonly columns: Co
     return null;
   }
 
-  return buildParsedRow({ label, turns: turns['turns'], pct: turns['pct'], hits });
+  const tail = cells.slice(params.columns.hits + 1).join(' ');
+
+  return buildParsedRow({ label, turns: turns['turns'], pct: turns['pct'], hits, tail });
 }
 
 function parseMainRowText(line: string): ParsedMainRow | null {
-  const groups = ROW_PATTERN.exec(line.trim())?.groups;
-  if (!groups) {
+  const trimmed = line.trim();
+  const match = ROW_PATTERN.exec(trimmed);
+  const groups = match?.groups;
+  if (!match || !groups) {
     return null;
   }
 
   // `label`, `turns` and `hits` are mandatory groups of ROW_PATTERN, so they are always strings here.
-  return buildParsedRow({ label: String(groups['label']), turns: groups['turns'], pct: groups['pct'], hits: groups['hits'] });
+  return buildParsedRow({
+    label: String(groups['label']),
+    turns: groups['turns'],
+    pct: groups['pct'],
+    hits: groups['hits'],
+    tail: trimmed.slice(match.index + match[0].length),
+  });
 }
 
 function buildParsedRow(params: {
@@ -489,17 +566,19 @@ function buildParsedRow(params: {
   readonly turns: string | undefined;
   readonly pct: string | undefined;
   readonly hits: string | undefined;
+  readonly tail: string;
 }): ParsedMainRow {
   return {
     label: params.label.replace(WHITESPACE_RUN_PATTERN, ' ').trim(),
     turns: Number(params.turns),
     ...(params.pct === undefined ? {} : { turnsPct: Number(params.pct) }),
     hitsMean: Number(params.hits),
+    tail: params.tail,
   };
 }
 
-function parseSubRow(line: string): MeasuredTier | null {
-  const content = line.trim();
+function parseSubRow(params: { readonly line: string; readonly isDamageRead: boolean }): MeasuredTier | null {
+  const content = params.line.trim();
   const tierStart = SUB_LINE_MARKER.length;
   SUB_ROW_TIER_PATTERN.lastIndex = tierStart;
   const tierRegion = SUB_ROW_TIER_PATTERN.exec(content)?.[0] ?? '';
@@ -520,7 +599,54 @@ function parseSubRow(line: string): MeasuredTier | null {
     return null;
   }
 
-  return { ...classified, hitsMean: Number(hits) };
+  const damageCells = params.isDamageRead ? parseDamageCells(content.slice(SUB_ROW_HITS_PATTERN.lastIndex)) : null;
+
+  return { ...classified, hitsMean: Number(hits), ...(damageCells === null ? {} : { damage: damageCells.damage }) };
+}
+
+interface DamageCells {
+  readonly damage: MeasuredDamage;
+  /** Numbers before the four damage columns (the grav san adjusted hits, when present). */
+  readonly leading: readonly number[];
+}
+
+/**
+ * Reads the cells after "hits méd": `[adjusted hits] noCrit withCrit effective/turn total (x%)`,
+ * from the right, so the optional grav san column does not shift them. "—" cells are skipped.
+ * Returns null when the four damage columns are not all there.
+ */
+function parseDamageCells(tail: string): DamageCells | null {
+  const share = DAMAGE_SHARE_PATTERN.exec(tail);
+  const body = share ? tail.slice(0, share.index) : tail;
+  const cells = body.split(WHITESPACE_RUN_PATTERN).filter((cell) => cell !== '');
+  if (cells.length < DAMAGE_COLUMN_COUNT || cells.some((cell) => !EMPTY_CELLS.has(cell) && !NUMBER_CELL_PATTERN.test(cell))) {
+    return null;
+  }
+
+  const values = cells.map((cell) => (EMPTY_CELLS.has(cell) ? undefined : Number(cell)));
+  const [perHitNoCrit, perHitWithCrit, effectivePerTurn, total] = values.slice(-DAMAGE_COLUMN_COUNT);
+  const totalShare = share?.groups?.['share'];
+  const damage: MeasuredDamage = {
+    ...(perHitNoCrit === undefined ? {} : { perHitNoCrit }),
+    ...(perHitWithCrit === undefined ? {} : { perHitWithCrit }),
+    ...(effectivePerTurn === undefined ? {} : { effectivePerTurn }),
+    ...(total === undefined ? {} : { total }),
+    ...(totalShare === undefined ? {} : { totalShare: Number(totalShare) }),
+  };
+
+  return { damage, leading: values.slice(0, -DAMAGE_COLUMN_COUNT).filter((value) => value !== undefined) };
+}
+
+/** "Total da sessão (208 turnos)  4437.1  922910": the last two numbers. */
+function parseSessionDamage(line: string): SessionDamage | undefined {
+  const numbers = line
+    .replace(PARENTHETICAL_PATTERN, ' ')
+    .split(WHITESPACE_RUN_PATTERN)
+    .filter((cell) => NUMBER_CELL_PATTERN.test(cell))
+    .map(Number);
+  const [effectivePerTurn, total] = numbers.slice(-2);
+
+  return numbers.length < 2 || effectivePerTurn === undefined || total === undefined ? undefined : { effectivePerTurn, total };
 }
 
 function toStage(value: string | undefined): BundleStage | undefined {

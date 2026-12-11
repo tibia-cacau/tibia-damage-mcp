@@ -421,4 +421,42 @@ describe('classificador-table.parser', () => {
       });
     });
   });
+
+  describe('damage columns (isDamageRead)', () => {
+    it('leaves the damage out unless asked', () => {
+      const result = parseClassificadorTable(readFixture('knight-pt.tsv.txt'));
+
+      expect(result.rows[0]).not.toHaveProperty('damage');
+      expect(result).not.toHaveProperty('sessionDamage');
+    });
+
+    it('reads the four damage columns, the share and the session total of a TSV table', () => {
+      const result = parseClassificadorTable(readFixture('knight-pt.tsv.txt'), { isDamageRead: true });
+
+      expect(result.rows[0]?.damage).toEqual({ perHitNoCrit: 820, perHitWithCrit: 905, effectivePerTurn: 652.6, total: 135750, totalShare: 31 });
+      expect(result.rows[3]?.tiers[1]?.damage).toEqual({ perHitWithCrit: 2700, effectivePerTurn: 255.1, total: 53060, totalShare: 12.1 });
+      expect(result.sessionDamage).toEqual({ effectivePerTurn: 4437.1, total: 922910 });
+    });
+
+    it('reads space-separated rows from the right, skipping the dash cells', () => {
+      const result = parseClassificadorTable(readFixture('sorcerer-en.txt'), { isDamageRead: true });
+
+      expect(result.rows[1]?.damage).toEqual({ perHitNoCrit: 900, perHitWithCrit: 1050, effectivePerTurn: 6372.1, total: 2625300, totalShare: 30 });
+      expect(result.rows[1]?.tiers[0]?.damage).toEqual({ perHitWithCrit: 1100, effectivePerTurn: 3330, total: 1371960, totalShare: 15.6 });
+      expect(result.sessionDamage).toEqual({ effectivePerTurn: 17880.4, total: 7366780 });
+    });
+
+    it('keeps the grav san adjusted hits apart from the damage columns', () => {
+      const result = parseClassificadorTable(readFixture('paladin-pt-gravsan.tsv.txt'), { isDamageRead: true });
+
+      expect(result.rows[0]).toMatchObject({ hitsMean: 5.2, gravSanAdjustedHits: 5.8, damage: { perHitNoCrit: 400, total: 1196000 } });
+    });
+
+    it('has no damage when the table only has the hits columns', () => {
+      const result = parseClassificadorTable('Fierce Berserk 67 (32.2%) 5.60', { isDamageRead: true });
+
+      expect(result.rows[0]).not.toHaveProperty('damage');
+      expect(result.rows[0]).not.toHaveProperty('gravSanAdjustedHits');
+    });
+  });
 });

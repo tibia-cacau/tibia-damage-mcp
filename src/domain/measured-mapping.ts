@@ -191,6 +191,7 @@ const CHAINED_PENANCE_SCOPE = 'chained-penance';
 const DERIVED_VALUE_FACTOR = 100;
 const LEVEL_TOLERANCE = 0.01;
 const TRAILING_PARENTHETICAL_PATTERN = /\s*\([^)]*\)\s*$/;
+const TRAILING_PARENTHETICAL_CONTENT_PATTERN = /\(([^)]*)\)\s*$/;
 const RUNE_SUFFIX_PATTERN = / Rune$/;
 
 const EXEC_MULTIPLIERS_BY_STAGE: readonly number[] = [2, 2.25, 2.5];
@@ -419,10 +420,18 @@ function resolveRowSpell(params: {
     return lookup.get(normalizeName('Auto-attack'));
   }
 
-  const incantationId = row.incantation === undefined ? undefined : loadIncantations()[normalizeName(row.incantation)];
-  const byIncantation = [...lookup.values()].find((spell) => spell.id === incantationId);
+  // The Classificador writes labels as "Spiritual Outburst (exori gran mas nia)".
+  const parenthetical = TRAILING_PARENTHETICAL_CONTENT_PATTERN.exec(row.label)?.[1];
+  const incantations = [row.incantation, parenthetical].filter((value): value is string => value !== undefined);
+  for (const incantation of incantations) {
+    const incantationId = loadIncantations()[normalizeName(incantation)];
+    const byIncantation = [...lookup.values()].find((spell) => spell.id === incantationId);
+    if (byIncantation) {
+      return byIncantation;
+    }
+  }
 
-  return byIncantation ?? lookup.get(normalizeName(row.label));
+  return lookup.get(normalizeName(row.label)) ?? lookup.get(normalizeName(row.label.replace(TRAILING_PARENTHETICAL_PATTERN, '')));
 }
 
 function mapSpellRow(context: RowContext): RowMapping {

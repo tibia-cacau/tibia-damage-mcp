@@ -35,7 +35,7 @@ export function buildMontarBuildPrompt(): GetPromptResult {
    - vocação e level;
    - arma (e munição ou escudo, se usar);
    - skill principal, magic level, crit chance e crit damage como aparecem na ficha do personagem; fatal e transcendence, se tiver;
-   - proficiência da arma: quais perks escolhi em cada nível;
+   - proficiência da arma: quais perks escolhi em cada nível; chame ${TibiaToolName.WeaponProficiency} com a arma e me mostre as opções de cada nível para eu escolher (e pergunte se personalizei algum nível com Perk Shaping: aí peço o efeito e o valor);
    - Wheel of Destiny (antes da rotação, porque ela define o estágio de magias como Spiritual Outburst e Executioner's Throw): o link do planner do tibia.com; leia com ${TibiaToolName.ImportWheel};
    - stance, imbuements e perks de equipamento;
    - rotação: o ciclo que eu realmente uso, na ordem de cast (ex.: GFoB → TFB → Chain → TFB → Takedown). Se eu não souber descrever, chame ${TibiaToolName.BuildRotation} só com a vocação para listar os presets e me ofereça. Depois monte a rotação com ${TibiaToolName.BuildRotation} (sequence ou presetId) e use a saída "rotation" como build.rotation;
