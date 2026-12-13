@@ -25,7 +25,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "knight",
@@ -62,7 +66,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "knight",
@@ -114,7 +122,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 1
+   }
   },
   {
    "vocation": "knight",
@@ -196,7 +208,11 @@
      "id": 23,
      "value": 225
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 17,
+    "vessels": 4
+   }
   },
   {
    "vocation": "knight",
@@ -233,7 +249,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "knight",
@@ -305,7 +325,11 @@
      "id": 19,
      "value": 0.36
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 9,
+    "vessels": 3
+   }
   },
   {
    "vocation": "knight",
@@ -362,7 +386,11 @@
     }
    ],
    "unlockedVessels": 3,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 3
+   }
   },
   {
    "vocation": "knight",
@@ -409,7 +437,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 1
+   }
   },
   {
    "vocation": "knight",
@@ -461,7 +493,11 @@
      "id": 8,
      "value": 0.09
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 3
+   }
   },
   {
    "vocation": "knight",
@@ -538,7 +574,11 @@
      "id": 17,
      "value": 0.24
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 13,
+    "vessels": 3
+   }
   },
   {
    "vocation": "knight",
@@ -585,7 +625,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 2
+   }
   },
   {
    "vocation": "knight",
@@ -617,7 +661,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "paladin",
@@ -679,7 +727,11 @@
      "id": 34,
      "value": 0.12
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 4
+   }
   },
   {
    "vocation": "paladin",
@@ -766,7 +818,11 @@
      "id": 2,
      "value": 3
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 17,
+    "vessels": 4
+   }
   },
   {
    "vocation": "paladin",
@@ -808,7 +864,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 0
+   }
   },
   {
    "vocation": "paladin",
@@ -845,7 +905,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 1
+   }
   },
   {
    "vocation": "paladin",
@@ -912,7 +976,11 @@
     }
    ],
    "unlockedVessels": 3,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 9,
+    "vessels": 3
+   }
   },
   {
    "vocation": "paladin",
@@ -1008,7 +1076,11 @@
      "id": 98,
      "value": 0.12
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 37,
+    "vessels": 5
+   }
   },
   {
    "vocation": "paladin",
@@ -1045,7 +1117,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "paladin",
@@ -1087,7 +1163,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 2
+   }
   },
   {
    "vocation": "paladin",
@@ -1187,7 +1267,11 @@
      "id": 99,
      "value": 0.225
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 38,
+    "vessels": 6
+   }
   },
   {
    "vocation": "paladin",
@@ -1219,7 +1303,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "paladin",
@@ -1251,7 +1339,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "paladin",
@@ -1293,7 +1385,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1319,7 +1415,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1376,7 +1476,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 1
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1443,7 +1547,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 2
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1525,7 +1633,11 @@
      "id": 57,
      "value": 225
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 24,
+    "vessels": 3
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1562,7 +1674,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1604,7 +1720,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 1
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1661,7 +1781,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 2
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1693,7 +1817,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1750,7 +1878,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 9,
+    "vessels": 2
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1812,7 +1944,11 @@
      "id": 46,
      "value": 0.09
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 9,
+    "vessels": 3
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1888,7 +2024,11 @@
      "id": 4,
      "value": 0.075
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 18,
+    "vessels": 5
+   }
   },
   {
    "vocation": "sorcerer",
@@ -1925,7 +2065,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "druid",
@@ -1962,7 +2106,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "druid",
@@ -2049,7 +2197,11 @@
      "id": 73,
      "value": 225
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 26,
+    "vessels": 4
+   }
   },
   {
    "vocation": "druid",
@@ -2086,7 +2238,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 1
+   }
   },
   {
    "vocation": "druid",
@@ -2123,7 +2279,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 2
+   }
   },
   {
    "vocation": "druid",
@@ -2185,7 +2345,11 @@
      "id": 63,
      "value": 0.105
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 13,
+    "vessels": 4
+   }
   },
   {
    "vocation": "druid",
@@ -2252,7 +2416,11 @@
     }
    ],
    "unlockedVessels": 3,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 13,
+    "vessels": 3
+   }
   },
   {
    "vocation": "druid",
@@ -2314,7 +2482,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 13,
+    "vessels": 2
+   }
   },
   {
    "vocation": "druid",
@@ -2386,7 +2558,11 @@
      "id": 108,
      "value": 0.09
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 13,
+    "vessels": 3
+   }
   },
   {
    "vocation": "druid",
@@ -2473,7 +2649,11 @@
     }
    ],
    "unlockedVessels": 6,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 31,
+    "vessels": 6
+   }
   },
   {
    "vocation": "druid",
@@ -2510,7 +2690,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 2
+   }
   },
   {
    "vocation": "druid",
@@ -2562,7 +2746,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 2
+   }
   },
   {
    "vocation": "druid",
@@ -2619,7 +2807,11 @@
     }
    ],
    "unlockedVessels": 3,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 3
+   }
   },
   {
    "vocation": "monk",
@@ -2656,7 +2848,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 2
+   }
   },
   {
    "vocation": "monk",
@@ -2693,7 +2889,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "monk",
@@ -2745,7 +2945,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 1
+   }
   },
   {
    "vocation": "monk",
@@ -2832,7 +3036,11 @@
      "id": 84,
      "value": 0.075
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 22,
+    "vessels": 4
+   }
   },
   {
    "vocation": "monk",
@@ -2879,7 +3087,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 2
+   }
   },
   {
    "vocation": "monk",
@@ -2931,7 +3143,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 2
+   }
   },
   {
    "vocation": "monk",
@@ -2978,7 +3194,11 @@
     }
    ],
    "unlockedVessels": 2,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 8,
+    "vessels": 2
+   }
   },
   {
    "vocation": "monk",
@@ -3004,7 +3224,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "monk",
@@ -3030,7 +3254,11 @@
     }
    ],
    "unlockedVessels": 0,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 0,
+    "vessels": 0
+   }
   },
   {
    "vocation": "monk",
@@ -3092,7 +3320,11 @@
      "id": 2,
      "value": 3
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 12,
+    "vessels": 4
+   }
   },
   {
    "vocation": "monk",
@@ -3169,7 +3401,11 @@
      "id": 82,
      "value": 0.105
     }
-   ]
+   ],
+   "damageHealing": {
+    "revelations": 22,
+    "vessels": 4
+   }
   },
   {
    "vocation": "monk",
@@ -3216,7 +3452,11 @@
     }
    ],
    "unlockedVessels": 1,
-   "supremeMods": []
+   "supremeMods": [],
+   "damageHealing": {
+    "revelations": 4,
+    "vessels": 1
+   }
   }
  ]
 }

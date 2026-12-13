@@ -18,6 +18,10 @@ const DEFAULT_GRADE_INDEX = GRADE_COUNT - 1;
 /** Promotion points a "Revelation Mastery" supreme mod adds, per grade (I–IV). */
 const REVELATION_MASTERY_POINTS_BY_GRADE = [150, 165, 180, 225] as const;
 const REVELATION_MASTERY_PREFIX = 'Revelation Mastery ';
+/** "Damage and Healing" of one Revelation Perk by stage (0–3), per the official planner texts. */
+const REVELATION_DAMAGE_HEALING_BY_STAGE = [0, 4, 9, 20] as const;
+/** "Damage and Healing" of each unlocked gem vessel (official planner). */
+const VESSEL_DAMAGE_HEALING = 1;
 const QUALITY_NAMES = ['menor', 'normal', 'maior'] as const;
 
 const sliceSchema = z.object({
@@ -125,12 +129,22 @@ export interface WheelGemSummary {
   readonly grade: number;
 }
 
+/** Flat "Damage and Healing" of the wheel, as the planner shows it; the engine's `stats.bonus`. */
+export interface WheelDamageHealing {
+  /** From the unlocked Revelation Perks (+4 / +9 / +20 per perk at stage 1 / 2 / 3). */
+  readonly revelations: number;
+  /** +1 per unlocked gem vessel, with or without a gem. */
+  readonly vessels: number;
+  readonly total: number;
+}
+
 export interface WheelSummary {
   readonly vocation: VocationId;
   readonly spentPoints: number;
   readonly convictions: readonly WheelConvictionSummary[];
   readonly revelations: readonly WheelRevelationSummary[];
   readonly unlockedVessels: number;
+  readonly damageHealing: WheelDamageHealing;
   readonly gems: readonly WheelGemSummary[];
   /** Picks for `resolveWheelSelections`. */
   readonly selections: readonly WheelSelection[];
@@ -163,6 +177,10 @@ export function summarizeWheel(params: { readonly wheel: DecodedWheel; readonly 
     return { name: revelation.name, largePerkId: revelation.largePerkId, points, stage: WHEEL_LAYOUT.revelationThresholds.filter((threshold) => points >= threshold).length };
   });
 
+  const fromRevelations = revelations.reduce((sum, revelation) => sum + (REVELATION_DAMAGE_HEALING_BY_STAGE[revelation.stage] ?? 0), 0);
+  const fromVessels = unlockedVessels * VESSEL_DAMAGE_HEALING;
+  const damageHealing = { revelations: fromRevelations, vessels: fromVessels, total: fromRevelations + fromVessels };
+
   const selections = buildSelections({ vocation: wheel.vocation, convictions, revelations, layoutRevelations: layout.revelations, gems, fullSlices });
   const otherGemMods = gems.filter((gem) => !WHEEL_OPTIONS.some((option) => option.supremeModId === gem.supremeModId)).map((gem) => gem.supremeModName);
 
@@ -172,6 +190,7 @@ export function summarizeWheel(params: { readonly wheel: DecodedWheel; readonly 
     convictions,
     revelations,
     unlockedVessels,
+    damageHealing,
     gems,
     selections,
     otherGemMods,

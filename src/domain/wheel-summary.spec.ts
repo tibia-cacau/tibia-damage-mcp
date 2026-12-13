@@ -16,6 +16,7 @@ const casesSchema = z.object({
       revelations: z.array(z.object({ largePerkId: z.number(), stage: z.number() })),
       unlockedVessels: z.number(),
       supremeMods: z.array(z.object({ id: z.number(), value: z.number() })),
+      damageHealing: z.object({ revelations: z.number(), vessels: z.number() }),
     }),
   ),
 });
@@ -37,6 +38,11 @@ describe('wheel-summary', () => {
       expect(summary.convictions.map((item) => [item.convictionId, item.value]).sort()).toEqual(testCase.convictions.map((item) => [item.id, item.value]).sort());
       expect(summary.revelations.map((item) => [item.largePerkId, item.stage])).toEqual(testCase.revelations.map((item) => [item.largePerkId, item.stage]));
       expect([...new Set(summary.gems.map((gem) => gem.supremeModId))].sort()).toEqual([...new Set(testCase.supremeMods.map((mod) => mod.id))].sort());
+      expect(summary.damageHealing).toEqual({
+        revelations: testCase.damageHealing.revelations,
+        vessels: testCase.damageHealing.vessels,
+        total: testCase.damageHealing.revelations + testCase.damageHealing.vessels,
+      });
     });
   });
 

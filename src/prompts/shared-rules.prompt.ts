@@ -54,7 +54,8 @@ export const WEAPON_PROFICIENCY_RULE =
 export const WHEEL_IMPORT_RULE =
   'Wheel of Destiny: peça o link do planner oficial do tibia.com (botão de copiar link do planner; ou só o código, ex.: "K1Y2…") antes de montar a rotação, ' +
   `e leia com ${TibiaToolName.ImportWheel}. Some buildPatch.perks com os perks da proficiência e do equipamento (mesmo id = some os valores), ` +
-  'use buildPatch.rotationStages como stage das magias na rotação (magia com estágio fora da lista = stage 0) e mostre ao jogador os creaturesHitHints, cooldownHints e notes. ' +
+  'use buildPatch.rotationStages como stage das magias na rotação (magia com estágio fora da lista = stage 0), ' +
+  'use buildPatch.stats.bonus como stats.bonus (é o "Damage and Healing" da roda; não some com outro bônus flat) e mostre ao jogador os creaturesHitHints, cooldownHints e notes. ' +
   'O código não guarda o grau das gems: assume grau IV; pergunte e chame de novo com gemGrades se o jogador souber. ' +
   'Não some de novo o Skill Boost da roda: ele já está na ficha.';
 

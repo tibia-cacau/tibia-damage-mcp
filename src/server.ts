@@ -23,7 +23,7 @@ const SERVER_INSTRUCTIONS = `Calcula dano de personagens de Tibia com o motor do
 - Para montar uma build do zero, abra o formulário com tibia_open_build_form; se o app não mostrar janelas, faça a entrevista em texto.
 - Nunca invente a rotação: monte-a com tibia_build_rotation a partir do ciclo que o jogador usa (ou de um preset).
 - Proficiência da arma: mostre a árvore da arma com tibia_weapon_proficiency e pergunte qual opção o jogador escolheu em cada nível (e se algum nível foi personalizado).
-- Wheel of Destiny: peça o link/código do planner do tibia.com antes da rotação e leia com tibia_import_wheel; use buildPatch.perks e rotationStages no cálculo.
+- Wheel of Destiny: peça o link/código do planner do tibia.com antes da rotação e leia com tibia_import_wheel; use buildPatch.perks, rotationStages e stats.bonus (Damage and Healing da roda) no cálculo.
 - Tabela do Classificador (by Porfz): para ver a hunt em gráficos, gere o relatório com tibia_hunt_report; para usar as criaturas medidas no cálculo, use tibia_measure_creatures_hit.
 - Skills, magic level e crit devem ser os valores FINAIS da ficha do personagem (não some buffs de novo).
 - Mostre os avisos (warnings) relevantes e o crédito ao TibiaTools.

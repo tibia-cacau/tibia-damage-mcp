@@ -110,6 +110,8 @@ export interface FormWheel {
   readonly vocation: VocationId;
   readonly spentPoints: number;
   readonly revelations: readonly { readonly name: string; readonly stage: number }[];
+  /** Flat "Damage and Healing" of the wheel (Revelations + gem vessels); sent as `stats.bonus`. */
+  readonly damageHealing: number;
   readonly convictions: readonly { readonly name: string; readonly effect: string }[];
   readonly gems: readonly FormWheelGem[];
   readonly perks: readonly FormWheelPerk[];
@@ -288,6 +290,7 @@ export function toBuildInput(state: BuildFormState): BuildInput {
     stats: {
       vocation: state.vocation ?? 'knight',
       level: optionalNumber(state.level),
+      bonus: state.wheel?.damageHealing,
       skill: optionalNumber(state.skill),
       magicLevel: optionalNumber(state.magicLevel),
       baseMagicLevel: optionalNumber(state.baseMagicLevel),

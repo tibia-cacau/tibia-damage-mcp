@@ -8,7 +8,12 @@ interface ImportedWheel {
     readonly gems: readonly { readonly supremeModId: number; readonly grade: string }[];
     readonly perks: readonly { readonly name: string; readonly value: number }[];
     readonly notes: readonly { readonly optionName: string; readonly text: string }[];
-    readonly buildPatch: { readonly perks: readonly { readonly perk: number; readonly value: number }[]; readonly rotationStages: Readonly<Record<string, number>> };
+    readonly damageHealing: { readonly revelations: number; readonly vessels: number; readonly total: number };
+    readonly buildPatch: {
+      readonly perks: readonly { readonly perk: number; readonly value: number }[];
+      readonly rotationStages: Readonly<Record<string, number>>;
+      readonly stats: { readonly bonus: number };
+    };
   };
 }
 
@@ -33,6 +38,18 @@ describe('tibia_import_wheel', () => {
     expect(data.perks.map((perk) => [perk.name, perk.value])).toEqual(expect.arrayContaining([['Fierce Berserk base damage', 10], ['Front Sweep base damage', 40]]));
     expect(data.buildPatch.rotationStages).toEqual({ 'exec-throw': 3 });
     expect(data.notes.map((note) => note.optionName)).toContain('Weapon Skill Boost');
+    await session.close();
+  });
+
+  it('fills stats.bonus with the Damage and Healing the official planner shows', async () => {
+    const session = await connectTestSession();
+
+    const result = await session.client.callTool({ name: 'tibia_import_wheel', arguments: { link: KNIGHT_CODE } });
+
+    // Official planner for this code: 33 from the Revelation Perks + 7 unlocked gem vessels.
+    const data = readData(result.structuredContent);
+    expect(data.damageHealing).toEqual({ revelations: 33, vessels: 7, total: 40 });
+    expect(data.buildPatch.stats).toEqual({ bonus: 40 });
     await session.close();
   });
 

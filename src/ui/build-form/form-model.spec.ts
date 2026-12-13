@@ -23,6 +23,7 @@ import {
   variantFor,
   type BuildFormState,
   type FormProficiency,
+  type FormWheel,
 } from './form-model.js';
 
 const catalog = loadFixtureCatalog();
@@ -329,6 +330,24 @@ describe('form-model wheel', () => {
       [2, 0],
     ]);
     expect(rotation[0]?.parts.map((part) => part.label)).toEqual(['No bonus', 'Red HP']);
+  });
+
+  it("sends the wheel's Damage and Healing as stats.bonus, and none without a wheel", () => {
+    const wheel: FormWheel = {
+      link: 'K1Y2AgDP7jAAA',
+      vocation: 'knight',
+      spentPoints: 0,
+      revelations: [],
+      damageHealing: 40,
+      convictions: [],
+      gems: [],
+      perks: [],
+      stagesByScope: {},
+      hints: [],
+    };
+
+    expect(toBuildInput({ ...createEmptyFormState(), vocation: 'knight', wheel }).stats.bonus).toBe(40);
+    expect(toBuildInput({ ...createEmptyFormState(), vocation: 'knight' }).stats.bonus).toBeUndefined();
   });
 
   it('turns off the stage of a spell whose revelation is off in the wheel', () => {

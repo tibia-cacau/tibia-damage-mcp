@@ -22,6 +22,7 @@ Saída:
 - revelations (estágio de cada Revelation), convictions (augments I/II e outros perks) e gems (mods supremos com grau);
 - buildPatch.perks: perks do TibiaTools da roda (base damage, critical hit damage, Combat Mastery…). SOME com os da proficiência e do equipamento em build.perks (mesmo id = some os valores);
 - buildPatch.rotationStages: o stage (1–3) de cada magia com bônus da Wheel (Executioner's Throw, beams, bursts, Spiritual Outburst) — use em rotation[].stage; magia com estágio que não aparece aqui fica com stage 0;
+- buildPatch.stats.bonus: o "Damage and Healing" flat da roda (Revelations +4/+9/+20 por estágio + 1 por gem vessel desbloqueado), como no planner — use em stats.bonus (não some com outro valor: é o mesmo bônus);
 - creaturesHitHints (saltos/área extras: aumente o creaturesHit dessas magias), cooldownHints (o ratio pode subir) e notes (o que não entra no cálculo ou já está na ficha).
 O código do tibia.com não guarda o grau das gems: sem gemGrades, vale grau IV (como no planner oficial). Pergunte o grau ao jogador e chame de novo se ele souber.`;
 
@@ -97,6 +98,7 @@ function buildData(params: {
     vocation: summary.vocation,
     spentPoints: summary.spentPoints,
     revelations: summary.revelations.map((revelation) => ({ name: revelation.name, stage: revelation.stage, points: revelation.points })),
+    damageHealing: summary.damageHealing,
     convictions: summary.selections
       .map((selection) => optionsById.get(selection.optionId))
       .filter((option): option is WheelOption => option !== undefined && option.kind !== 'revelation' && option.kind !== 'gem')
@@ -111,7 +113,7 @@ function buildData(params: {
     cooldownHints: resolution.cooldownHints,
     notes: [...resolution.notes, ...skillNotes, ...otherGemNotes],
     isFocusMasterySelected: resolution.isFocusMasterySelected,
-    buildPatch: { perks, rotationStages: resolution.stagesByScope },
+    buildPatch: { perks, rotationStages: resolution.stagesByScope, stats: { bonus: summary.damageHealing.total } },
   };
 }
 
@@ -121,6 +123,7 @@ function describeImport(vocation: string, summary: WheelSummary, resolution: Whe
   return [
     `Roda de ${vocation} (${summary.spentPoints} pontos).`,
     revelations.length > 0 ? `Revelations: ${revelations.join(', ')}.` : 'Nenhuma Revelation ativa.',
+    `Damage and Healing: +${summary.damageHealing.total} (Revelations ${summary.damageHealing.revelations} + gem vessels ${summary.damageHealing.vessels}) → stats.bonus.`,
     perks.length > 0 ? `Perks para o TibiaTools: ${perks.join('; ')}.` : 'Nenhum perk de dano.',
     summary.gems.length > 0 ? `${summary.gems.length} gem(s) com mod supremo (grau IV se não informado).` : '',
   ]

@@ -593,6 +593,7 @@ interface ImportedWheelView {
   readonly vocation: VocationId;
   readonly spentPoints: number;
   readonly revelations: readonly { readonly name: string; readonly stage: number }[];
+  readonly damageHealing: { readonly revelations: number; readonly vessels: number; readonly total: number };
   readonly convictions: readonly { readonly name: string; readonly effect: string }[];
   readonly gems: readonly { readonly supremeModId: number; readonly mod: string; readonly grade: string }[];
   readonly perks: readonly { readonly perkId: number; readonly name: string; readonly value: number }[];
@@ -612,6 +613,7 @@ async function importWheel(params: { readonly link: string; readonly grades?: re
       vocation: data.vocation,
       spentPoints: data.spentPoints,
       revelations: data.revelations,
+      damageHealing: data.damageHealing.total,
       convictions: data.convictions,
       gems: data.gems.map((gem) => ({ supremeModId: gem.supremeModId, mod: gem.mod, grade: GRADE_LABELS.indexOf(gem.grade as (typeof GRADE_LABELS)[number]) + 1 || 4 })),
       perks: data.perks,
@@ -658,6 +660,7 @@ function wheelSummaryView(wheel: FormWheel): HTMLElement {
   return el('div', { class: 'result' }, [
     el('p', {}, [el('strong', { class: 'ok' }, ['✓ Roda importada']), ` — ${wheel.vocation}, ${wheel.spentPoints} pontos. `, remove]),
     el('p', {}, [`Revelations: ${active.length > 0 ? active.map((revelation) => `${revelation.name} (estágio ${revelation.stage})`).join(', ') : 'nenhuma ativa'}.`]),
+    el('p', {}, [`Damage and Healing: +${wheel.damageHealing} (Revelations e gem vessels; entra como bônus flat no cálculo).`]),
     wheel.convictions.length > 0 ? el('ul', { class: 'chips' }, wheel.convictions.map((conviction) => el('li', { title: conviction.effect }, [conviction.name]))) : null,
     gemRows.length > 0
       ? el('div', {}, [el('p', { class: 'hint' }, ['Gems com mod supremo: o link do tibia.com não guarda o grau; o padrão é IV. Ajuste se o seu for menor.']), el('table', {}, [el('tbody', {}, gemRows)])])
